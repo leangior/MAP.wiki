@@ -28,4 +28,4 @@
 
 ### Linealidad: 
 
-$a+b=3$
+En general, se asume que una relación entre dos magnitudes es lineal si existe relación de _proporcionalidad_ 
