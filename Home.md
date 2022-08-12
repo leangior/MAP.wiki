@@ -25,3 +25,5 @@ Dr. Leandro Giordano / Prof. Silvana Ávila
 
 
     * Ejemplos: Simular la propagación del vuelco de una sustancia contaminante entre 2 puntos situados en una red de drenaje o simular el tránsito de hidrogramas
+
+## Linealidad
