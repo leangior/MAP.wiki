@@ -28,4 +28,6 @@
 
 ### Linealidad: 
 
-En general, se asume que una relación entre dos magnitudes es lineal si existe relación de _proporcionalidad_. En otras palabras, debe existir una relación de escalamiento. Por ejemplo, supongamos que un vehículo transita a una velocidad constante _v_ durante un tiempo _t_, luego podríamos decir que el intervalo recorrido _x_ será $v.t=x$. 
+En general, se asume que una relación entre dos magnitudes es lineal si existe relación de _proporcionalidad_. En otras palabras, debe existir una relación de escalamiento. Por ejemplo, si viajamos a velocidad constante sabemos que el espacio recorrido en un tiempo $X$ 
+
+supongamos que un vehículo transita a una velocidad constante $v$ durante un tiempo $T$, luego podríamos decir que el intervalo recorrido $x$ será $x=v.T$. Asimismo podríamos decir que si duplicamos la velocidad $v$, resulta evidente  
