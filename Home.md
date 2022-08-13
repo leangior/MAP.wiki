@@ -30,8 +30,10 @@
 
 ## Sistemas de Ecuaciones Lineales
 
-### Linealidad (noción general) 
+### Linealidad (noción general para sistemas ambientales) 
 
-En general, se asume que una relación entre dos magnitudes es lineal si existe relación de _proporcionalidad_. En otras palabras, debe existir una relación de escalamiento entre las magnitudes (i.e. una es el resultado del producto de la otra por un escalar). Por ejemplo, supongamos una partícula que se desplaza a una velocidad constante. En tal caso, podemos establecer que la longitud recorrida por esta en un tiempo determinado será proporcional a esa velocidad. Puesto que si duplicamos la velocidad (y asimismo la mantenemmos constante) observaremos que se duplicará la longitud recorrida en un mismo intervalo de tiempo, así como si triplicamos la velocidad esta longitud se triplicará. Esto aplica para cualquier cambio en el valor de la velocidad.
+En general, se asume que una relación entre dos magnitudes es lineal si existe relación de _proporcionalidad_. En otras palabras, debe existir una relación de escalamiento entre las magnitudes (i.e. una es el resultado del producto de la otra por un escalar). Por ejemplo, supongamos una partícula que se desplaza a una velocidad constante. En tal caso, podemos establecer que la longitud recorrida por esta en un tiempo determinado será proporcional a esa velocidad. Puesto que si duplicamos la velocidad y asimismo la mantenemmos constante durante un tiempo semejante, observaremos que se duplicará la longitud recorrida. Así como si triplicamos esta velocidad, esta longitud se triplicará. Evidentemente, bajo estas condiciones esto aplica para cualquier cambio en el valor de la velocidad. 
+
+También es sabido que la velocidad del flujo de agua en un medio poroso saturado es proporcional 
 
 </p>
