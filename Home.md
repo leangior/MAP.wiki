@@ -38,9 +38,9 @@ En general, se asume que una relación entre dos magnitudes es lineal si existe 
 
 En efecto, existen numerosos ejemplos de sistemas físicos para los cuales el flujo de energía o masa entre dos puntos es proporcional a la diferencia del potencial de energía en cada punto. En otras palabras, relaciones lineales que pueden resultar de interés en problemas de aplicación para la estimación de flujos de masa/energía en sistemas hidro-ecológicos. Por ejemplo, la ley de Darcy establece que la velocidad del flujo de agua entre dos puntos situados en un medio poroso saturado es proporcional a la diferencia de carga o potencial hidraúlico (variación del nivel piezométrico). Esta proporción es una propiedad física del medio poroso y se denomina _conductividad hidraúlica_. Luego, conociendo el valor de esta magnitud para un medio poroso específico y miediendo el valor de la carga hidraúlica en dos puntos distintos, puede calcularse la velocidad de la corriente y, de ahí, el caudal de este medio.   
 
-#### Sentido Matemático
+#### Linealidad Matemática
 
-Más estrictamente y en sentido matemático estas relaciones son funciones lineales $f(x)$ si se satisfacen dos propiedades básicas:
+Más estrictamente y en sentido matemático las relaciones entre magnitudes son funciones lineales $f(x)$ si se satisfacen dos propiedades básicas:
 
 - Proporcionalidad (Homogeneidad): $$\begin{align} f(kx)=kf(x) \\ \end{align}$$
 
@@ -48,6 +48,6 @@ Más estrictamente y en sentido matemático estas relaciones son funciones linea
 
 >
 
-En donde $k$ es número real. Las primer propiedad establece que el resultado de evaluar la función para un valor $x$ cualquiera multiplicado por un valor $k$ es exactamente el mismo que se obtiene al multiplicar la función evaluada en $x$ y multiplicada por $k$. De ahí, que el valor $k$ se denomine _escalar_. La segunda propiedad establece que la suma de los resultados de evaluar la función en dos valores $x_1$ y $x_2$ es exactamente igual al resulado que se obtendría evaluando la función para un valor $x=x_1+x_2$. Asimismo, de esto se deduce que los miembros involucrados en la suma y para los que se extiende la propiedad pueden ser más de dos (puesto que al aplicar la propiedad pueden ir reduciéndose hasta ser 2 y satisfacerla). Evidentemente, al satisfacerse ambas propiedades deben satisfacerse combinadamente, de manera tal que puede establecerse:
+La primer propiedad establece que el resultado de evaluar la función para el producto de un valor $x$ cualquiera de una magnitud y un valor real $k$ ($f(kx)$) es exactamente el mismo que se obtiene al multiplicar la función evaluada en $x$ y multiplicada por $k$ ($kf(x)$). De ahí, que el valor $k$ se denomine _escalar_. La segunda propiedad establece que la suma de los resultados de evaluar la función en dos valores $x_1$ y $x_2$ ($f(x_1+x_2))$ es exactamente igual al resulado que se obtendría evaluando la función para un valor $x=x_1+x_2$ ($f(x_1+x_2)$). Asimismo, de esto último se deduce que los miembros involucrados en la suma y para los que se extiende la propiedad a $n$ sumandos $f(x_i)$ con $i=1,2,...,n$ (puesto que al aplicar la propiedad pueden ir reduciéndose hasta ser 2 y luego satisfacerla). Evidentemente, al satisfacerse ambas propiedades deben satisfacerse combinadamente, de manera tal que puede establecerse:
 
  
