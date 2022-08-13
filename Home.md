@@ -42,5 +42,6 @@ Más estrictamente y en sentido matemático estas relaciones son funciones linea
 
 - Aditividad (Superposición): $$\begin{align}f(x_1)+f(x_2)=f(x_1+x_2) \\ \end{align}$$
 
+>
 
 En donde $k$ es número real. Las propiedades establecen que el resultado de evaluar la función para un valor $x$ cualquiera multiplicado por un valor $k$ es exactamente el mismo que se obtiene al multiplicar la función evaluada en $x$ y multiplicada por $k$. De ahí, que el valor $k$ se denomine _escalar_. Evidentemente, al satisfacerse ambas propiedades se satisface la combinación de las mismas. 
