@@ -42,12 +42,13 @@ En efecto, existen numerosos ejemplos de sistemas físicos para los cuales el fl
 
 Más estrictamente y en sentido matemático las relaciones entre magnitudes son funciones lineales $f(x)$ si se satisfacen dos propiedades básicas:
 
-- Proporcionalidad (Homogeneidad): $$\begin{align} f(kx)=kf(x) \\ \end{align}$$
+- Proporcionalidad (Homogeneidad): $$\begin{align} f(ax)=af(x) \\ \end{align}$$
 
 - Aditividad (Superposición): $$\begin{align}f(x_1)+f(x_2)=f(x_1+x_2) \\ \end{align}$$
 
 >
 
-La primer propiedad establece que el resultado de evaluar la función para el producto de un valor $x$ cualquiera de una magnitud y un valor real $k$ ( $f(kx)$ ) es exactamente el mismo que se obtiene al multiplicar la función evaluada en $x$ y multiplicada por $k$ ( $kf(x)$ ). De ahí, que el valor $k$ se denomine _escalar_. La segunda propiedad establece que la suma de los resultados de evaluar la función en dos valores $x_1$ y $x_2$ ( $f(x_1+x_2)$ ) es exactamente igual al resulado que se obtendría evaluando la función para un valor $x=x_1+x_2$ ( $f(x_1+x_2)$ ). Asimismo, de esto último se deduce que los miembros involucrados en la suma y para los que se extiende la propiedad a $n$ sumandos $f(x_i)$ con $i=1,2,...,n$ (puesto que al aplicar la propiedad pueden ir reduciéndose hasta ser 2 y luego satisfacerla). Evidentemente, al satisfacerse ambas propiedades deben satisfacerse combinadamente, de manera tal que puede establecerse:
+La primer propiedad establece que el resultado de evaluar la función para el producto de un valor $x$ cualquiera de una magnitud y un valor real $a$ ( o sea $f(ax)$ ) es exactamente el mismo que se obtiene al multiplicar la función evaluada en $x$ y multiplicada por $a$ ( o sea $af(x)$ ). De ahí, que el valor $k$ se denomine _escalar_. La segunda propiedad establece que la suma de los resultados de evaluar la función en dos valores $x_1$ y $x_2$ ( o sea $f(x_1+x_2)$ ) es exactamente igual al resulado que se obtendría evaluando la función para un valor $x=x_1+x_2$ ( o sea $f(x_1+x_2)$ ). Asimismo, de esto último se deduce que la propiedad puede extenderse a un número arbitrario de $n$ sumandos $f(x_i)$, o sea con $i=1,2,...,n$  (puesto que al aplicar la propiedad pueden ir reduciéndose hasta ser 2 y luego satisfacerla). Evidentemente, al satisfacerse ambas propiedades deben satisfacerse combinadamente, de manera tal que puede establecerse:
 
  
+$\sum_{i=1}{n}f(a_ix_i)$
