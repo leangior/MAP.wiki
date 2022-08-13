@@ -64,6 +64,8 @@ Una gran cantidad de aplicaciones de ciencias físicas, socio-ambientales e inge
 
 $$ax=b$$
 
-que expresa el valor _b_ en términos de una variable $x$ y de una constante de proporcionalidad _a_ es una ecuación lineal. En efecto, el tipo más simple de ecuación lineal.  
+que expresa el valor _b_ en términos de una variable $x$ y de una constante de proporcionalidad _a_ es una ecuación lineal. En efecto, este es el tipo más simple de ecuación lineal. Asimismo, la ecuación:
 
-$$ax=b$$
+$$a_ix_1+a_2x_2+...+a_nx_n=b$$
+
+que vincula el valor $b$ en términos de las variables $x_1,x_2,...,x_n$ también es una ecuación lineal. En muchas aplicaciones, se conoce el valor $b$ (al que denominaremos *término independiente*) y las constantes $a_1,a_2,...,a_n$ (a las que denominaremos *coeficientes*) y se requiere estimar o hallar el conjunto de valores de las variables x_1,x_2,...,x_n (*incógnitas*) que satisfacen la ecuación. Luego, se entiende como una *solución* de la ecuación lineal a una sucesión de valores s_1,s_2,...,s_n que tiene la propiedad de satisfacer la ecuación lineal cuando x_1=s_1, x_2=s_2,...,x_n=s_n
