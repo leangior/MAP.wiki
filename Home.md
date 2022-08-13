@@ -1,4 +1,4 @@
-{: style="text-align: justify" }
+<p align="justify"> 
 
 # Matemática Aplicada (Introducción a la Modelación Matemática en Cs. Ambientales) 
 - Comisión Ecología: Dr. Leandro Giordano / Prof. Silvana Ávila
@@ -34,3 +34,4 @@
 
 En general, se asume que una relación entre dos magnitudes es lineal si existe relación de _proporcionalidad_. En otras palabras, debe existir una relación de escalamiento entre las magnitudes (i.e. una es el resultado del producto de la otra por un escalar). Por ejemplo, supongamos una partícula que se desplaza a una velocidad constante. En tal caso, podemos establecer que la longitud recorrida por esta en un tiempo determinado será proporcional a esa velocidad. Puesto que si duplicamos la velocidad observaremos que se duplicará la longitud recorrida en un mismo intervalo, así como si triplicamos la velocidad esta longitud se triplicará. Así para cualquier cambio en el valor de velocidad.
 
+</p>
