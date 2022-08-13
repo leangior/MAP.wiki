@@ -30,4 +30,4 @@
 
 ### Linealidad (noción general) 
 
-En general, se asume que una relación entre dos magnitudes es lineal si existe relación de _proporcionalidad_. En otras palabras, debe existir una relación de _escalamiento_. Por ejemplo, si una partícula se desplaza a una velocidad constante _a_ sabemos que el espacio _b_ recorrido en un tiempo _X_ será _proporcional_ a esa velocidad. Si duplicamos la velocidad, se duplicará el espacio recorrido, si la triplicamos se triplicará.
+En general, se asume que una relación entre dos magnitudes es lineal si existe relación de _proporcionalidad_. En otras palabras, debe existir una relación de escalamiento. Por ejemplo, si una partícula se desplaza a una velocidad constante podemos establecer que la longitud recorrida por esta en un tiempo determinado será proporcional a esa velocidad. Esto es, si duplicamos la velocidad observaremos que se duplicará la longitud recorrida, así como si triplicamos la velocidad esta longitud se triplicará y así para cualquier cambio en el valor de velocidad.
