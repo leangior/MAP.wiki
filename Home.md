@@ -36,9 +36,9 @@ En general, se asume que una relación entre dos magnitudes es lineal si existe 
 
 En efecto, existen numerosos ejemplos de sistemas físicos para los cuales el flujo de energía o masa entre dos puntos es proporcional a la diferencia del potencial de energía en cada punto. En otras palabras, relaciones lineales que pueden resultar de interés en problemas de aplicación para la estimación de flujos de masa/energía en sistemas hidro-ecológicos. Por ejemplo, la ley de Darcy establece que la velocidad del flujo de agua entre dos puntos situados en un medio poroso saturado es proporcional a la diferencia de carga o potencial hidraúlico (variación del nivel piezométrico). Esta proporción es una propiedad física del medio poroso y se denomina _conductividad hidraúlica_. Luego, conociendo el valor de esta magnitud para un medio poroso específico y miediendo el valor de la carga hidraúlica en dos puntos distintos, puede calcularse la velocidad de la corriente y, de ahí, el caudal de este medio.   
 
-Más estrictamente y en sentido matemático estas relaciones son funciones lineales $f(x)$ si satisfacen dos propiedades básicas:
+Más estrictamente y en sentido matemático estas relaciones son funciones lineales $f(x)$ si se satisfacen dos propiedades básicas:
 
-- Proporcionalidad (Homogeneidad): $f(ax)=af(x)$
+- Proporcionalidad (Homogeneidad): \begin{align} f(ax)=af(x) \end{align}
 
 - Aditividad (Superposición): $f(x_1)+f(x_2)=f(x_1+x_2)$
 
