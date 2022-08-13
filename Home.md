@@ -52,3 +52,7 @@ La primer propiedad establece que el resultado de evaluar la función para el pr
 
  
 $$\sum_{i=1}^{n}f(a_ix_i)=f(\sum_{i=1}^{n}a_ix_i)$$
+
+Como veremos más adelante, estas dos propiedades serán de fundamental importancia en la operación y resolución de sistemas de ecuaciones lineales.
+
+#Ecuaciones lineales
