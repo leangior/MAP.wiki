@@ -38,7 +38,7 @@ En efecto, existen numerosos ejemplos de sistemas físicos para los cuales el fl
 
 Más estrictamente y en sentido matemático estas relaciones son funciones lineales $f(x)$ si se satisfacen dos propiedades básicas:
 
-- Proporcionalidad (Homogeneidad): $$\begin{align} f(ax)=af(x) \end{align}$$
+- Proporcionalidad (Homogeneidad): $$\begin{align} f(ax)=af(x) \end{align} \\$$
 
-- Aditividad (Superposición): $f(x_1)+f(x_2)=f(x_1+x_2)$
+- Aditividad (Superposición): $$\begin{align}f(x_1)+f(x_2)=f(x_1+x_2) \end{align} \\$$
 
