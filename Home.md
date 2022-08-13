@@ -26,7 +26,9 @@
 
     * Ejemplos: Simular la propagación del vuelco de una sustancia contaminante entre 2 puntos situados en una red de drenaje o simular el tránsito de hidrogramas
 
-### Linealidad: 
+## Sistemas de Ecuaciones Lineales
+
+### Linealidad (noción general) 
 
 En general, se asume que una relación entre dos magnitudes es lineal si existe relación de _proporcionalidad_. En otras palabras, debe existir una relación de escalamiento. Por ejemplo, si viajamos a velocidad constante sabemos que el espacio recorrido en un tiempo $X$ será _proporcional_ a esa velocidad. Si duplicamos la velocidad, se duplicará el espacio recorrido, si la triplciamos se triplicará.
 
