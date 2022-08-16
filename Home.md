@@ -92,9 +92,9 @@ Así, para el caso más simple $$ax=b$$ reordenando los términos resulta eviden
 
 Veamos: 
 
-- Puede notarse que si _b_=0 y _a_=0, la ecuación tiene infinitas soluciones. Puesto si bien _b_/_a_ no puede determinarse, se sabe que cualquier número real _s_ puede satisfacer la ecuación (puesto que 0._s_=0). 
-- Asimismo, si _a_=0 y _b_ es distinto de 0,la ecuación no tiene solución (puesto que el producto de cualquier número real _s_ por 0 es 0 y b es distinto a 0). 
-- Por otro lado si, _a_ es distinto de 0 y _b_=0, la ecuación tiene una solución única, _s_=0 (que podríamos llamar trivial). 
+- Puede notarse que si _b_=0 y _a_=0, la ecuación tiene infinitas soluciones. Puesto si bien _b_/_a_ no puede *determinarse*, se sabe que cualquier número real _s_ puede satisfacer la ecuación (puesto que 0._s_=0). 
+- Asimismo, si _a_=0 y _b_ es distinto de 0,la ecuación no tiene solución (puesto que 0._s_=0 y b es distinto a 0). 
+- Por otro lado si, _a_ es distinto de 0 y _b_=0, la ecuación tiene una solución única, _s_=0 (puesto que a.0=0 que podríamos llamar trivial). 
 - Por último, si _a_ y _b_ son distintos de 0, la solución será única e igual _s_=_b_/_a_. 
 > 
 Luego, podemos concluir que **una ecuación lineal puede tener una solución, múltiples soluciones o ninguna solución**. Esto también aplica a la ecuación del tipo $a_ix_1+a_2x_2+...+a_nx_n=b$, puesto que es una combinación lineal (por aditividad) de ecuaciones del tipo más simple $a_ix_i=b_i$ y, de ahí, que se extienda la propiedad.  
