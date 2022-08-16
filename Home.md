@@ -182,8 +182,8 @@ Esto se último se puede generalizar, puesto que mediante el uso de coefieciente
 ### Ejemplo 2. Estimación de stock disponible de recursos en función del rendimiento específico y el stock disponible de insumos para la producción
 
 > En un experimento agro-ecológico se desea inicialmente producir tres tipos distintos de pasturas para luego realizar algunas pruebas. Para realizar esto se conocen los requerimientos de consumo de agua y abono, por parte de cada una de ellas, y se dispone de un stock limitado de insumos. En este caso específico:
-- Cada Kg de cultivo de las pasturas A,B y C requiere 2, 3 y 4 litros de agua. 
-- Cada kg de cultivo requiere de la utilización de 2 gr de abono para la pastura
-- Se disponen de 800 litros de agua y 600 gr de abono 
+> - Cada Kg de cultivo de las pasturas A,B y C requiere 2, 3 y 4 litros de agua. 
+> - Cada kg de cultivo requiere de la utilización de 2 gr de abono para la pastura
+> - Se disponen de 800 litros de agua y 600 gr de abono 
 
 #### Tipos de Solución. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
