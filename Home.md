@@ -128,4 +128,23 @@ Por lo general, como ocurre cuando debe resolverse cualquier ecuación y extendi
 
 Análogamente a lo planteado para una ecuación lineal, una **solución del SEL** es una sucesión de _n_ números $s_1,s_2,...,s_n$ que tiene la propiedad de que cada ecuación del SEL se satisface cuando $x_1=s_1,x_2=s_2,...,x_n=s_n$. Luego, **el problema operativo radica en hallar un vector solución o el conjunto de todos los vectores solución que satisfacen el SEL**. Por otro lado, el problema conceptual (precedente) implica formular un SEL de acuerdo a los datos que se nos han brindado y, siempre y cuando, sea válida una aproximación lineal para la descripción del fenómeno o el proceso observado.
 
-Para encontrar las soluciones de un SEL se utiliza una técnica denominada **método de eliminación**. Esta técnica se desarrrolla aplicando las propiedades de proporcionalidad (homogeneidad) y aditividad (supersposición). 
+Para encontrar las soluciones de un SEL se utiliza una técnica denominada **método de eliminación**. Esta **técnica se desarrrolla aplicando las propiedades de proporcionalidad (homogeneidad) y aditividad (supersposición)**. 
+
+#### Método de eliminación. Noción de ecuación equivalente y dependencia lineal
+
+Supongamos que se nos presenta una ecuación lineal $$a_{i1}x_1+a_{i2}x_2+...+a_{ij}x_j+...+a_{in}x_n=b_i$$
+
+De acuerdo al *principio de proporcionalidad*, el producto de esta ecuación por cualquier constante _k_ constituye una *ecuación equivalente*, esto es: el conjunto solución de una y la otra es el mismo. Asimismo, por el principio de aditividad si se nos presenta un SEL de 2 o más ecuaciones
+
+$$\begin{align*}
+a_{11}x_1+a_{12}x_2+...+a_{1n}x_n&=b_1 \\
+a_{21}x_1+a_{22}x_2+...+a_{1n}x_n&=b_2 \\
+.& \\ 
+.& \\ 
+.& \\
+a_{m1}x_1+a_{m2}x_2+...+a_{mn}x_n&=b_m \\
+\end{align*}$$
+
+Por otro lado, de acuerdo al principio de aditivad, la suma de 2 ecuaciones o más produce otra *ecuación equivalente*. En consecuencia, puede operarse en el sistema multiplicando ecuaciones por cualquier escalar _k_ y sumando/restando ecuaciones, de forma tal que se obtengan ecuaciones equivalentes en las cuales se hallan eliminado incógnitas, pudiendo despejar el valor de otras. 
+
+Asimismo, diremos que **toda ecuación equivalente del sistema depende linealmente de alguna de las ecuaciones de este** (pues es una combinación lineal que surge de sumar un múltiplo de una ecuación a otra). La noción de dependencia lineal será útil para identificar si en un SEL que se nos presente, alguna de estas ecuaciones es equivalente od epende linealmente de otras. Puesto que esto tiene fuertes implicancias en el tipo de solución que el SEL pueda presentar.
