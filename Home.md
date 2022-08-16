@@ -170,4 +170,6 @@ P_1+P_2&=10^5 \\
 
 Utilizando el método de eliminación podemos proceder de la siguiente manera: (a) multiplicamos la primer ecuación por 0.09 y (b) le restamos la segunda ecuación (es decir, multiplicamos por -1 a esta última y se la sumamos a la primera multiplicada por 0.09), obteniendo la ecuación equivalente:
 $$0.04P_2=12000$$
-Operando, puede despejarse el valor $P_2=30000$. Finalmente reemplazando este valor en la primer ecuación puede verficarse que $P_1=70000$, de forma tal que el **vector solución** es $s=(70000,30000)$
+Operando, puede despejarse el valor $P_2=30000$. Finalmente reemplazando este valor en la primera ecuación puede verficarse que $P_1=70000$, de forma tal que el **vector solución** es $s=(70000,30000)$
+
+#### Tipos de Solución. Sistemas Compatibles (Determinados e Indetermiandos) e Incompatibles
