@@ -149,7 +149,7 @@ la suma de 2 ecuaciones o más produce otra *ecuación equivalente*. En consecue
 
 Asimismo, diremos que **toda ecuación equivalente del sistema depende linealmente de alguna de las ecuaciones de este** (pues es una combinación lineal que surge de sumar un múltiplo de una ecuación a otra). La noción de dependencia lineal será útil para identificar si en un SEL que se nos presente, alguna de estas ecuaciones es equivalente od epende linealmente de otras. Puesto que esto tiene fuertes implicancias en el tipo de solución que el SEL pueda presentar.
 
-#### Ejemplo 1
+#### Ejemplo 1. Estimación del número de individuos de 2 poblaciones a aptir del conocimiento del total de individuos de ambas y su proyección de crecimiento anual
 
 > En una isla la población de 2 especies de Marsupiales asciende a $10^5$ individuos. Por otro lado se ha proyectado que el crecimiento anual de una de estas poblaciones será del 9%, mientras que la otra crecerá a un ritmo del 5%, de manera tal que si se suman las proyecciones se estima que a fin de año habrá 7800 individuos más en la isla, considerando ambas especies.
 >
