@@ -121,3 +121,5 @@ a_{21}x_1+a_{22}x_2+...+a_{1n}x_n&=b_2 \\
 .& \\
 a_{m1}x_1+a_{m2}x_2+...+a_{mn}x_n&=b_m \\
 \end{align*}$$
+
+Puede observarse que los **coeficientes** del SEL están afectados por dos subíndices, utilizados para indicar en qué ecuación se encuentra y cuál es la variable afectada. Así, al primero de estos lo denominaremos _i_, e indica el número de ecuación en la cual se sitúa dicho coeficiente. Al segundo lo llamaremos _j_, e indica que el coeficiente está asociado a la j-ésima variable de la i-ésima ecuación lineal. De forma análoga el sufijo _i_ se utiliza para notar el i-ésimo término independiente del SEL (evidentemente existe uno solo por ecuación). Así, **la i-ésima ecuación de cualquier SEL puede notarse mediante** $$a_{i1}x_1+a_{i2}x_2+...+a_{ij}x_j+...+a_{in}x_n=b_i$$ 
