@@ -160,12 +160,14 @@ Sol: En primer lugar habremos de identificar el SEL que puede deucirse a partir 
 $$P_1+P_2=10^5$$
 >Se proyecta un crecimiento conjunto de 7800 individuos, al 9% anual en una especie y 5% anual en otra:
 $$0.09P_1+0.05P_2=7800$$
+
 En consecuencia se obtiene un SEL de 2 ecuaciones, con 2 incógnitas:
+
 $$\begin{align*}
 P_1+P_2&=10^5 \\
 0.09P_1+0.05P_2&=7800
 \end{align*}$$
->
+
 Utilizando el método de eliminación podemos proceder de la siguiente manera: (a) multiplicamos la primer ecuación por 0.09 y (b) le restamos la segunda ecuación (es decir, multiplicamos por -1 a esta última y se la sumamos a la primera multiplicada por 0.09), obteniendo la ecuación equivalente:
 $$0.04P_2=12000$$
 Operando, puede despejarse el valor $P_2=30000$. Finalmente reemplazando este valor en la primer ecuación puede verficarse que $P_1=70000$, de forma tal que el **vector solución** es $s=(70000,30000)$
