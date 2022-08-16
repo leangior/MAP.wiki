@@ -88,7 +88,7 @@ $$ \begin{align*} a_1x_1+a_2x_2+...+a_nx_n=b \end{align*}$$
 
 que vincula el valor _b_ en términos de las variables $x_1,x_2,...,x_n$ también es una ecuación lineal. En muchas aplicaciones, se conoce el valor _b_ (al que denominaremos **término independiente**) y las constantes $a_1,a_2,...,a_n$ (a las que denominaremos **coeficientes**) y se requiere estimar o hallar el conjunto de valores de las variables $x_1,x_2,...,x_n$ (**incógnitas**) que satisfacen la ecuación. Luego, se entiende como una *solución* de la ecuación lineal a una sucesión de valores $s_1,s_2,...,s_n$ que tiene la propiedad de satisfacer la ecuación lineal cuando $x_1=s_1, x_2=s_2,...,x_n=s_n$. 
 
-Así, para el caso más simple $$ax=b$$ reordenando los términos resulta evidente que $$x=s=\dfrac{b}{a}$$ es una solución del sistema. A partir de este simple ejemplo podríamos introducir algunos aspectos propios sobre las características de la solución o el conjunto de soluciones posibles, que luego desarrollaremos con mayor profundidad al estudiar sistemas de ecuaciones (en efecto este es el caso más simple de un sistema: de una ecuación con una sola incógnita). 
+Así, para el caso más simple $$ax=b$$ reordenando los términos resulta evidente que $$x=\dfrac{b}{a}$$ es una solución del sistema. A partir de este simple ejemplo podríamos introducir algunos aspectos propios sobre las características de la solución o el conjunto de soluciones posibles, que luego desarrollaremos con mayor profundidad al estudiar sistemas de ecuaciones (en efecto este es el caso más simple de un sistema: de una ecuación con una sola incógnita). 
 
 Veamos: 
 
