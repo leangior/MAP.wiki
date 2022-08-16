@@ -111,7 +111,7 @@ se podrá establecer que $s=(2,3,-4)$ es un vector solución para esta ecuación
 
 ### Sistemas de Ecuaciones Lineales
 
-Extendiendo el concepto de ecuación lineal, de manera más general un **sistema de *m* ecuaciones lineales con *n* incógnitas**, es un conjunto de $m$ ecuaciones lineales, cada una con $n$ incógnitas y coeficientes y su correspondiente término independiente. Luego, un sistema de ecuaciones lineales (SEL) puede denotarse mediante:
+Extendiendo el concepto de ecuación lineal, de manera más general un **sistema de *m* ecuaciones lineales con *n* incógnitas**, es un conjunto de $m$ ecuaciones lineales, cada una con $n$ **incógnitas** y **coeficientes** y su correspondientes **términos independientes**. Luego, un sistema de ecuaciones lineales (SEL) puede denotarse mediante:
 >
 $$\begin{align*}
 a_{11}x_1+a_{12}x_2+...+a_{1n}x_n&=b_1 \\
