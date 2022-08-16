@@ -148,3 +148,24 @@ a_{m1}x_1+a_{m2}x_2+...+a_{mn}x_n&=b_m \\
 la suma de 2 ecuaciones o más produce otra *ecuación equivalente*. En consecuencia, puede operarse en el sistema multiplicando ecuaciones por cualquier escalar _k_ y sumando/restando ecuaciones, de forma tal que se obtengan ecuaciones equivalentes en las cuales se hallan eliminado incógnitas, pudiendo despejar el valor de otras. 
 
 Asimismo, diremos que **toda ecuación equivalente del sistema depende linealmente de alguna de las ecuaciones de este** (pues es una combinación lineal que surge de sumar un múltiplo de una ecuación a otra). La noción de dependencia lineal será útil para identificar si en un SEL que se nos presente, alguna de estas ecuaciones es equivalente od epende linealmente de otras. Puesto que esto tiene fuertes implicancias en el tipo de solución que el SEL pueda presentar.
+
+#### Ejemplo 1
+
+> En una isla la población de 2 especies de Marsupiales asciende a $10^5$ individuos. Por otro lado se ha proyectado que el crecimiento anual de una de estas poblaciones será del 9%, mientras que la otra crecerá a un ritmo del 5%, de manera tal que si se suman las proyecciones se estima que a fin de año habrá 7800 individuos más en la isla, considerando ambas especies.
+>
+
+Sol: En primer lugar habremos de identificar el SEL que puede deucirse a partir de esta información. Así, si llamamos $P_1$ a una población de marsupiales y $P_2$ a otra, de acuerdo a la información brindada podremos establecer lo siguiente:
+
+>Las dos especies suman 10^5 individuos:
+$$P_1+P_2=10^5$$
+>Se proyecta un crecimiento conjunto de 7800 individuos, al 9% anual en una especie y 5% anual en otra:
+$$0.09P_1+0.05P_2=7800$$
+En consecuencia se obtiene un SEL de 2 ecuaciones, con 2 incógnitas:
+$$\begin{align*}
+P_1+P_2&=10^5 \\
+0.09P_1+0.05P_2&=7800
+\end{align*}$$
+>
+Utilizando el método de eliminación podemos proceder de la siguiente manera: (a) multiplicamos la primer ecuación por 0.09 y (b) le sumamos la segunda ecuación, obteniendo la ecuación equivalente:
+$$0.04P_2=12000$$
+Operando, puede despejarse el valor $P_2=30000$. Finalmente reemplazando este valor en la primer ecuación puede verficarse que $P_1=70000$, de forma tal que el **vector solución** es $s=(70000,30000)$
