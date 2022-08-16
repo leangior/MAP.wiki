@@ -170,13 +170,20 @@ P_1+P_2&=10^5 \\
 
 Utilizando el método de eliminación podemos proceder de la siguiente manera: (a) multiplicamos la primer ecuación por 0.09 y (b) le restamos la segunda ecuación (es decir, multiplicamos por -1 a esta última y se la sumamos a la primera multiplicada por 0.09), obteniendo la ecuación equivalente:
 $$0.04P_2=12000$$
-Operando, puede despejarse el valor $P_2=30000$. Finalmente reemplazando este valor en la primera ecuación puede verficarse que $P_1=70000$, de forma tal que el **vector solución** es $s=(70000,30000)$
+Operando, puede despejarse el valor $P_2=30000$. Finalmente reemplazando este valor en la primera ecuación puede verficarse que $P_1=70000$, de forma tal que el **vector solución** es $s=(70000,30000)$.
 
->Se quiere determinar el caudal de régimen en para una columna de suelo compuesta por tres horizontes con distinta distribución granulométrica (de ahí distinta conductividad hidraúila). Se conoce el espesor de cada horizonte $$L_1,L_2 y L_3$$, se sabe cuál es el potencial en la superficie de cada horizonte $$H_1,H_2 y H_3$$ y también se conocen las respectivas conductividades hidraúlicas $$k_1,k_2,k_3$$ 
+En este simple ejemplo podríamos notar 2 observaciones fundamentales:
 
-> Sol: Se entiende por caudal de régimen al caudal permanente que alcanzaría el sistema para que el medio permanezca saturado. En principio podríamos iniciar formulando un diagrama del sistema.en el que se presente esto y desarrollar las ecuaciones correspondientes 
+- La cantidad de ecuaciones linealmente independientes es igual a la cantidad de incógnitas (2x2) [ninguna de las 2 ecuaciones es combinación lineal de la otra]
+- El sistema tiene *solución única* 
 
+Esto se último se puede generalizar, puesto que mediante el uso de coefiecientes generalizados del tipo $a_{ij} y operación por eliminación se obtiene la demostración. Luego, al introducir el concepto de matriz y las reglas básicas del álgebra matricial, tanto como la representación matricial de un SEL, veremos que esto puede extenderse a cualquier SEL de _m_ ecuaciones y _n_ incógnitas cuando _m_=_n_ y las ecuaciones sean linealmente independientes. De aquí que en cursos de nivel secundario se nos repitiera que el **sistema tiene solución única si la cantidad de incógnitas es igual a la cantidad de ecuaciones linealmente independientes**. 
 
-[[https://github.com/leangior/MAP/blob/main/Conductividades.png]]
+### Ejemplo 2. Estimación de stock disponible de recursos en función del rendimiento específico y el stock disponible de insumos para la producción
 
-#### Tipos de Solución. Sistemas Compatibles (Determinados e Indetermiandos) e Incompatibles
+> En un experimento agro-ecológico se desea inicialmente producir tres tipos distintos de pasturas para luego realizar algunas pruebas. Para realizar esto se conocen los requerimientos de consumo de agua y abono, por parte de cada una de ellas, y se dispone de un stock limitado de insumos. En este caso específico:
+- Cada Kg de cultivo de las pasturas A,B y C requiere 2, 3 y 4 litros de agua. 
+- Cada kg de cultivo requiere de la utilización de 2 gr de abono para la pastura
+- Se disponen de 800 litros de agua y 600 gr de abono 
+
+#### Tipos de Solución. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
