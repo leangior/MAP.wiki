@@ -51,7 +51,7 @@ $$\begin{align*}
 \end{align*}$$ 
 
 <p align = "center">
-Fig.1 - Ejemplo de linealidad en sistemas hidroecológicos. Ley de Darcy para el flujo saturado en medios porosos. La ley establece que la velocidad es proporcional al gradiente hidráulico. El factor de proporción se denomina 'conductividad hidraúlica' (k) y depende del tipo de medio. La ley fue establecida mediante experimentación por el ingeniero francés y publicada en 1856.
+Fig.1 - Ejemplo de linealidad en sistemas hidroecológicos. Ley de Darcy para el flujo saturado en medios porosos. La ley establece que la velocidad es proporcional al gradiente hidráulico. El factor de proporción se denomina 'conductividad hidraúlica' (k) y depende del tipo de medio. La ley fue establecida mediante experimentación por el ingeniero francés Henry Darcy y fue publicada en 1856
 </p>
 
 
