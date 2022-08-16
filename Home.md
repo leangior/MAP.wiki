@@ -82,7 +82,7 @@ Una gran cantidad de aplicaciones de ciencias físicas, socio-ambientales e inge
 
 $$\begin{align*} ax=b \end{align*} $$
 
-que expresa el valor _b_ en términos de una variable $x$ y de una constante de proporcionalidad _a_ es una ecuación lineal. En efecto, este es el tipo más simple de ecuación lineal. Asimismo, la ecuación:
+que expresa el valor _b_ en términos de una variable $x$ y de una constante de proporcionalidad _a_, es una ecuación lineal. En efecto, este es el tipo más simple de ecuación lineal. Asimismo, la ecuación:
 
 $$ \begin{align*} a_1x_1+a_2x_2+...+a_nx_n=b \end{align*}$$
 
