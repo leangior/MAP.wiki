@@ -58,7 +58,7 @@ Como veremos más adelante, estas dos propiedades serán de fundamental importan
 
 #### Ecuaciones lineales
 
-Como se sabe, las Ciencias Matemáticas se dividen en distintas ramas que se dedican a la formulación y estudio específico de determinados entidates u objetos matemáticos. Así el análisis matemática se enfoca en el estudio de las funciones y sus propiedades y el Álgebra en el estudio las propiedades de los números, las ecuaciones, los sistemas de ecuaciones y entidades tales como vectores y matrices. Particularmente, en este primer módulo utilizaremos aplicaciones sobre la base de conceptos y métodos provenientes del Álgebra Lineal. 
+Como se sabe, las Ciencias Matemáticas se dividen en distintas ramas que se dedican a la formulación y estudio específico de determinados entidates u objetos matemáticos. Así el *Análisis matemático* se enfoca en el estudio de las funciones y sus propiedades y el *Álgebra* en el estudio las propiedades de los números, las ecuaciones, los sistemas de ecuaciones y entidades tales como vectores y matrices. Particularmente, en este primer módulo utilizaremos aplicaciones sobre la base de conceptos y métodos provenientes del *Álgebra Lineal*. 
 
 Una gran cantidad de aplicaciones de ciencias físicas, socio-ambientales e ingeniería, tienen que ver con ecuaciones que relacionan a dos o más conjuntos de variables. Una ecuación del tipo:
 
