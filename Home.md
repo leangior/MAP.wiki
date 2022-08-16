@@ -44,11 +44,12 @@ En efecto, existen numerosos ejemplos de sistemas físicos para los cuales el fl
 
 >
 
-![Figura 1](/home/leandro/30-CURSOS/01-MAP/DarcyMix.png)
+[[https://github.com/leangior/MAP/blob/main/DarcyMix.png]]
 
 $\begin{align*}
     v.A=Q \space \space ; \space \space v &= k \dfrac{\Delta H}{\Delta L} \\
 \end{align*}$ 
+
 <p align = "center">
 Fig.1 - Ejemplo de linealidad en sistemas hidroecológicos. Ley de Darcy para el flujo saturado en medios porosos. La ley establece que la velocidad es proporcional al gradiente hidráulico. El factor de proporción se denomina 'conductividad hidraúlica' (k) y depende del tipo de medio. La ley fue establecida mediante experimentación por el ingeniero francés y publicada en 1856.
 </p>
