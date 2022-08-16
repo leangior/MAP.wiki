@@ -30,21 +30,38 @@
 
 ## Sistemas de Ecuaciones Lineales
 
+>
+
 ### Linealidad 
+
+>
 
 #### Noción general 
 
-En general, se asume que una relación entre dos magnitudes es lineal si existe relación de _proporcionalidad_. En otras palabras, debe existir una relación de escalamiento entre las magnitudes. Por ejemplo, supongamos una partícula que se desplaza a una velocidad constante. En tal caso, podemos establecer que la longitud recorrida por esta en un tiempo determinado será proporcional a esa velocidad. Esto es, si duplicamos la velocidad y asimismo la mantenemos constante durante un tiempo semejante, observaremos que se duplicará la longitud recorrida. Así como si triplicamos esta velocidad, esta longitud se triplicará. Evidentemente, bajo estas condiciones esto aplica para cualquier cambio en el valor en la velocidad considerada. 
+En general, se asume que una relación entre dos o más magnitudes es lineal si existe relación de _proporcionalidad_. En otras palabras, debe existir una relación de escalamiento entre las magnitudes implicadas. Por ejemplo, supongamos una partícula que se desplaza a una velocidad constante. En tal caso, podemos establecer que la longitud recorrida por esta en un tiempo determinado será proporcional a esa velocidad. Esto es, si duplicamos la velocidad y asimismo la mantenemos constante durante un tiempo semejante, observaremos que se duplicará la longitud recorrida. Así como si triplicamos esta velocidad, esta longitud se triplicará. Evidentemente, bajo estas condiciones esto aplica para cualquier cambio en el valor en la velocidad considerada. 
 
-En efecto, existen numerosos ejemplos de sistemas físicos para los cuales el flujo de energía o masa entre dos puntos es proporcional a la diferencia del potencial de energía en cada punto. En otras palabras, relaciones lineales que pueden resultar de interés en problemas de aplicación para la estimación de flujos de masa/energía en sistemas hidro-ecológicos. Por ejemplo, la ley de Darcy establece que la velocidad del flujo de agua entre dos puntos situados en un medio poroso saturado es proporcional a la diferencia de carga o potencial hidraúlico (variación del nivel piezométrico). Esta proporción es una propiedad física del medio poroso y se denomina _conductividad hidraúlica_. Luego, conociendo el valor de esta magnitud para un medio poroso específico y miediendo el valor de la carga hidraúlica en dos puntos distintos, puede calcularse la velocidad de la corriente y, de ahí, el caudal de este medio.   
+En efecto, existen numerosos ejemplos de sistemas físicos para los cuales el flujo de energía o masa entre dos puntos es proporcional a la diferencia del potencial de energía en cada punto. En otras palabras, relaciones lineales que pueden resultar de interés en problemas de aplicación para la estimación de flujos de masa/energía en sistemas hidro-ecológicos. Por ejemplo, la ley de Darcy establece que la velocidad del flujo de agua entre dos puntos situados en un medio poroso saturado es proporcional a la diferencia de carga o potencial hidraúlico (variación del nivel piezométrico). Esta proporción es una propiedad física del medio poroso y se denomina _conductividad hidraúlica_. Luego, conociendo el valor de esta magnitud para un medio poroso específico y midiendo el valor de la carga hidraúlica en dos puntos distintos, puede calcularse la velocidad de la corriente y, de ahí, el caudal de este medio (conociendo el área de la sección transversal, fig. 1).   
+
+>
+
+![Figura 1](/home/leandro/30-CURSOS/01-MAP/DarcyMix.png)
+
+$\begin{align*}
+    v.A=Q \space \space ; \space \space v &= k \dfrac{\Delta H}{\Delta L} \\
+\end{align*}$ 
+<p align = "center">
+Fig.1 - Ejemplo de linealidad en sistemas hidroecológicos. Ley de Darcy para el flujo saturado en medios porosos. La ley establece que la velocidad es proporcional al gradiente hidráulico. El factor de proporción se denomina 'conductividad hidraúlica' (k) y depende del tipo de medio. La ley fue establecida mediante experimentación por el ingeniero francés y publicada en 1856.
+</p>
+
+
 
 #### Linealidad Matemática
 
 Más estrictamente y en sentido matemático las relaciones entre magnitudes son funciones lineales $f(x)$ si se satisfacen dos propiedades básicas:
 
-- Proporcionalidad (Homogeneidad): $$\begin{align} f(ax)=af(x) \\ \end{align}$$
+- Proporcionalidad (Homogeneidad): $$\begin{align*} f(ax)=af(x) \\ \end{align*}$$
 
-- Aditividad (Superposición): $$\begin{align}f(x_1)+f(x_2)=f(x_1+x_2) \\ \end{align}$$
+- Aditividad (Superposición): $$\begin{align*}f(x_1)+f(x_2)=f(x_1+x_2) \\ \end{align*}$$
 
 >
 
@@ -62,16 +79,26 @@ Como se sabe, las Ciencias Matemáticas se dividen en distintas ramas que se ded
 
 Una gran cantidad de aplicaciones de ciencias físicas, socio-ambientales e ingeniería, tienen que ver con ecuaciones que relacionan a dos o más conjuntos de variables. Una ecuación del tipo:
 
-$$ax=b$$
+$$\begin{align*} ax=b \end{align*} $$
 
 que expresa el valor _b_ en términos de una variable $x$ y de una constante de proporcionalidad _a_ es una ecuación lineal. En efecto, este es el tipo más simple de ecuación lineal. Asimismo, la ecuación:
 
-$$a_ix_1+a_2x_2+...+a_nx_n=b$$
+$$ \begin{align*} a_1x_1+a_2x_2+...+a_nx_n=b \end{align*}$$
 
 que vincula el valor _b_ en términos de las variables $x_1,x_2,...,x_n$ también es una ecuación lineal. En muchas aplicaciones, se conoce el valor _b_ (al que denominaremos **término independiente**) y las constantes $a_1,a_2,...,a_n$ (a las que denominaremos **coeficientes**) y se requiere estimar o hallar el conjunto de valores de las variables $x_1,x_2,...,x_n$ (**incógnitas**) que satisfacen la ecuación. Luego, se entiende como una *solución* de la ecuación lineal a una sucesión de valores $s_1,s_2,...,s_n$ que tiene la propiedad de satisfacer la ecuación lineal cuando $x_1=s_1, x_2=s_2,...,x_n=s_n$. 
 
-Así, para el caso más simple $$ax=b$$ reordenando los términos resulta evidente que $$x=s=\dfrac{b}{a}$$ es una solución del sistema. A partir de este simple ejemplo podríamos introducir algunos aspectos propios sobre las características de la solución o el conjunto de soluciones posibles, que luego desarrollaremos con mayor profundidad al estudiar sistemas de ecuaciones (en efecto este es el caso más simple de un sistema: de una ecuación con una incógnita). 
+Así, para el caso más simple $$ax=b$$ reordenando los términos resulta evidente que $$x=s=\dfrac{b}{a}$$ es una solución del sistema. A partir de este simple ejemplo podríamos introducir algunos aspectos propios sobre las características de la solución o el conjunto de soluciones posibles, que luego desarrollaremos con mayor profundidad al estudiar sistemas de ecuaciones (en efecto este es el caso más simple de un sistema: de una ecuación con una sola incógnita). 
 
-A saber, puede notarse que si _b_=0 y _a_=0, la ecuación tiene infinitas soluciones. Puesto si bien _b_/_a_ no puede determinarse, se sabe que cualquier número real _s_ puede satisfacer la ecuación (puesto que 0._s_=0). Asimismo, si _a_=0 y _b_ es distinto de 0,la ecuación no tiene solución (puesto que el producto de cualquier número real _s_ por 0 es 0 y b es distinto a 0). Por otro lado si, _a_ es distinto de 0 y _b_=0, la ecuación tiene una solución única, _s_=0 (que podríamos llamar trivial). POr último, si _a_ y _b_ son distintos de 0, la solución será única e igual _s_=_b_/_a_. Luego, vemos que **una ecuación lineal puede tener una solución, múltiples soluciones o ninguna solución**. Esto también aplica a la ecuación del tipo $a_ix_1+a_2x_2+...+a_nx_n=b$, puesto que es una combinación lineal (por aditividad) de ecuaciones del tipo más simple $a_ix_i=b_i$ y, de ahí, que se extienda la propiedad.  
+Veamos: 
+
+- Puede notarse que si _b_=0 y _a_=0, la ecuación tiene infinitas soluciones. Puesto si bien _b_/_a_ no puede determinarse, se sabe que cualquier número real _s_ puede satisfacer la ecuación (puesto que 0._s_=0). 
+- Asimismo, si _a_=0 y _b_ es distinto de 0,la ecuación no tiene solución (puesto que el producto de cualquier número real _s_ por 0 es 0 y b es distinto a 0). 
+- Por otro lado si, _a_ es distinto de 0 y _b_=0, la ecuación tiene una solución única, _s_=0 (que podríamos llamar trivial). 
+- Por último, si _a_ y _b_ son distintos de 0, la solución será única e igual _s_=_b_/_a_. 
+> 
+Luego, podemos concluir que **una ecuación lineal puede tener una solución, múltiples soluciones o ninguna solución**. Esto también aplica a la ecuación del tipo $a_ix_1+a_2x_2+...+a_nx_n=b$, puesto que es una combinación lineal (por aditividad) de ecuaciones del tipo más simple $a_ix_i=b_i$ y, de ahí, que se extienda la propiedad.  
+
+A la vez, diremos que cualquier solución $s=(s_1,s_2,...,s_n)$ de la ecuación $\sum_{i=1}^{n}a_ix_i=b$ constituye un **vector solución**. Específicamente, durante la primer parte de este taller entenderemos al *concepto de vector como una lista de valores numéricos*. En este caso, será una lista de valores numéricos para la cual el orden de cada uno se asocia con el valor de la incógnita correspondiente (i.e. $x_1=s_1,x_2=s_2,...,x_n=s_n$), de tal manera que si se reemplazan los valores en la ecuación esta se satisface.
 
 ### Sistemas de Ecuaciones Lineales
+
