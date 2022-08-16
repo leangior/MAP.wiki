@@ -107,7 +107,17 @@ $$\begin{align*}
     6x_1-3x_2+4x_3=-13
 \end{align*}$$
 >
-se podrá establecer que $s=(2,3,-4)$ es un vector solución para esta ecuación
+se podrá establecer que $s=(2,3,-4)$ es un vector solución para esta ecuación (verifique)
 
 ### Sistemas de Ecuaciones Lineales
 
+Extendiendo el concepto de ecuación lineal, de manera más general un **sistema de *m* ecuaciones lineales con *n* incógnitas**, es un conjunto de $m$ ecuaciones lineales, cada una con $n$ incógnitas y coeficientes y su correspondiente término independiente. Luego, un sistema de ecuaciones lineales (SEL) puede denotarse mediante:
+>
+$$\begin{align*}
+a_{11}x_1+a_{12}x_2+...+a_{1n}x_n&=b_1 \\
+a_{21}x_1+a_{22}x_2+...+a_{1n}x_n&=b_2 \\
+.& \\ 
+.& \\ 
+.& \\
+a_{m1}x_1+a_{m2}x_2+...+a_{mn}x_n&=b_m \\
+\end{align*}$$
