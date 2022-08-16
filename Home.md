@@ -172,4 +172,8 @@ Utilizando el método de eliminación podemos proceder de la siguiente manera: (
 $$0.04P_2=12000$$
 Operando, puede despejarse el valor $P_2=30000$. Finalmente reemplazando este valor en la primera ecuación puede verficarse que $P_1=70000$, de forma tal que el **vector solución** es $s=(70000,30000)$
 
+>Se quiere determinar el caudal de régimen en para una columna de suelo compuesta por tres horizontes con distinta distribución granulométrica (de ahí distinta conductividad hidraúila). Se sabe conoce el espesor de cada horizonte ($L_1,L_2 y L_3$), se sabe cuál es el potencial en la superficie de cada horizonte ($H_1,H_2 y H_3$) y también se conocen las respectivas conductividades hidraúlicas ($k_1,k_2,k_3$) 
+
+[[https://github.com/leangior/MAP/blob/main/DarcyMix.png]]
+
 #### Tipos de Solución. Sistemas Compatibles (Determinados e Indetermiandos) e Incompatibles
