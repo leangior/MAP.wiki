@@ -174,7 +174,7 @@ Operando, puede despejarse el valor $P_2=30000$. Finalmente reemplazando este va
 
 >Se quiere determinar el caudal de régimen en para una columna de suelo compuesta por tres horizontes con distinta distribución granulométrica (de ahí distinta conductividad hidraúila). Se conoce el espesor de cada horizonte $$L_1,L_2 y L_3$$, se sabe cuál es el potencial en la superficie de cada horizonte $$H_1,H_2 y H_3$$ y también se conocen las respectivas conductividades hidraúlicas $$k_1,k_2,k_3$$ 
 
->Sol: Se entiende por cadual de régimen al caudal permanente que alcanzaría el sistema para que el medio permanezca saturado. En principio podríamos iniciar formulando un diagrama del sistema. 
+> Sol: Se entiende por caudal de régimen al caudal permanente que alcanzaría el sistema para que el medio permanezca saturado. En principio podríamos iniciar formulando un diagrama del sistema.en el que se presente esto y desarrollar las ecuaciones correspondientes 
 
 
 [[https://github.com/leangior/MAP/blob/main/Conductividades.png]]
