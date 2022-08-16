@@ -99,7 +99,7 @@ Veamos:
 > 
 Luego, podemos concluir que **una ecuación lineal puede tener una solución, múltiples soluciones o ninguna solución**. Esto también aplica a la ecuación del tipo $a_ix_1+a_2x_2+...+a_nx_n=b$, puesto que es una combinación lineal (por aditividad) de ecuaciones del tipo más simple $a_ix_i=b_i$ y, de ahí, que se extienda la propiedad.  
 
-A la vez, diremos que cualquier solución $s=(s_1,s_2,...,s_n)$ de la ecuación $$a_1x_1+a_2x_2+....+a_nx_n=b$$, cuya notación puede simplificarse y generalizarse mediante la operación sumatoria medianet $$\sum_{i=1}^{n}a_ix_i=b$$ constituye un **vector solución**. Específicamente, durante la primer parte de este taller entenderemos al *concepto de vector como una lista de valores numéricos*. En este caso, será una lista de valores numéricos para la cual el orden de cada uno se asocia con el valor de la incógnita correspondiente (i.e. $x_1=s_1,x_2=s_2,...,x_n=s_n$), de tal manera que si se reemplazan los valores en la ecuación esta se satisface.
+A la vez, diremos que cualquier solución $s=(s_1,s_2,...,s_n)$ de la ecuación $$a_1x_1+a_2x_2+....+a_nx_n=b$$ cuya notación también puede simplificarse y generalizarse mediante la operación sumatoria  $$\sum_{i=1}^{n}a_ix_i=b$$ constituye un **vector solución**. Específicamente, durante la primer parte de este taller entenderemos al *concepto de vector como una lista de valores numéricos*. En este caso, será una lista de valores numéricos para la cual el orden de cada uno se asocia con el valor de la incógnita correspondiente (i.e. $x_1=s_1,x_2=s_2,...,x_n=s_n$), de tal manera que si se reemplazan los valores en la ecuación esta se satisface.
 
 Así, por ejemplo se nos pide hallar al manos una solución para la ecuación:
 
