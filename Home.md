@@ -213,7 +213,14 @@ Lo que conduce a
 $$N_B=200-N_C$$
 Luego, reemplazando el valor $N_B$ por su expresión en función de $N_C$, en la primer ecuación se obtiene
 $$N_A=100-\dfrac{N_C}{2}$$ 
-FInalmente, como la producción no puede tomar valores negativos $$0<=N_C<=200$$
-Puesto que si $N_C>200$ luego $N_B<0$ lo200-N_C que es una condición que no podría observarse. Así, finalmente el conjunto solución queda determinado mediante
+Finalmente, como la producción no puede tomar valores negativos debe staisfacerse $$0<=N_C<=200$$ 
+Puesto que si $N_C>200$ luego $N_B<0$ que es una condición que no podría observarse (el modelo matemático formulado mediante el SEL representa la producción de bienes y la restricción debe considerarse para formular un conjunto solución adecuado). Así, finalmente el conjunto solución queda determinado mediante el vector
 $$s=(100-\dfrac{N_C}{2},200-N_C,0<=N_c<=200)$$
+
+En este otro ejemplo podríamos notar 2 observaciones fundamentales:
+
+- La cantidad de ecuaciones linealmente independientes es menor a la cantidad de incógnitas (2x3) 
+- El sistema no tiene *solución única*, si no que presenta infinitas soluciones, y en principio estas se encuentran en función de la cantidad $N_C$ 
+
+
 #### Tipos de Solución. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
