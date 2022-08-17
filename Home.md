@@ -304,5 +304,5 @@ $$\begin{align*}
 a_{11}x_1+a_{12}x_2+a_{13}x_3&=b_1 \\
 a_{21}x_1+a_{22}x_2+a_{23}x_2&=b_2 \\
 a_{31}x_1+a_{32}x_2+a_{33}x_2&=b_3
-\end{align*} $$ 
+\end{align*}$$ 
 en cuyo caso podemos demostrar (o intuir al menos) que las ecuaciones describen planos, de forma tal que los casos que podrían observarse quedan dados por lo que se muestra en la figura 4 
