@@ -316,3 +316,7 @@ en cuyo caso podemos demostrar (o intuir al menos) que las ecuaciones describen 
 <p align = "center">
 Fig.3 - Representaciones gráficas posibles de un SEL compuesto por 3 planos
 </p>
+
+Nuevamente, puede mostrarse que la interpretación geométrica de la solución es justamente el conjunto de todas las coordenadas de intersecciones posibles entre estos 3 planos. 
+
+Este tipo de interpretación puede extenderse a sistemas de 4x4 o de mayores dimensiones, para las cuales ya no podremos usar 'la imaginación' (como para poder graficarlos en una hoja), si no mas bien el pensamiento.  
