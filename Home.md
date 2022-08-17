@@ -245,3 +245,5 @@ Luego, se puede observar que:
 
 ### Tipos de Sistemas. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
 
+
+Como se ha visto, un SEL puede presentar un único *vector solución*, más de uno o infinitos o puede no tener solución (o lo que es lo mismo, que sea conjunto vacío)
