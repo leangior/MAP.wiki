@@ -280,3 +280,7 @@ Por ejemplo, si tomamos el primer ejemplo y reordenamos los términos, podríamo
 $$s=(30000,70000)$$
 
 [[https://github.com/leangior/MAP/blob/main/marsupios.png]]
+
+<p align = "center">
+Fig.2 - Representación gráfica del SEL analizado en el ejemplo 1. Existe un único punto de intersección entre ambas rectas, las coordenadas de este punto constituyen el único vector solución y, de ahí, que el sistema sea compatible y determinado
+</p>
