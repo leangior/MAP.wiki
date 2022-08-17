@@ -240,7 +240,7 @@ $$0=2$$
 
 Luego, se puede observar que:
 
-- Los términos de la izquierda de ambas ecuaciones están vinculados linealmente pero no así los de la derecha. Esto es  $$2*(\dfrac{1}{2}x1+2x_2)=x_1+4_x2$$ Sin embargo $$8 \ne 6$$
+- Los términos de la izquierda de ambas ecuaciones están vinculados linealmente pero no así los de la derecha. Esto es  $$2(\dfrac{1}{2}x1+2x_2)=x_1+4_x2$$ Sin embargo $$8 \ne 6$$
 - El sistema no tiene solución 
 
 ### Tipos de Sistemas. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
