@@ -157,8 +157,11 @@ Asimismo, diremos que **toda ecuación equivalente del sistema depende linealmen
 Sol: En primer lugar habremos de identificar el SEL que puede deucirse a partir de esta información. Así, si llamamos $P_1$ a una población de marsupiales y $P_2$ a otra, de acuerdo a la información brindada podremos establecer lo siguiente:
 
 >Las dos especies suman 10^5 individuos:
+
 $$P_1+P_2=10^5$$
+
 >Se proyecta un crecimiento conjunto de 7800 individuos, al 9% anual en una especie y 5% anual en otra:
+
 $$0.09P_1+0.05P_2=7800$$
 
 En consecuencia se obtiene un SEL de 2 ecuaciones, con 2 incógnitas:
