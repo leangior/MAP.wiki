@@ -243,6 +243,14 @@ Luego, se puede observar que:
 - Los términos de la izquierda de ambas ecuaciones están vinculados linealmente pero no así los de la derecha. Esto es  $$2(\dfrac{1}{2}x1+2x_2)=x_1+4x_2$$ Sin embargo $$8 \ne 6$$
 - El sistema no tiene solución 
 
+Es más, si reordenamos los términos podremos comprobar que ambas ecuaciones conforman dos rectas paralelas (i.e. la misma pendiente) pero con distinta ordenada al origen
+
+$$\begin{align}
+\-dfrac{1}{4}x_1+2=x_2 \\
+\-dfrac{1}{4}x_1+\dfrac{3}{2}=x_2 
+\end{align}$$
+
+En el apartado siguiente profundizaremos brevemente sobre este significado geométrico.
 ### Tipos de Sistemas. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
 
 
