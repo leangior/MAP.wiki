@@ -220,7 +220,7 @@ $$s=(100-\dfrac{N_C}{2},200-N_C,0<=N_c<=200)$$
 En este otro ejemplo podríamos notar 2 observaciones fundamentales:
 
 - La cantidad de ecuaciones linealmente independientes es menor a la cantidad de incógnitas (2x3) 
-- El sistema no tiene *solución única*, si no que presenta infinitas soluciones, y en principio estas se encuentran en función de la cantidad $N_C$ 
+- El sistema no tiene *solución única*, si no que presenta **infinitas soluciones**, y *en principio estas se encuentran en función de la cantidad $N_C$* 
 
 
 #### Tipos de Solución. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
