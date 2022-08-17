@@ -151,7 +151,7 @@ Asimismo, diremos que **toda ecuación equivalente del sistema depende linealmen
 
 ##### Ejemplo 1. Estimación del número de individuos de 2 poblaciones a partir del conocimiento del total de individuos de ambas y su proyección de crecimiento anual
 
-> En una isla la población de 2 especies de Marsupiales asciende a $10^5$ individuos. Por otro lado se ha proyectado que el crecimiento anual de una de estas poblaciones será del 9%, mientras que la otra crecerá a un ritmo del 5%, de manera tal que si se suman las proyecciones se estima que a fin de año habrá 7800 individuos más en la isla, considerando ambas especies.
+> En una isla la población de 2 especies de Marsupiales asciende a $10^5$ individuos. Por otro lado se ha proyectado que el crecimiento anual de una de estas poblaciones será del 5%, mientras que la otra crecerá a un ritmo del 9%, de manera tal que si se suman las proyecciones se estima que a fin de año habrá 7800 individuos más en la isla, considerando ambas especies.
 >
 
 Sol: En primer lugar habremos de identificar el SEL que puede deucirse a partir de esta información. Así, si llamamos $P_1$ a una población de marsupiales y $P_2$ a otra, de acuerdo a la información brindada podremos establecer lo siguiente:
@@ -160,20 +160,22 @@ Sol: En primer lugar habremos de identificar el SEL que puede deucirse a partir 
 
 $$P_1+P_2=10^5$$
 
->Se proyecta un crecimiento conjunto de 7800 individuos, al 9% anual en una especie y 5% anual en otra:
+>Se proyecta un crecimiento conjunto de 7800 individuos, al 5% anual en una especie y al 9% anual en otra:
 
-$$0.09P_1+0.05P_2=7800$$
+$$0.05P_1+0.09P_2=7800$$
 
 > En consecuencia se obtiene un SEL de 2 ecuaciones, con 2 incógnitas:
 
 $$\begin{align*}
 P_1+P_2&=10^5 \\
-0.09P_1+0.05P_2&=7800
+0.05P_1+0.09P_2&=7800
 \end{align*}$$
 
-Utilizando el método de eliminación podemos proceder de la siguiente manera: (a) multiplicamos la primer ecuación por 0.09 y (b) le restamos la segunda ecuación (es decir, multiplicamos por -1 a esta última y se la sumamos a la primera multiplicada por 0.09), obteniendo la ecuación equivalente:
-$$0.04P_2=12000$$
-Operando, puede despejarse el valor $P_2=30000$. Finalmente reemplazando este valor en la primera ecuación puede verficarse que $P_1=70000$, de forma tal que el **vector solución** es $$s=(70000,30000)$$.
+Utilizando el método de eliminación podemos proceder de la siguiente manera: (a) multiplicamos la primer ecuación por 0.05 y (b) le restamos la segunda ecuación (es decir, multiplicamos por -1 a esta última y se la sumamos a la primera multiplicada por 0.05), obteniendo la ecuación equivalente:
+$$-0.04P_2=-2800$$
+que también es equivalente a
+$$0.04P_2=2800$$
+Así, puede despejarse el valor $P_2=70000$. Finalmente, reemplazando este valor en la primera ecuación puede verficarse que $P_1=30000$, de forma tal que el **vector solución** es $$s=(30000,70000)$$.
 
 En este simple ejemplo podríamos notar 2 observaciones fundamentales:
 
@@ -266,3 +268,15 @@ Por otro lado, de acuerdo a lo que pudimos observar:
 - Un SEL de $mxn$ para el cual $m=n$ y todas las ecuaciones sean linealmente independientes será compatible y determinado
 - Un SEL de $mxn$ para el cual $m$ $<$ $n$ y todas las ecuaciones sean linealmente independientes será compatible e indeterminado 
 - Un SEL para el cual los coeficientes de las variables sean proporcionales pero no así los términos independientes será incompatible
+
+Al mismo tiempo, es posible mostrar el significado o interpretación geométrica del conjunto solución de un SEL. Por ejemplo, se sabe que
+$$\begin{align*}
+a_{11}x_1+a_{12}x_2&=b_1 \\
+a_{11}x_1+a_{12}x_2&=b_2
+\end{align*}$$ 
+es un SEL de 2x2. Bien puede advertirse que cada ecuación representa una recta (quizás reordenando los términos esto sea más evidente apra cualquiera). Luego la pregunta es ¿es posible definir si un sistema es compatible (determinado o indeterminado) o incompatible mediante su representación gráfica? La respuesa es sí. 
+
+Por ejemplo, si tomamos el primer ejemplo y reordenamos los términos, podríamos ver que ambas rectas se intersectan en un único punto, el cual es justamente está conformado por las coordenadas del *vector solucion* 
+$$s=(30000,70000)$$
+
+[[https://github.com/leangior/MAP/blob/main/marsupios.png]]
