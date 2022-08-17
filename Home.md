@@ -248,8 +248,8 @@ Luego, se puede observar que:
 Es más, si reordenamos los términos podremos comprobar que ambas ecuaciones conforman dos rectas paralelas (i.e. la misma pendiente) pero con distinta ordenada al origen
 
 $$\begin{align}
-\-dfrac{1}{4}x_1+2=x_2 \\
-\-dfrac{1}{4}x_1+\dfrac{3}{2}=x_2 
+-\dfrac{1}{4}x_1+2=x_2 \\
+-\dfrac{1}{4}x_1+\dfrac{3}{2}=x_2 
 \end{align}$$
 
 En el apartado siguiente profundizaremos brevemente sobre este significado geométrico.
@@ -270,10 +270,12 @@ Por otro lado, de acuerdo a lo que pudimos observar:
 - Un SEL para el cual los coeficientes de las variables sean proporcionales pero no así los términos independientes será incompatible
 
 Al mismo tiempo, es posible mostrar el significado o interpretación geométrica del conjunto solución de un SEL. Por ejemplo, se sabe que
+
 $$\begin{align*}
 a_{11}x_1+a_{12}x_2&=b_1 \\
 a_{21}x_1+a_{22}x_2&=b_2
 \end{align*}$$ 
+
 es un SEL de 2x2. Bien puede advertirse que cada ecuación representa una recta (quizás reordenando los términos esto sea más evidente apra cualquiera). Luego la pregunta es ¿es posible definir si un sistema es compatible (determinado o indeterminado) o incompatible mediante su representación gráfica? La respuesa es sí. 
 
 Por ejemplo, si tomamos el primer ejemplo y reordenamos los términos, podríamos ver que ambas rectas se intersectan en un único punto, el cual es justamente está conformado por las coordenadas del **vector solucion** 
