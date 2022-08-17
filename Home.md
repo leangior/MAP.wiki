@@ -222,6 +222,13 @@ En este otro ejemplo podríamos notar 2 observaciones fundamentales:
 - La cantidad de ecuaciones linealmente independientes es menor a la cantidad de incógnitas (2x3) 
 - El sistema no tiene *solución única*, si no que presenta **infinitas soluciones**, y *en principio estas se encuentran en función de la cantidad* $N_C$ 
 
-####
+##### Ejemplo 3. Cuando no hay solución!
+
+> Supongamos que a partir de un enunciado se puede formualr el siguiente SEL
+
+$$\begin{align}
+\dfrac{1}{2}x_1+2X_2&=4 \\
+x_1+4x_2=6
+\end{align}$$
 
 ### Tipos de Solución. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
