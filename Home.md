@@ -164,7 +164,7 @@ $$P_1+P_2=10^5$$
 
 $$0.09P_1+0.05P_2=7800$$
 
-En consecuencia se obtiene un SEL de 2 ecuaciones, con 2 incógnitas:
+> En consecuencia se obtiene un SEL de 2 ecuaciones, con 2 incógnitas:
 
 $$\begin{align*}
 P_1+P_2&=10^5 \\
