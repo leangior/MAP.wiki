@@ -149,7 +149,7 @@ la suma de 2 ecuaciones o más produce otra *ecuación equivalente*. En consecue
 
 Asimismo, diremos que **toda ecuación equivalente del sistema depende linealmente de alguna de las ecuaciones de este** (pues es una combinación lineal que surge de sumar un múltiplo de una ecuación a otra). La noción de dependencia lineal será útil para identificar si en un SEL que se nos presente, alguna de estas ecuaciones es equivalente od epende linealmente de otras. Puesto que esto tiene fuertes implicancias en el tipo de solución que el SEL pueda presentar.
 
-#### Ejemplo 1. Estimación del número de individuos de 2 poblaciones a partir del conocimiento del total de individuos de ambas y su proyección de crecimiento anual
+##### Ejemplo 1. Estimación del número de individuos de 2 poblaciones a partir del conocimiento del total de individuos de ambas y su proyección de crecimiento anual
 
 > En una isla la población de 2 especies de Marsupiales asciende a $10^5$ individuos. Por otro lado se ha proyectado que el crecimiento anual de una de estas poblaciones será del 9%, mientras que la otra crecerá a un ritmo del 5%, de manera tal que si se suman las proyecciones se estima que a fin de año habrá 7800 individuos más en la isla, considerando ambas especies.
 >
@@ -179,7 +179,7 @@ En este simple ejemplo podríamos notar 2 observaciones fundamentales:
 
 Esto se último se puede generalizar, puesto que mediante el uso de coefiecientes generalizados del tipo $a_{ij} y operación por eliminación se obtiene la demostración. Luego, al introducir el concepto de matriz y las reglas básicas del álgebra matricial, tanto como la representación matricial de un SEL, veremos que esto puede extenderse a cualquier SEL de _m_ ecuaciones y _n_ incógnitas cuando _m_=_n_ y las ecuaciones sean linealmente independientes. De aquí que en cursos de nivel secundario se nos repitiera que el **sistema tiene solución única si la cantidad de incógnitas es igual a la cantidad de ecuaciones linealmente independientes**. 
 
-#### Ejemplo 2. Estimación de stock disponible de recursos en función del rendimiento específico y el stock disponible de insumos para la producción
+##### Ejemplo 2. Estimación de stock disponible de recursos en función del rendimiento específico y el stock disponible de insumos para la producción
 
 > En un experimento agro-ecológico se desea inicialmente producir tres tipos distintos de pasturas para luego realizar algunas pruebas. Para realizar esto se conocen los requerimientos de consumo de agua y abono, por parte de cada una de ellas, y se dispone de un stock limitado de insumos. En este caso específico:
 > - Cada Kg de cultivo de las pasturas A,B y C requiere 2, 3 y 4 litros de agua, respectivamente. 
@@ -222,5 +222,6 @@ En este otro ejemplo podríamos notar 2 observaciones fundamentales:
 - La cantidad de ecuaciones linealmente independientes es menor a la cantidad de incógnitas (2x3) 
 - El sistema no tiene *solución única*, si no que presenta **infinitas soluciones**, y *en principio estas se encuentran en función de la cantidad* $N_C$ 
 
+####
 
-#### Tipos de Solución. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
+### Tipos de Solución. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
