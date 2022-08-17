@@ -295,7 +295,7 @@ Es más, podríamos extender el análisis considerando las distintas represenatc
 Fig.3 - Representaciones gráficas posibles de un SEL compuesto por 2 rectas
 </p>
 
-Esto es, el conjunto de soluciones posibles estará dado por todos los puntos que se encuentren en la intersecciónd e ambas rectas. Luego existen tres posibilidades: 
+Esto es, el conjunto de soluciones posibles estará dado por todos los puntos que se encuentren en la intersección de ambas rectas. Luego existen tres posibilidades: 
 
 - (a) que se intersecten en un único punto (solución única, compatible y determinado)
 - (b) que se intersecten en maś de un punto, y en este caso es fácil concluir que esto implica que *sean la misma recta* y,de ahí, que tenga infinitas soluciones (compatible e indeterminado)
@@ -309,4 +309,10 @@ a_{21}x_1+a_{22}x_2+a_{23}x_2&=b_2 \\
 a_{31}x_1+a_{32}x_2+a_{33}x_2&=b_3
 \end{align*}$$ 
 
-en cuyo caso podemos demostrar (o intuir al menos) que las ecuaciones describen planos, de forma tal que los casos que podrían observarse quedan dados por lo que se muestra en la figura 4 
+en cuyo caso podemos demostrar (o intuir al menos) que las ecuaciones describen planos, de forma tal que los casos que podrían observarse quedan dados por lo que se muestra en la fig. 4
+
+[[https://github.com/leangior/MAP/blob/main/PlanosSels.png]] 
+
+<p align = "center">
+Fig.3 - Representaciones gráficas posibles de un SEL compuesto por 3 planos
+</p>
