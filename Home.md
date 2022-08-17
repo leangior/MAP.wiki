@@ -300,9 +300,11 @@ Esto es, el conjunto de soluciones posibles estará dado por todos los puntos qu
 - (c) que sean rectas paralelas, de forma tal que en un espacio euclidiano no existe intersección y, de ahí, que no tenga solución 
 
 Esta observación también podría extenderse a un SEL de 3x3, del tipo 
+
 $$\begin{align*}
 a_{11}x_1+a_{12}x_2+a_{13}x_3&=b_1 \\
 a_{21}x_1+a_{22}x_2+a_{23}x_2&=b_2 \\
 a_{31}x_1+a_{32}x_2+a_{33}x_2&=b_3
 \end{align*}$$ 
+
 en cuyo caso podemos demostrar (o intuir al menos) que las ecuaciones describen planos, de forma tal que los casos que podrían observarse quedan dados por lo que se muestra en la figura 4 
