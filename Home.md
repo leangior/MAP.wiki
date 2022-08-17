@@ -272,7 +272,7 @@ Por otro lado, de acuerdo a lo que pudimos observar:
 Al mismo tiempo, es posible mostrar el significado o interpretación geométrica del conjunto solución de un SEL. Por ejemplo, se sabe que
 $$\begin{align*}
 a_{11}x_1+a_{12}x_2&=b_1 \\
-a_{11}x_1+a_{12}x_2&=b_2
+a_{21}x_1+a_{22}x_2&=b_2
 \end{align*}$$ 
 es un SEL de 2x2. Bien puede advertirse que cada ecuación representa una recta (quizás reordenando los términos esto sea más evidente apra cualquiera). Luego la pregunta es ¿es posible definir si un sistema es compatible (determinado o indeterminado) o incompatible mediante su representación gráfica? La respuesa es sí. 
 
@@ -290,11 +290,19 @@ Es más, podríamos extender el análisis considerando las distintas represenatc
 [[https://github.com/leangior/MAP/blob/main/SELsRectas.png]]
 
 <p align = "center">
-Fig.2 - Representaciones gráficas posibles de un SEL compuesto por 2 rectas
+Fig.3 - Representaciones gráficas posibles de un SEL compuesto por 2 rectas
 </p>
 
 Esto es, el conjunto de soluciones posibles estará dado por todos los puntos que se encuentren en la intersecciónd e ambas rectas. Luego existen tres posibilidades: 
 
 - (a) que se intersecten en un único punto (solución única, compatible y determinado)
 - (b) que se intersecten en maś de un punto, y en este caso es fácil concluir que esto implica que *sean la misma recta* y,de ahí, que tenga infinitas soluciones (compatible e indeterminado)
-- (c) que sean rectas paralelas, de forma tal que en un espacio euclidiano no existe intersección y, de ahí, que no tenga solución  
+- (c) que sean rectas paralelas, de forma tal que en un espacio euclidiano no existe intersección y, de ahí, que no tenga solución 
+
+Esta observación también podría extenderse a un SEL de 3x3, del tipo 
+$$\begin{align*}
+a_{11}x_1+a_{12}x_2+a_{13}x_3&=b_1 \\
+a_{21}x_1+a_{22}x_2+a_{23}x_2&=b_2 \\
+a_{31}x_1+a_{32}x_2+a_{33}x_2&=b_3
+\end{align*} $$ 
+en cuyo caso podemos demostrar (o intuir al menos) que las ecuaciones describen planos, de forma tal que los casos que podrían observarse quedan dados por lo que se muestra en la figura 4 
