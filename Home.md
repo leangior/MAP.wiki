@@ -186,7 +186,7 @@ Esto se último se puede generalizar, puesto que mediante el uso de coefieciente
 > - Cada kg de cultivo de las pasturas A,B y C requiere 2, 2 y 3 gramos de abono, respectivamente. 
 > - Se disponen de 800 litros de agua y 600 gr de abono 
 
-Sol: Nuevamente, debemos identificar el SEL. Así si llamamos $N_A,N_B$ y N_C$ a la producción total por cada pastura, podríamos proceder considerando los datos que nos han brindado. Organicemos la información y formulemos el modelo matemático para realizar esta estimación, sobre la base de un SEL:
+Sol: Nuevamente, debemos identificar el SEL. Así si llamamos $N_A,N_B$ y $N_C$ a la producción total por cada pastura, podríamos proceder considerando los datos que nos han brindado. Organicemos la información y formulemos el modelo matemático para realizar esta estimación, sobre la base de un SEL:
 
 > - Cada Kg de cultivo de las pasturas A,B y C requiere 2, 3 y 4 litros de agua y además se disponen de 800 litros. Lo que puede formalizarse mediante:
 
