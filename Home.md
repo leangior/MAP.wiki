@@ -203,7 +203,7 @@ $$\begin{align}
 > Así, la estimación puede realizarse hallando la solución del SEL:
 
 $$\begin{align}
-2N_A+3N_B+4N_C=800
+2N_A+3N_B+4N_C=800 \\
 2N_A+2N_B+3N_C=600
 \end{align}$$
 
