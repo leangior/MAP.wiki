@@ -292,3 +292,9 @@ Es más, podríamos extender el análisis considerando las distintas represenatc
 <p align = "center">
 Fig.2 - Representaciones gráficas posibles de un SEL compuesto por 2 rectas
 </p>
+
+Esto es, el conjunto de soluciones posibles estará dado por todos los puntos que se encuentren en la intersecciónd e ambas rectas. Luego existen tres posibilidades: 
+
+- (a) que se intersecten en un único punto (solución única, compatible y determinado)
+- (b) que se intersecten en maś de un punto, y en este caso es fácil concluir que esto implica que *sean la misma recta* y,de ahí, que tenga infinitas soluciones (compatible e indeterminado)
+- (c) que sean rectas paralelas, de forma tal que en un espacio euclidiano no existe intersección y, de ahí, que no tenga solución  
