@@ -252,7 +252,7 @@ $$\begin{align}
 
 En el apartado siguiente profundizaremos brevemente sobre este significado geométrico.
 
-### Tipos de Sistemas. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
+### Tipos de SELs y soluciones
 
 
 Como se ha visto, un SEL puede presentar un único *vector solución*, más de uno (o infinitos) o puede no tener solución (o lo que es lo mismo, que sea conjunto vacío). Esto conduce a la siguiente clasificación:
@@ -264,5 +264,5 @@ Como se ha visto, un SEL puede presentar un único *vector solución*, más de u
 Por otro lado, de acuerdo a lo que pudimos observar:
 
 - Un SEL de $mxn$ para el cual $m=n$ y todas las ecuaciones sean linealmente independientes será compatible y determinado
-- Un SEL de $mxn$ para el cual $m<n$ y todas las ecuaciones sean linealmente independientes será compatible e indeterminado 
+
 - Un SEL para el cual los coeficientes de las variables sean proporcionales pero no así los términos independientes será incompatible
