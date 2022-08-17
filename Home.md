@@ -234,13 +234,14 @@ $$\begin{align}
 x_1+4x_2&=6
 \end{align}$$
 
-Si procedemos de acuerdo al método de eliminación bien pudiera multiplicarse por 2 la primer ecuación y luego restarle la primera. Así, es fácil observar que se arriba a una igualdad que resulta en un *absurdo*, esto es:
+Si procedemos de acuerdo al método de eliminación bien pudiera multiplicarse por 2 la primer ecuación y luego restarle la primera. Así, es fácil observar que se arriba a una igualdad que resulta en un *absurdo*. Dicho de otro modo, procediendo por el método de eliminación pueden eliminarse todas las incógnitas pero no los términos independientes. Esto es:
 
 $$0=2$$
 
 Luego, se puede observar que:
 
-> - Los términos de la izquierda de ambas ecuaciones están vinculados linealmente pero no así los de la derecha $$2*(\dfrac{1}{2}x1+2x_2)=x_1+4_x2$$ pero $$8 \ne 6$$
+- Los términos de la izquierda de ambas ecuaciones están vinculados linealmente pero no así los de la derecha. Esto es  $$2*(\dfrac{1}{2}x1+2x_2)=x_1+4_x2$$ Sin embargo $$8 \ne 6$$
+- El sistema no tiene solución 
 
-El sistema no tiene solución 
 ### Tipos de Sistemas. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
+
