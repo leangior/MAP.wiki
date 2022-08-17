@@ -208,7 +208,7 @@ $$\begin{align}
 \end{align}$$
 
 Para esto se procede por método de eliminación, por ejemplo restando la segunda ecuación a la primera, de manera tal que se elimina $N_A$
-$$$N_B+N_C=200$
+$$N_B+N_C=200$
 Lo que conduce a
 $$N_B=200-N_C$$
 #### Tipos de Solución. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
