@@ -227,8 +227,11 @@ En este otro ejemplo podríamos notar 2 observaciones fundamentales:
 > Supongamos que a partir de un enunciado se puede formualr el siguiente SEL
 
 $$\begin{align}
-\dfrac{1}{2}x_1+2X_2&=4 \\
-x_1+4x_2=6
+\dfrac{1}{2}x_1+2x_2&=4 \\
+x_1+4x_2&=6
 \end{align}$$
 
+Si procedemos de acuerdo al método de eliminación bien pudiera multiplicarse por 2 la primer ecuación y luego restarle la primera. Así, es fácil observar que se arriba a una igualdad que resulta en un *absurdo*, esto es:
+
+$$0=2$$
 ### Tipos de Solución. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
