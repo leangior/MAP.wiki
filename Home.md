@@ -170,7 +170,7 @@ P_1+P_2&=10^5 \\
 
 Utilizando el método de eliminación podemos proceder de la siguiente manera: (a) multiplicamos la primer ecuación por 0.09 y (b) le restamos la segunda ecuación (es decir, multiplicamos por -1 a esta última y se la sumamos a la primera multiplicada por 0.09), obteniendo la ecuación equivalente:
 $$0.04P_2=12000$$
-Operando, puede despejarse el valor $P_2=30000$. Finalmente reemplazando este valor en la primera ecuación puede verficarse que $P_1=70000$, de forma tal que el **vector solución** es $s=(70000,30000)$.
+Operando, puede despejarse el valor $P_2=30000$. Finalmente reemplazando este valor en la primera ecuación puede verficarse que $P_1=70000$, de forma tal que el **vector solución** es $$s=(70000,30000)$$.
 
 En este simple ejemplo podríamos notar 2 observaciones fundamentales:
 
@@ -214,7 +214,7 @@ $$N_B=200-N_C$$
 Luego, reemplazando el valor $N_B$ por su expresión en función de $N_C$, en la primer ecuación se obtiene
 $$N_A=100-\dfrac{N_C}{2}$$ 
 Finalmente, como la producción no puede tomar valores negativos debe staisfacerse $$0<=N_C<=200$$ 
-Puesto que si $N_C>200$ luego $N_B<0$ que es una condición que no podría observarse (el modelo matemático formulado mediante el SEL representa la producción de bienes y la restricción debe considerarse para formular un conjunto solución adecuado). Así, finalmente el conjunto solución queda determinado mediante el vector
+Puesto que si $N_C>200$ luego $N_B<0$ que es una condición que no podría observarse (el modelo matemático formulado mediante el SEL representa la producción de bienes y la restricción debe considerarse para formular un conjunto solución adecuado). Así, finalmente el  **vector solución** es
 $$s=(100-\dfrac{N_C}{2},200-N_C,0<=N_c<=200)$$
 
 En este otro ejemplo podríamos notar 2 observaciones fundamentales:
