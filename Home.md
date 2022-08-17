@@ -276,11 +276,19 @@ a_{11}x_1+a_{12}x_2&=b_2
 \end{align*}$$ 
 es un SEL de 2x2. Bien puede advertirse que cada ecuación representa una recta (quizás reordenando los términos esto sea más evidente apra cualquiera). Luego la pregunta es ¿es posible definir si un sistema es compatible (determinado o indeterminado) o incompatible mediante su representación gráfica? La respuesa es sí. 
 
-Por ejemplo, si tomamos el primer ejemplo y reordenamos los términos, podríamos ver que ambas rectas se intersectan en un único punto, el cual es justamente está conformado por las coordenadas del *vector solucion* 
+Por ejemplo, si tomamos el primer ejemplo y reordenamos los términos, podríamos ver que ambas rectas se intersectan en un único punto, el cual es justamente está conformado por las coordenadas del **vector solucion** 
 $$s=(30000,70000)$$
 
 [[https://github.com/leangior/MAP/blob/main/marsupios.png]]
 
 <p align = "center">
 Fig.2 - Representación gráfica del SEL analizado en el ejemplo 1. Existe un único punto de intersección entre ambas rectas, las coordenadas de este punto constituyen el único vector solución y, de ahí, que el sistema sea compatible y determinado
+</p>
+
+Es más, podríamos extender el análisis considerando las distintas represenatciones gráficas de SELs compuestos por 2 rectas, así podríamos observar y concluir lo que se muestra en la fig. 3
+
+[[https://github.com/leangior/MAP/blob/main/SELsRectas.png]]
+
+<p align = "center">
+Fig.2 - Representaciones gráficas posibles de un SEL compuesto por 2 rectas
 </p>
