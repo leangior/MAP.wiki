@@ -199,4 +199,16 @@ $$\begin{align}
 $$\begin{align}
 2N_A+2N_B+3N_C=600
 \end{align}$$
+
+> Así, la estimación puede realizarse hallando la solución del SEL:
+
+$$\begin{align}
+2N_A+3N_B+4N_C=800
+2N_A+2N_B+3N_C=600
+\end{align}$$
+
+Para esto se procede por método de eliminación, por ejemplo restando la segunda ecuación a la primera, de manera tal que se elimina $N_A$
+$$$N_B+N_C=200$
+Lo que conduce a
+$$N_B=200-N_C$$
 #### Tipos de Solución. Sistemas Compatibles (Determinados e Indeterminados) e Incompatibles
