@@ -340,27 +340,27 @@ Fig.5 - Flujo vertical en un suelo estratificado (extraído de Muñoz carpena y 
 > A partir de la ley de Darcy, y lo expuesto en la figura y el enunciado, se sabe que en cada uno de los 2 estratos debe cumplirse
 
 $$\begin{align}
-Q&=\dfrac{(H_1-H_2)}{L_1}k_{s1} \\
-Q&=\dfrac{(H_2-H_3)}{L_2}k_{s2}
+q&=\dfrac{(H_1-H_2)}{L_1}k_{s1} \\
+q&=\dfrac{(H_2-H_3)}{L_2}k_{s2}
 \end{align}$$
 
 reordenando los términos se obtiene un sistema de 2 ecuaciones y 1 sola incógnita
 
 $$\begin{align}
-Q \dfrac{k_{s1}}{L_1}&=(H_1-H_2) \\
-Q \dfrac{k_{s2}}{L_2}&=(H_2-H_3)
+q \dfrac{k_{s1}}{L_1}&=(H_1-H_2) \\
+q \dfrac{k_{s2}}{L_2}&=(H_2-H_3)
 \end{align}$$
 
 Por aditividad si sumamos todas las ecuaciones podremos comprobar que
 
-$$Q(\dfrac{k_{s1}}{L_1}+\dfrac{k_{s2}}{L_2}) = H_1 - H_3$$
+$$q(\dfrac{k_{s1}}{L_1}+\dfrac{k_{s2}}{L_2}) = H_1 - H_3$$
 
 y finalmente, computar:
 
-$$Q =\dfrac{H_1 - H_3}{\dfrac{k_{s1}}{L_1}+\dfrac{k_{s2}}{L_2}}$$
+$$q =\dfrac{H_1 - H_3}{\dfrac{k_{s1}}{L_1}+\dfrac{k_{s2}}{L_2}}$$
 
 que es la **solución** del sistema.
 
 Asimismo, puede comprobarse que si el sistema estuviera compuesto por N estratos, la solución queda dada mediante
 
-$$Q =\dfrac{H_1 - H_{N+1}}{\sum_{i=1}^{i=N}\dfrac{k_{si}}{L_i}}$$
+$$q =\dfrac{H_1 - H_{N+1}}{\sum_{i=1}^{i=N}{\dfrac{k_{si}}{L_i}}}$$
