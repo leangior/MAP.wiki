@@ -145,7 +145,7 @@ a_{21}x_1+a_{22}x_2+...+a_{1n}x_n&=b_2 \\
 a_{m1}x_1+a_{m2}x_2+...+a_{mn}x_n&=b_m \\
 \end{align*}$$
 
-la suma de 2 ecuaciones o más produce otra *ecuación equivalente*. En consecuencia, puede operarse en el sistema multiplicando ecuaciones por cualquier escalar _k_ y sumando/restando ecuaciones, de forma tal que se obtengan ecuaciones equivalentes en las cuales se hallan eliminado incógnitas, pudiendo despejar el valor de otras. 
+la suma de 2 ecuaciones o más produce otra *ecuación equivalente*. En consecuencia, puede operarse en el sistema multiplicando ecuaciones por cualquier escalar _k_ y sumando/restando ecuaciones, de forma tal que se obtengan ecuaciones equivalentes en las cuales se hayan eliminado incógnitas, pudiendo despejar el valor de otras. 
 
 Asimismo, diremos que **toda ecuación equivalente del sistema depende linealmente de alguna de las ecuaciones de este** (pues es una combinación lineal que surge de sumar un múltiplo de una ecuación a otra). La noción de dependencia lineal será útil para identificar si en un SEL que se nos presente, alguna de estas ecuaciones es equivalente od epende linealmente de otras. Puesto que esto tiene fuertes implicancias en el tipo de solución que el SEL pueda presentar.
 
