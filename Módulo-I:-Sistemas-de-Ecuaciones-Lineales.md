@@ -323,6 +323,8 @@ Nuevamente, puede mostrarse que la interpretación geométrica de la solución e
 
 Este tipo de interpretación puede extenderse a sistemas de 4x4 o de mayores dimensiones, para las cuales ya no podremos usar 'la imaginación' (como para poder graficarlos en una hoja) pero claramente sí nuestra capacidad de pensar. 
 
-#### Sistemas sobredeterminados
+#### Sistemas sobredeterminados 
 
-Llamaremos sobredeterminado a aquellos SELS para los cuales el número de ecuaciones linealmente independiente sea mayor al de incógnitas. En algunos casos, la formulación de este tipo de sistemas tiene aplicaciones importantes en ciencias e ingeniería, como por ejemplo para el cálculo de flujos en régimen permanente (constantes), si las relaciones que los definen son lineales. 
+Llamaremos sobredeterminado a aquellos SELS para los cuales el número de ecuaciones linealmente independiente sea mayor al de incógnitas. En muchos casos estos sistemas no tienen solución y, de ahí, que en este curso no nos enfoquemos en su estudio en profundidad. En algunos casos, la formulación de este tipo de sistemas tiene aplicaciones importantes en ciencias e ingeniería, como por ejemplo para el cálculo de flujos en régimen permanente (constantes), si las relaciones que los definen son lineales.
+
+##### Ejemplo 4. Cálculo del flujo de régimen en un medio saturado compuesto por distintos estratos en serie, conociendo el valor de las conductividades hidraúlicas de cada estrato y del potencial hidraúlico en sus bordes 
