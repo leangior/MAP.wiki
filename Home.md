@@ -44,7 +44,7 @@ En efecto, existen numerosos ejemplos de sistemas físicos para los cuales el fl
 
 >
 
-[[https://github.com/leangior/MAP/blob/main/DarcyMix.png]]
+[[https://github.com/leangior/MAP/blob/main/imgs/DarcyMix.png]]
 
 $$\begin{align*}
     v.A=Q \space \space ; \space \space v &= k \dfrac{\Delta h}{\Delta L} \\
@@ -281,7 +281,7 @@ es un SEL de 2x2. Bien puede advertirse que cada ecuación representa una recta 
 Por ejemplo, si tomamos el primer ejemplo y reordenamos los términos, podríamos ver que ambas rectas se intersectan en un único punto, el cual es justamente está conformado por las coordenadas del **vector solucion** 
 $$s=(30000,70000)$$
 
-[[https://github.com/leangior/MAP/blob/main/marsupios.png]]
+[[https://github.com/leangior/MAP/blob/main/imgs/marsupios.png]]
 
 <p align = "center">
 Fig.2 - Representación gráfica del SEL analizado en el ejemplo 1. Existe un único punto de intersección entre ambas rectas, las coordenadas de este punto constituyen el único vector solución y, de ahí, que el sistema sea compatible y determinado
@@ -289,7 +289,7 @@ Fig.2 - Representación gráfica del SEL analizado en el ejemplo 1. Existe un ú
 
 Es más, podríamos extender el análisis considerando las distintas represenatciones gráficas de SELs compuestos por 2 rectas, así podríamos observar y concluir lo que se muestra en la fig. 3
 
-[[https://github.com/leangior/MAP/blob/main/SELsRectas.png]]
+[[https://github.com/leangior/MAP/blob/main/imgs/SELsRectas.png]]
 
 <p align = "center">
 Fig.3 - Representaciones gráficas posibles de un SEL compuesto por 2 rectas
@@ -311,7 +311,7 @@ a_{31}x_1+a_{32}x_2+a_{33}x_2&=b_3
 
 en cuyo caso podemos demostrar (o intuir al menos) que las ecuaciones describen planos, de forma tal que los casos que podrían observarse quedan dados por lo que se muestra en la fig. 4
 
-[[https://github.com/leangior/MAP/blob/main/PlanosSels.png]] 
+[[https://github.com/leangior/MAP/blob/main/imgs/PlanosSels.png]] 
 
 <p align = "center">
 Fig.3 - Representaciones gráficas posibles de un SEL compuesto por 3 planos
