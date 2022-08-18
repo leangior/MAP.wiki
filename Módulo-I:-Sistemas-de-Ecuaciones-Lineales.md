@@ -357,5 +357,10 @@ $$Q(\dfrac{k_{s1}}{L_1}+\dfrac{k_{s2}}{L_2}) = H_1 - H_3$$
 
 y finalmente, computar:
 
-$$Q =\dfrac{(H_1 - H_3)}{(\dfrac{k_{s1}}{L_1}+\dfrac{k_{s2}}{L_2})}$$
+$$Q =\dfrac{H_1 - H_3}{\dfrac{k_{s1}}{L_1}+\dfrac{k_{s2}}{L_2}}$$
 
+que es la **solución** del sistema.
+
+Asimismo, puede comprobarse que si el sistema estuviera compuesto por N estratos, la solución queda dada mediante
+
+$$Q =\dfrac{H_1 - H_{N+1}}{\sum_{i=1}^{i=N}\dfrac{k_{si}}{L_i}}$$
