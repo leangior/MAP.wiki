@@ -347,10 +347,10 @@ Q=\dfrac{(H_2-H_3)}{L_2}k_{s2}
 reordenando los términos se obtiene
 
 $$\begin{align}
-\dfrac_{s1}{L_1}=(H_1-H_2) \\
-\dfrac_{s2}{L_2}=(H_2-H_3)
+Q \dfrac{k_{s1}}{L_1}=(H_1-H_2) \\
+Q \dfrac{k_{s2}}{L_2}=(H_2-H_3)
 \end{align}$$
 
 finalmente, por aditividad si sumamos todas las ecuaciones podremos comprobar que
 
-$$Q \sum{i=1}^{2} \dfrac_{s2}{L_2} = H_1 - H_3$$
+$$Q \sum{i=1}^{2} \dfrac{k_{si}}{L_i} = H_1 - H_3$$
