@@ -347,8 +347,8 @@ Q=\dfrac{(H_2-H_3)}{L_2}k_{s2}
 reordenando los términos se obtiene
 
 $$\begin{align}
-Q \dfrac_{s1}{L_1}=(H_1-H_2) \\
-Q \dfrac_{s2}{L_2}=(H_2-H_3)
+\dfrac_{s1}{L_1}=(H_1-H_2) \\
+\dfrac_{s2}{L_2}=(H_2-H_3)
 \end{align}$$
 
 finalmente, por aditividad si sumamos todas las ecuaciones podremos comprobar que
