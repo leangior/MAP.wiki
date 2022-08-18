@@ -316,7 +316,7 @@ en cuyo caso podemos demostrar (o intuir al menos) que las ecuaciones describen 
 [[https://github.com/leangior/MAP/blob/main/imgs/PlanosSels.png]] 
 
 <p align = "center">
-Fig.3 - Representaciones gráficas posibles de un SEL compuesto por 3 planos
+Fig.4 - Representaciones gráficas posibles de un SEL compuesto por 3 planos
 </p>
 
 Nuevamente, puede mostrarse que la interpretación geométrica de la solución es justamente el conjunto de todas las coordenadas de intersecciones posibles entre estos 3 planos. 
@@ -329,6 +329,12 @@ Llamaremos sobredeterminado a aquellos SELS para los cuales el número de ecuaci
 
 ##### Ejemplo 4. Cálculo del flujo de régimen en un medio saturado compuesto por distintos estratos en serie, conociendo el valor de las conductividades hidraúlicas de cada estrato y del potencial hidraúlico en sus bordes 
 
-> Para un perfil de suelo con dos horizontes, ambos con espesores $L_1$ y $L_2$, con conductividades hidraúlcias $k_1$ y $k_2$ y conociendo el potencial hidraúlico en los bordes $H_1$, $H_2$ y $H_3$ (Fig. 5), se desea estimar la velocidad correspondiente al flujo de equilibrio (permanente) si el medio se mantuviera completamente saturado
+> Para un perfil de suelo con dos horizontes, ambos con espesores $L_1$ y $L_2$, con conductividades hidraúlcias $k_{s,1}$ y $k_{s,2}$ y conociendo el potencial hidraúlico en los bordes $H_1$, $H_2$ y $H_3$ (Fig. 5), se desea estimar la velocidad $q$ correspondiente al flujo de equilibrio (permanente) para el caso que el medio se mantuviera completamente saturado
 
 [[https://github.com/leangior/MAP/blob/main/imgs/MunozCarpena.png]] 
+
+<p align = "center">
+Fig.5 - Flujo vertical en un suelo estratificado (extraído de Muñoz carpena y Ritter Rodriguez, 2005)
+</p>
+
+> A partir de la ecuación
