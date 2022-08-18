@@ -353,4 +353,4 @@ Q \dfrac{k_{s2}}{L_2}&=(H_2-H_3)
 
 finalmente, por aditividad si sumamos todas las ecuaciones podremos comprobar que
 
-$$Q \\sum{i=1}^{2}{\dfrac{k_{si}}{L_i}} = H_1 - H_3$$
+$$Q\sum_{i=1}^{2}{\dfrac{k_{si}}{L_i}} = H_1 - H_3$$
