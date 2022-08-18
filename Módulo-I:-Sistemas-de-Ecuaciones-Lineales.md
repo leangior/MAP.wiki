@@ -340,17 +340,17 @@ Fig.5 - Flujo vertical en un suelo estratificado (extraído de Muñoz carpena y 
 > A partir de la ley de Darcy, y lo expuesto en la figura y el enunciado, se sabe que en cada uno de los 2 estratos debe cumplirse
 
 $$\begin{align}
-Q=\dfrac{(H_1-H_2)}{L_1}k_{s1} \\
-Q=\dfrac{(H_2-H_3)}{L_2}k_{s2}
+Q&=\dfrac{(H_1-H_2)}{L_1}k_{s1} \\
+Q&=\dfrac{(H_2-H_3)}{L_2}k_{s2}
 \end{align}$$
 
 reordenando los términos se obtiene
 
 $$\begin{align}
-Q \dfrac{k_{s1}}{L_1}=(H_1-H_2) \\
-Q \dfrac{k_{s2}}{L_2}=(H_2-H_3)
+Q \dfrac{k_{s1}}{L_1}&=(H_1-H_2) \\
+Q \dfrac{k_{s2}}{L_2}&=(H_2-H_3)
 \end{align}$$
 
 finalmente, por aditividad si sumamos todas las ecuaciones podremos comprobar que
 
-$$Q \sum{i=1}^{2} \dfrac{k_{si}}{L_i} = H_1 - H_3$$
+$$Q \\sum{i=1}^{2}{\dfrac{k_{si}}{L_i}} = H_1 - H_3$$
