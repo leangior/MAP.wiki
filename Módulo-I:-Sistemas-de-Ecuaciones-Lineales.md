@@ -365,4 +365,4 @@ Asimismo, puede comprobarse que si el sistema estuviera compuesto por N estratos
 
 \sum_{i=1}^{N}{\dfrac{k_{si}}{L_i}}
 
-$$q =\dfrac{H_1-H_{N+1}}{\sum_{i=1}^{N}{\dfrac{k_{si}}{L_i}}}$$
+$$q =\dfrac{H_1-H_{N+1}}{\\sum_{i=1}^{N}{\dfrac{k_{si}}{L_i}}}$$
