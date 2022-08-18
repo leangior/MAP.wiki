@@ -171,7 +171,9 @@ P_1+P_2&=10^5 \\
 0.05P_1+0.09P_2&=7800
 \end{align*}$$
 
-Utilizando el método de eliminación podemos proceder de la siguiente manera: (a) multiplicamos la primer ecuación por 0.05 y (b) le restamos la segunda ecuación (es decir, multiplicamos por -1 a esta última y se la sumamos a la primera multiplicada por 0.05), obteniendo la ecuación equivalente:
+Utilizando el *método de eliminación* podemos proceder de la siguiente manera: (a) *multiplicamos la primer ecuación por 0.05* (proporcionalidad) y (b) le restamos la segunda ecuación (aditividad y proporcionalidad). Dicho de una manera más estricta en términos de operaciones algebraicas: en realidad para restar multiplicamos por -1 a la segunda ecuación y se la sumamos a la primera multiplicada por 0.05 (de manera tal que se utilizan el principio de proporcionalidad y el de aditividad, combinados)
+$$0.05P_1+0.05P_2+(-1)(0.05P_1+0.09P_2)=0.0510^5-7800$$
+obteniendo la ecuación equivalente
 $$-0.04P_2=-2800$$
 que también es equivalente a
 $$0.04P_2=2800$$
