@@ -329,7 +329,7 @@ Llamaremos sobredeterminado a aquellos SELS para los cuales el número de ecuaci
 
 ##### Ejemplo 4. Cálculo del flujo de régimen en un medio saturado compuesto por distintos estratos en serie, conociendo el valor de las conductividades hidraúlicas de cada estrato y del potencial hidraúlico en sus bordes 
 
-> Para un perfil de suelo con dos horizontes, ambos con espesores $L_1$ y $L_2$, con conductividades hidraúlcias $k_{s,1}$ y $k_{s,2}$ y conociendo el potencial hidraúlico en los bordes $H_1$, $H_2$ y $H_3$ (Fig. 5), se desea estimar la velocidad $q$ correspondiente al flujo de equilibrio (permanente) para el caso que el medio se mantuviera completamente saturado
+> Para un perfil de suelo con dos horizontes, ambos con espesores $L_1$ y $L_2$, con conductividades hidraúlcias $k_{s1}$ y $k_{s2}$ y conociendo el potencial hidraúlico en los bordes $H_1$, $H_2$ y $H_3$ (Fig. 5), se desea estimar la velocidad $q$ correspondiente al flujo de equilibrio (permanente) para el caso que el medio se mantuviera completamente saturado
 
 [[https://github.com/leangior/MAP/blob/main/imgs/MunozCarpena.png]] 
 
@@ -337,4 +337,20 @@ Llamaremos sobredeterminado a aquellos SELS para los cuales el número de ecuaci
 Fig.5 - Flujo vertical en un suelo estratificado (extraído de Muñoz carpena y Ritter Rodriguez, 2005)
 </p>
 
-> A partir de la ecuación
+> A partir de la ley de Darcy, y lo expuesto en la figura y el enunciado, se sabe que en cada uno de los 2 estratos debe cumplirse
+
+$$\begin{align}
+Q=\dfrac{(H_1-H_2)}{L_1}k_{s1}
+Q=\dfrac{(H_2-H_3)}{L_2}k_{s2}
+\end{align}$$
+
+reordenando los términos se obtiene
+
+$$\begin{align}
+Q\dfrac_{s1}{L_1}=(H_1-H_2)
+Q\dfrac_{s2}{L_2}=(H_2-H_3)
+\end{align}$$
+
+finalmente, por aditividad si sumamos todas las ecuaciones podremos comprobar que
+
+$$Q \sum{i=1}^{2} \dfrac_{s2}{L_2} = H_1 - H_3$$
