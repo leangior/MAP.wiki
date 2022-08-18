@@ -328,3 +328,7 @@ Este tipo de interpretación puede extenderse a sistemas de 4x4 o de mayores dim
 Llamaremos sobredeterminado a aquellos SELS para los cuales el número de ecuaciones linealmente independiente sea mayor al de incógnitas. En muchos casos estos sistemas no tienen solución y, de ahí, que en este curso no nos enfoquemos en su estudio en profundidad. En algunos casos, la formulación de este tipo de sistemas tiene aplicaciones importantes en ciencias e ingeniería, como por ejemplo para el cálculo de flujos en régimen permanente (constantes), si las relaciones que los definen son lineales.
 
 ##### Ejemplo 4. Cálculo del flujo de régimen en un medio saturado compuesto por distintos estratos en serie, conociendo el valor de las conductividades hidraúlicas de cada estrato y del potencial hidraúlico en sus bordes 
+
+> Para un perfil de suelo con dos horizontes, ambos con espesores $L_1$ y $L_2$, con conductividades hidraúlcias $k_1$ y $k_2$ y conociendo el potencial hidraúlico en los bordes $H_1$, $H_2$ y $H_3$ (Fig. 5), se desea estimar la velocidad correspondiente al flujo de equilibrio (permanente) si el medio se mantuviera completamente saturado
+
+[[https://github.com/leangior/MAP/blob/main/imgs/MunozCarpena.png]] 
