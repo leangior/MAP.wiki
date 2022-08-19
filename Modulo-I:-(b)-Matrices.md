@@ -57,7 +57,7 @@ $$\mathbf{A} = \begin{bmatrix}
     a_{m1} & a_{n2} & . & . &. & a_{mj} & . & . & . & a_{mn} \\
     \end{bmatrix}$$ 
 
-Asimismo, $a_{ij}$ es la *entrada* (el valor del elemento) correspodiente a la i-ésima fila y j-ésima columna. La dimensión (o dimensiones) de la matriz quedan determinadas por el número de *m* filas y *n* columnas. Luego, diremos que **A** es una matriz de *mxn*. Para el caso que *n*=*m*, diremos que la matriz es **cuadrada**. A la vez, como se introdujo en la sección de SELs, podemos observar que tanto las columnas como las filas están compuestas por una *sucesión ordenada de valores reales*, de manera tal que los definiremos respectivamente como **vectores fila** y **vectores columna** de la matriz. En otras palabras, siguiendo la notación propuesta, toda matriz está compuesta
+Asimismo, $a_{ij}$ es la *entrada* (el valor del elemento) correspodiente a la i-ésima fila y j-ésima columna. Las dimensiones de la matriz quedan determinadas por el número de *m* filas y *n* columnas. Luego, diremos que **A** es una matriz de *mxn*. Para el caso que *n*=*m*, diremos que la matriz es **cuadrada**. A la vez, como se introdujo en la sección de SELs, podemos observar que tanto las columnas como las filas están compuestas por una *sucesión ordenada de valores reales*, de manera tal que los definiremos respectivamente como **vectores fila** y **vectores columna** de la matriz. En otras palabras, siguiendo la notación propuesta, toda matriz está compuesta
 por una cantidad de:
 
 - *m* **vectores fila** compuestos por *n* elementos (*n-vectores*, ver definición de *p-vector* más abajo) 
@@ -246,9 +246,15 @@ $$\begin{align}
 
 #### 6. Producto de matrices
 
-Definido el producto punto entre vectores fila y columna se puede introducir el producto entre 2 matrices **A.B**=**C**. Específicamente, en esta operación la entrada *c*<sub>ij</sub> de la i-ésima fila y j-ésima columna de la matriz de dimensiones *mxn*, obtenida mediante el producto de 2 matrices, **A** de dimensiones *mxp* y **B** de dimensiones *pxn*, se corresponde al producto punto del i-ésimo vector fila de **A** y el j.ésimo vector columna de **B**.
+Definido el producto punto entre vectores fila y columna se puede introducir el producto entre 2 matrices **A.B**=**C**. Específicamente, la entrada *c*<sub>ij</sub> de la i-ésima fila y j-ésima columna de la matriz de dimensiones *mxn*, obtenida por el producto de 2 matrices: **A** de dimensiones *mxp* y **B** de dimensiones *pxn*, se corresponde al **producto punto** del i-ésimo vector fila de **A** y el j-ésimo vector columna de **B**.
 
 $$\begin{align}
 c_{ij}=\sum_{k=1}^{n} a_{ik}b_{kj}
 \end{align}$$
- 
+
+De acuerdo a las reglas del producto punto, las cuales hereda el producto matricial, puede notarse:
+
+- Para que la operación pueda realizarse los vectores fila de **A** deben tener la misma cantidad de componentes (dimensión) que los vectores columna de **B** (pues cada entrada implica el producto punto de estos)
+- Es por esto que se establece que las dimensiones de **A** deben ser *mxp* y de **B** deben ser *pxn*
+- Así, es evidente que la matriz resultante **C** tendrá dimensiones *mxn*
+- Asimismo, el producto por definición no es conmutable. Esto es, la conmutación no puede aplicarse en todos los casos posibles, si no únicamente cuando sea m=n (esto último siempre se cumple con seguridad en el caso de 2 matrices cuadradas, no así necesariamente para el resto de los casos).   
