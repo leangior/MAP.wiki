@@ -57,8 +57,19 @@ $$\mathbf{A} = \begin{bmatrix}
     a_{m1} & a_{n2} & . & . &. & a_{mj} & . & . & . & a_{mn} \\
     \end{bmatrix}$$ 
 
-Asimismo, $a_{ij}$ es la *entrada* (el valor del elemento) correspodiente a la i-ésima fila y j-ésima columna. La dimensión (o dimensiones) de la matriz quedan determinadas por el número de *m* filas y *n* columnas. Luego, diremos que **A** es una matriz de *mxn*. Para el caso que *n*=*m*, diremos que la matriz es **cuadrada**.
+Asimismo, $a_{ij}$ es la *entrada* (el valor del elemento) correspodiente a la i-ésima fila y j-ésima columna. La dimensión (o dimensiones) de la matriz quedan determinadas por el número de *m* filas y *n* columnas. Luego, diremos que **A** es una matriz de *mxn*. Para el caso que *n*=*m*, diremos que la matriz es **cuadrada**. Asimismo, como se introdujo en la sección de SELs, podemos observar que tanto las columnas como las filas están compuestas por una *sucesión ordenada de valores reales*, de manera tal que los definiremos respectivamente como **vectores fila** y **vectores columna** de la matriz. En otras palabras, siguiendo la notación propuesta, toda matriz está compuesta
+por una cantidad de:
 
+- *m* vectores fila compuestos por *n* elementos y una cantidad de *n* vectores columna compuestos por *m* elementos. 
+
+-Así, el *i*-ésimo vector fila de la matriz **A** estará compuesto por los siguientes elementos:
+
+$$\begin{bmatrix}
+a_{i1} & a_{i2} & ... & a_{in}\end{bmatrix}$$ 
+
+-Mientras el j-ésimo vector columna lo estará mediante
+
+$$b_{.j}=a_{i1},a_{i2},...,a_{in}$$ 
 ### Álgebra de Matrices (operaciones fundamentales)
 
 #### 1. Suma
@@ -140,3 +151,8 @@ Definida la suma y el producto por un escalar puede introducirse la resta. Esto 
 $$a_{ij}+(-1)b_{ij}=c_{ij}$$
 
 En otras palabras, se restan las entradas situadas en la misma fila y columna de cada una de las 2 matrices **A** y **B** para obtener las entradas correspondientes de la matriz **C**.
+
+#### 4. Transposición (Matriz Transpuesta)
+
+Sea **A** una matriz de *m* filas 
+
