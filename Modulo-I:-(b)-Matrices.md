@@ -204,7 +204,11 @@ $$\begin{align}
     a^T_{21} & a^T_{22} \\
     a^T_{31} & a^T_{32} \\
 \end{bmatrix}=
-\mathbf{A^T} = \begin{bmatrix} 
+\begin{bmatrix} 
+    a_{11} & a_{12} & a_{13} \\
+    a_{21} & a_{22} & a_{23}    
+\end{bmatrix}^T=
+\begin{bmatrix} 
     a_{11} & a_{21} \\
     a_{12} & a_{22} \\
     a_{13} & a_{23} \\
