@@ -42,8 +42,8 @@ Asimismo, como se viene realizando en el marco de este taller, la perspectiva qu
 
 ### Estructura de una matriz
 
-$$A = \begin{Matrix} 
+$$A = \begin{bmatrix} 
     a_{11} & a_{12} & \Ldots \\
     \Vdots & \Ddots & \\
     a_{K1} &        & a_{KK} 
-    \end{Matrix}$$ 
+    \end{bmatrix}$$ 
