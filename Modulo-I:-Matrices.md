@@ -34,4 +34,4 @@
 
 Si se analiza el método de eliminación puede apreciarse que se modifican los coeficientes que afectan las incógnitas, así como los términos independientes, a fin de obtener un vector solución. Como ya se ha mostrado, este método se apoya en los dos principios básicos de la linealidad matemática (*proporcionalidad* y *aditividad*). Por otro lado, cualquiera podría comprobar que a medida que se incrementan las dimensiones del sistema de ecuaciones (el número de ecuaciones o de incógnitas), el tiempo necesario para la realización de cómputos también se incrementa, quizás aun de forma más notoria. Luego, surge un interrogante
 
-> ¿Existirá alguna entidad matemática, y que a la vez tenga posea un Álgebra definida de froma tal que permita simplificar la expresión formal y la resolución de sistemas de ecuaciones lineales?  
+> ¿Existirá alguna entidad matemática que disponga de un Álgebra definida de forma tal que permita simplificar la expresión formal y la resolución de sistemas de ecuaciones lineales?  
