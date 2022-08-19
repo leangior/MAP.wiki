@@ -42,6 +42,8 @@ Asimismo, como se viene realizando en el marco de este taller, la perspectiva qu
 
 ### Estructura de una matriz
 
+Utizando la notación matemática del Álgebra de matrices, diremos que toda estructura/entidad matemática **A** es una matriz si es un arreglo de números (datos) en *m* filas y *n* columnas.  
+
 $$\mathbf{A} = \begin{bmatrix} 
     a_{11} & a_{12} & . & . &. & a_{1j} & . & . & . & a_{1n} \\
     a_{21} & a_{22} & . & . &. & a_{2j} & . & . & . & a_{2n} \\
@@ -54,3 +56,4 @@ $$\mathbf{A} = \begin{bmatrix}
     . & . & . & . &. & . & . & . & . & . \\
     a_{m1} & a_{n2} & . & . &. & a_{mj} & . & . & . & a_{mn} \\
     \end{bmatrix}$$ 
+
