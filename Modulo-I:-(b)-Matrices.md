@@ -219,4 +219,4 @@ $$\begin{align}
 a_{i1} & a_{i2} & . & . & . & a_{ij} & . & . & . & a_{in}\end{bmatrix}
 \end{align}$$ 
 
-> la operación **a**<sup>T</sup><sub>i</sub> resulata en
+> la operación **a**<sup>T</sup><sub>i</sub> resulta en
