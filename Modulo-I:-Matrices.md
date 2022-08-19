@@ -63,14 +63,14 @@ por una cantidad de:
 - Una cantidad de *m* **vectores fila** compuestos por *n* elementos (*n-vectores*, ver definición más abajo) 
 - Una cantidad de *n* **vectores columna** compuestos por *m* elementos (*m-vectores*, ver definición más abajo) 
 
-- Así, el *i*-ésimo vector fila **a** <sub>i</sub> de la matriz **A** estará compuesto por los siguientes elementos:
+- Así, el *i*-ésimo vector fila **a**<sub>i</sub> de la matriz **A** estará compuesto por los siguientes elementos:
 
 $$\begin{align}
 \mathbf{a_i}=\begin{bmatrix}
 a_{i1} & a_{i2} & . & . & . & a_{ij} & . & . & . & a_{in}\end{bmatrix}
 \end{align}$$ 
 
-- Mientras el j-ésimo vector columna **b** <sub>i</sub> lo estará mediante:
+- Mientras el j-ésimo vector columna **b**<sub>j</sub> lo estará mediante:
 
 $$\begin{align}
 \mathbf{b_j}=\begin{bmatrix}
