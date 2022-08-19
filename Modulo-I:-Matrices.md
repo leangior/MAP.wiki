@@ -71,10 +71,10 @@ $$\begin{align}
 a_{ij}+b_{ij}=c_{ij}
 \end{align}$$
 
-En otas palabras, se suman las entradas de cada matriz **A** y **B**, de acuerdo a su situación de fila y columna, para obtener la entrada correspondiente en la matriz **C**. La suma es conmutativa (esto puede demostrarse dado que ambas matrices tienen ídem dimensiones).
+En otas palabras, se suman las entradas de cada matriz **A** y **B**, de acuerdo a su situación de fila y columna, para obtener la entrada correspondiente en la matriz **C**. La suma es conmutativa,d e manera tal que **A+B**=**B+A**=**C** (esto puede demostrarse dado que ambas matrices tienen ídem dimensiones).
 
 
-> Así, por ejemplo, sean **A** y **B** matrices de 2x3:
+> Ejemplo 1. Así, por ejemplo, sean **A** y **B** matrices de 2x3:
 
 $$\begin{align}
 \mathbf{A} = \begin{bmatrix} 
@@ -111,4 +111,20 @@ Luego digamos, sea *k* un valor escalar (un número real cualquiera) y **A** una
 
 $$k.a_{ij}=c_{ij}$$
 
-Esto es, sencillamente se multiplica cada una de las entradas de la matriz **A** por el escalar para obtener las entradas correspondientes de la matriz **C** resultante
+Esto es, sencillamente se multiplica cada una de las entradas de la matriz **A** por el escalar para obtener las entradas correspondientes de la matriz **C** resultante. 
+
+> Así considerando la matriz **A** del ejemplo 1 y un valor escalar *k*, resulta: 
+
+\mathbf{C} = \begin{bmatrix} 
+    c_{11} & c_{12} & c_{13} \\
+    c_{21} & c_{22} & c_{23}    
+\end{bmatrix}=
+\begin{bmatrix} 
+     k.a_{11} & k.a_{12} &  k.a_{13}  \\
+     k.a_{21} & k.a_{21} &  k.a_{23}       
+\end{bmatrix} =
+k\begin{bmatrix} 
+     a_{11} & a_{12} &  a_{13}  \\
+     a_{21} & a_{21} &  a_{23}       
+\end{bmatrix}
+\end{align}$$ 
