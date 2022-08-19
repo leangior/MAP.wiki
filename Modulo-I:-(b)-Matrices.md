@@ -183,5 +183,7 @@ Sea **A** una matriz de *m* filas y *n* columnas (*mxn*), definimos a la matriz 
 
 $$[a_{ij}]^T=[a_{ji}]$$
 
-Así se establece que para cualquier entrada $a_{ij}$ de la matriz el operador de transposición $[a_{ij}]^T$ invierte el orden de los subíndices, de tal forma que a la entrada de la i-ésima fila y j-ésima columna de la matriz **A** se le asigna a la j-ésima fila y a la i-ésima columna de la matriz transpuesta de **A**<sup>**T**</sup>. En síntesis, la matriz resultante **A**<sup>**T**</sup> se obtiene al intercambiar los vectores fila de **A** por los vectores columna. En consecuencia, si las dimensiones de la matriz **A** son *mxn*, **A**<sup>**T**</sup> tendrá dimensiones *nxm*. 
+Así se establece que para cualquier entrada $a_{ij}$ de la matriz, la aplicación del operador de transposición $[a_{ij}]^T$ invierte el orden de los subíndices, de tal forma que cada entrada de de la matriz **A** correspondiente a la i-ésima fila (con $i=1,...,m$) y j-ésima columna (con $j=1,...,n$) se le asigna la j-ésima fila y la i-ésima columna de la matriz transpuesta **A**<sup>**T**</sup>. 
+
+Sintéticamente, la matriz resultante **A**<sup>**T**</sup> se obtiene al intercambiar los vectores fila de **A** por los vectores columna. En consecuencia, si las dimensiones de la matriz **A** son *mxn*, **A**<sup>**T**</sup> tendrá dimensiones *nxm*. 
 
