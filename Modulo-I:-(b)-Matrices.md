@@ -36,7 +36,7 @@ Si se analiza el método de eliminación puede apreciarse que se modifican los c
 
 > ¿Existirá alguna entidad matemática que disponga de un Álgebra definida de forma tal que permita simplificar la expresión formal y la resolución de sistemas de ecuaciones lineales? o dicho de otro modo, que una vez formulado un modelo matemático mediante un SEL permita ejecutar operaciones siguiendo un conjunto de simples reglas que permitan hallar su solución (y de esta forma poder programar estos procedimientos) 
 
-Así como los números son entidades matemáticas con un Álgebra definida que nos permite resolver ecuaciones lineales de forma muy simplificada (e.g. $x=\dfrac{a}{b}$ para la ecuación lineal $ax=b$), las **Matrices** son entidades matemáticas que de acuerdo a las reglas de su Álgebra nos permitirán representar SELs de forma simplificada, pudiendo realizar operaciones formales y ejecutar procedimientos de búsqueda de soluciones de manera más *económica*.
+Así como los números son entidades matemáticas con un Álgebra definida que nos permite resolver ecuaciones lineales de forma muy simplificada (e.g. $x=\dfrac{a}{b}$ para la ecuación lineal $ax=b$), las **matrices** son entidades matemáticas que de acuerdo a las reglas de su Álgebra nos permitirán representar SELs de forma simplificada, pudiendo realizar operaciones formales y ejecutar procedimientos de búsqueda de soluciones de manera más *económica*.
 
 Asimismo, como se viene realizando en el marco de este taller, la perspectiva que adoptaremos para la definición de estas entidades y las reglas de operación será desde las ciencias fácticas o de datos.  
 
