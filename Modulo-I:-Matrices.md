@@ -70,3 +70,13 @@ a_{ij}+b_{ij}=c_{ij}
 \end{align}$$
 
 En otas palabras, se suman las entradas de cada matriz **A** y **B**, de acuerdo a su situación de fila y columna, para obtener la entrada correspondiente en la matriz **C**.
+
+#####Ejemplo 1. 
+> Sean **A** y **B**:
+$$\begin{align}
+\mathbf{A} = \begin{bmatrix} 
+    a_{11} & a_{12} & a_{13} \\
+    a_{21} & a_{22} & a_{23}    
+\end{bmatrix}
+\end{align}$$ 
+ 
