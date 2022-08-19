@@ -196,7 +196,7 @@ $$\begin{align}
 \end{bmatrix}  
 \end{align}$$
 
-> La operación de transposición resultaría en la matriz **A**<sup>**T**</sup>, de dimensiones 3x2
+> Como se ejemplifica a continuación, la operación de transposición resultaría en la matriz **A**<sup>**T**</sup>, de dimensiones 3x2, cumpliéndose las siguientes igualdades
 
 $$\begin{align}
 \mathbf{A^T} = \begin{bmatrix} 
