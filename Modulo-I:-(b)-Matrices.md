@@ -215,7 +215,7 @@ Una aplicación importante de la operación de transposición es la capacidad de
 > Ejemplo 4. Sea **a**<sub>i</sub> un p-vector fila
 
 $$\begin{align}
-\mathbf{a}_i =
+\mathbf{a} _i =
 \begin{bmatrix} 
     a_{i1} & a_{i2} & . & . & . & a_{ip}  
 \end{bmatrix} 
