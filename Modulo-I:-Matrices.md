@@ -165,7 +165,7 @@ El producto por un escalar cumple con la propiedades distributiva (para la suma 
 
 Por otro lado, combinando el producto por un escalar con la suma, considerando *n* sumandos puede introducirse el concepto y operación de **combinación lineal**. Así, sean **A**<sub>1</sub>,**A**<sub>2</sub>,...,**A**<sub>n</sub> *n* matrices de dimensiones iguales y sean *k*<sub>1</sub>,*k*<sub>2</sub>,...,*k*<sub>n</sub> *n* escalares que afecten a cada una de las matrices mediante el producto, una **combinación lineal** queda dada mediante:
 
-$k_1\mathbf{A_1}#+#k_2\mathbf{A_2}#+...+#k_n\mathbf{A_n}=\sum_{i=1}^{n}k_i#k_1\mathbf{A_i}#$ 
+$k_1\mathbf{A_1}+k_2\mathbf{A_2}+...+k_n\mathbf{A_n}=\sum_{i=1}^{n} k_i \mathbf{A_i}$ 
 
 #### 3. Resta
 
