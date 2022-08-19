@@ -115,6 +115,7 @@ Esto es, sencillamente se multiplica cada una de las entradas de la matriz **A**
 
 > Así considerando la matriz **A** del ejemplo 1 y un valor escalar *k*, resulta: 
 
+
 \mathbf{C} = \begin{bmatrix} 
     c_{11} & c_{12} & c_{13} \\
     c_{21} & c_{22} & c_{23}    
