@@ -73,6 +73,7 @@ En otas palabras, se suman las entradas de cada matriz **A** y **B**, de acuerdo
 
 #####Ejemplo 1. 
 > Sean **A** y **B**:
+
 $$\begin{align}
 \mathbf{A} = \begin{bmatrix} 
     a_{11} & a_{12} & a_{13} \\
