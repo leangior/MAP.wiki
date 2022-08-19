@@ -100,3 +100,9 @@ $$\begin{align}
      a_{21} + b_{21} &  a_{22} + b_{22} & a_{22} + b_{23}    
 \end{bmatrix} 
 \end{align}$$ 
+
+#### 2. Multiplicación por un escalar
+
+Una vez definida la suma, puede introducirse la operación producto por un número real *k* cualquiera. 
+
+Intuitivamente podemos pensar que multiplicar una matriz **A** por un número real *k* equivale a sumar esta matriz *k* veces. En efecto, esto es así y resulta evidente que la operación satisface la restricción de la suma (igual dimensión, pues **A** posee las mismas dimensiones que **A**).
