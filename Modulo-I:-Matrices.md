@@ -163,6 +163,10 @@ $$\begin{align}
 
 El producto por un escalar cumple con la propiedades distributiva (para la suma de 2 o más matrices) *k*(**A**+**B**)=*k***A**+*k***B** y asociativa,d e modo tal que si *k* y *d* son dos escalares *k*(*d***A**)=(*kd*)**A**.
 
+Por otro lado, combinando el producto por un escalar con la suma, considerando *n* sumandos puede introducirse el concepto y operación de **combinación lineal**. Así, sean **A**<sub>1</sub>,**A**<sub>2</sub>,...,**A**<sub>n</sub> *n* matrices de dimensiones iguales y sean *k*<sub>1</sub>,*k*<sub>2</sub>,...,*k*<sub>n</sub> *n* escalares que afecten a cada una de las matrices mediante el producto, una **combinación lineal** queda dada mediante:
+
+$k_1\mathbf{A_1}#+#k_2\mathbf{A_2}#+...+#k_n\mathbf{A_n}=\sum_{i=1}^{n}k_i#k_1\mathbf{A_i}#$ 
+
 #### 3. Resta
 
 Definida la suma y el producto por un escalar puede introducirse la resta. Esto es, sean **A** y **B** 2 matrices de *m* filas y *n* columnas, la resta se define mediante la operación **A**+(-1)**B**=**C**, esto es
