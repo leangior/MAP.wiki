@@ -363,7 +363,7 @@ que es la **solución** del sistema.
 
 Asimismo, puede comprobarse que si el sistema estuviera compuesto por N estratos, la solución queda dada mediante
 
-
 $$\begin{align}
-q =\dfrac{H_1-H_{N+1}}{\sum_{i=1}^{N} k_{si}/L_i}
+q=&{H_1-H_{N+1}} \over {\sum_{i=1}^{N} k_{si}/L_i}
 \end{align}$$
+
