@@ -62,7 +62,7 @@ por una cantidad de:
 
 - *m* vectores fila compuestos por *n* elementos y una cantidad de *n* vectores columna compuestos por *m* elementos. 
 
--Así, el *i*-ésimo vector fila **a_i** de la matriz **A** estará compuesto por los siguientes elementos:
+-Así, el *i*-ésimo vector fila **a** <sub>i<\sub> de la matriz **A** estará compuesto por los siguientes elementos:
 
 $$\begin{align}
 \begin{bmatrix}
