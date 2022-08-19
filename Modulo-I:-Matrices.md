@@ -36,4 +36,4 @@ Si se analiza el método de eliminación puede apreciarse que se modifican los c
 
 > ¿Existirá alguna entidad matemática que disponga de un Álgebra definida de forma tal que permita simplificar la expresión formal y la resolución de sistemas de ecuaciones lineales? o dicho de otro modo, que una vez formulado un modelo matemático mediante un SEL permita ejecutar operaciones siguiendo un conjunto de simples reglas que permitan hallar su solución (y de esta forma poder programar estos procedimientos) 
 
-Así como los números son entidades matemáticas con un Álgebra definida que nos permite resolver modelos de forma muy simplificada (e.g. $x=dfrac{a}{b}$) 
+Así como los números son entidades matemáticas con un Álgebra definida que nos permite resolver modelos de forma muy simplificada (e.g. $x=dfrac{a}{b}$ para la ecuación lineal $ax=b$) 
