@@ -211,3 +211,12 @@ $$\begin{align}
 \end{align}$$  
 
 Una aplicación importante de la operación de transposición es la capacidad de *rotar* en 90° p-vectores. Puesto como veremos a continuación, la definición del producto punto (necesaria para introducir el producto matricial y, de ahí la formulación matricial de un SEL) así lo requiere que los vectores invoilucrados sean ortogonales (un vector fila y un vector columna).
+
+> Ejemplo 4. Sea **a**<sub>i</sub> un p-vector fila
+
+$$\begin{align}
+\mathbf{a}_i =
+\begin{bmatrix} 
+    a_{i1} & a_{i2} & . & . & . & a_{ip}  
+\end{bmatrix} 
+\end{align}$$
