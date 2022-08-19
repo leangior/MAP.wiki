@@ -60,16 +60,17 @@ $$\mathbf{A} = \begin{bmatrix}
 Asimismo, $a_{ij}$ es la *entrada* (el valor del elemento) correspodiente a la i-ésima fila y j-ésima columna. La dimensión (o dimensiones) de la matriz quedan determinadas por el número de *m* filas y *n* columnas. Luego, diremos que **A** es una matriz de *mxn*. Para el caso que *n*=*m*, diremos que la matriz es **cuadrada**. Asimismo, como se introdujo en la sección de SELs, podemos observar que tanto las columnas como las filas están compuestas por una *sucesión ordenada de valores reales*, de manera tal que los definiremos respectivamente como **vectores fila** y **vectores columna** de la matriz. En otras palabras, siguiendo la notación propuesta, toda matriz está compuesta
 por una cantidad de:
 
-- *m* vectores fila compuestos por *n* elementos y una cantidad de *n* vectores columna compuestos por *m* elementos. 
+- Una cantidad de *m* **vectores fila** compuestos por *n* elementos (*n-vectores*, ver definición más abajo) 
+- Una cantidad de *n* **vectores columna** compuestos por *m* elementos (*m-vectores*, ver definición más abajo) 
 
--Así, el *i*-ésimo vector fila **a** <sub>i</sub> de la matriz **A** estará compuesto por los siguientes elementos:
+- Así, el *i*-ésimo vector fila **a** <sub>i</sub> de la matriz **A** estará compuesto por los siguientes elementos:
 
 $$\begin{align}
 \mathbf{a_i}=\begin{bmatrix}
 a_{i1} & a_{i2} & . & . & . & a_{ij} & . & . & . & a_{in}\end{bmatrix}
 \end{align}$$ 
 
--Mientras el j-ésimo vector columna lo estará mediante
+- Mientras el j-ésimo vector columna lo estará mediante
 
 $$\begin{align}
 \mathbf{b_j}=\begin{bmatrix}
@@ -86,7 +87,7 @@ b_{mj} &
 \end{bmatrix}
 \end{align}$$ 
 
-Desde otro punto de vista, podemos advertir que los vectores fila **a** <sub>i</sub> y columna **b** <sub>j</sub>, son matrices de *1xm* y *nx1*, respectivamente. Cualquier matriz de dimensiones 1xn recibe la denominación de *n-vector* (un vector con *n* componentes), así como cualquier matriz de mx1 recibe la denominación de m-vector (un vector con *m*) componentes. Así, genéricamente, en el desarrollo de este taller, un *p-vector* será un vector (fila o columna) con *p* componentes (valores reales ordenados). 
+Desde otro punto de vista, podemos advertir que los vectores fila **a** <sub>i</sub> y columna **b** <sub>j</sub>, son matrices de *1xm* y *nx1*, respectivamente. Cualquier **matriz de dimensiones 1xn** recibe la denominación de **n-vector** (un vector con *n* componentes), así como cualquier **matriz de mx1** recibe la denominación de **m-vector** (un vector con *m* componentes). Así, genéricamente, en el desarrollo de este taller, un **p-vector será un vector ** (fila o columna) **con p componentes** (valores reales ordenados). 
  
 ### Álgebra de Matrices (operaciones fundamentales)
 
