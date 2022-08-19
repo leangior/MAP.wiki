@@ -62,10 +62,12 @@ por una cantidad de:
 
 - *m* vectores fila compuestos por *n* elementos y una cantidad de *n* vectores columna compuestos por *m* elementos. 
 
--Así, el *i*-ésimo vector fila de la matriz **A** estará compuesto por los siguientes elementos:
+-Así, el *i*-ésimo vector fila **a_i** de la matriz **A** estará compuesto por los siguientes elementos:
 
-$$\begin{bmatrix}
-a_{i1} & a_{i2} & ... & a_{in}\end{bmatrix}$$ 
+$$\begin{align}
+\begin{bmatrix}
+a_{i1} & a_{i2} & ... & a_{in}\end{bmatrix}
+\end{align}$$ 
 
 -Mientras el j-ésimo vector columna lo estará mediante
 
