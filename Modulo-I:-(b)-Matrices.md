@@ -254,7 +254,7 @@ c_{ij}=\sum_{k=1}^{n} a_{ik}b_{kj}
 
 De acuerdo a las reglas del producto punto, las cuales hereda el producto matricial, puede notarse:
 
-- Para que la operación pueda realizarse los vectores fila de **A** deben tener la misma cantidad de componentes (dimensión) que los vectores columna de **B** (pues cada entrada implica el producto punto de estos)
+- Para que la operación pueda realizarse los vectores fila de **A** deben tener la misma cantidad de componentes (dimensión) que los vectores columna de **B** (pues cada entrada implica el producto punto de estos). O lo que es lo mismo, la cantidad de columnas de **A** debe ser la misma que la cantidad de filas en **B**.
 - Es por esto que se establece que las dimensiones de **A** deben ser *mxp* y de **B** deben ser *pxn*
 - Así, es evidente que la matriz resultante **C** tendrá dimensiones *mxn*
 - Asimismo, el producto por definición no es conmutable. Esto es, la conmutación no puede aplicarse en todos los casos posibles, si no únicamente cuando sea m=n (esto último siempre se cumple con seguridad en el caso de 2 matrices cuadradas, no así necesariamente para el resto de los casos).   
