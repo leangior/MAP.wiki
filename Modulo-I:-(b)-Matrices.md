@@ -187,3 +187,26 @@ Así se establece que para cualquier entrada $a_{ij}$ de la matriz, la aplicaci�
 
 Sintéticamente, la matriz resultante **A**<sup>**T**</sup> se obtiene al intercambiar los vectores fila de **A** por los vectores columna. En consecuencia, si las dimensiones de la matriz **A** son *mxn*, **A**<sup>**T**</sup> tendrá dimensiones *nxm*. 
 
+> Ejemplo 3. Condierando la matriz de 2 x 3 del ejemplo 1
+
+$$\begin{align}
+\mathbf{A} = \begin{bmatrix} 
+    a_{11} & a_{12} & a_{13} \\
+    a_{21} & a_{22} & a_{23}    
+\end{bmatrix}  
+\end{align}$$
+
+> La operación de transposición resultaría en la matriz **A**<sup>**T**</sup>, de dimensiones 3x2
+
+$$\begin{align}
+\mathbf{A^T} = \begin{bmatrix} 
+    a^T_{11} & a^T_{12} \\
+    a^T_{21} & a^T_{22} \\
+    a^T_{31} & a^T_{32} \\
+\end{bmatrix}=
+\mathbf{A^T} = \begin{bmatrix} 
+    a_{11} & a_{21} \\
+    a_{12} & a_{22} \\
+    a_{13} & a_{23} \\
+\end{bmatrix}
+\end{align}$$  
