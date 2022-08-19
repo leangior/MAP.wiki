@@ -210,4 +210,4 @@ $$\begin{align}
 \end{bmatrix} 
 \end{align}$$  
 
-Una aplicación importante de la operación de transposición es la capacidad de *rotar* en 90° p-vectores. Puesto como veremos a continuación, la definición del producto punto (necesaria para introducir el producto matricial y, de ahí la formulación matricial de un SEL) así lo requiere.
+Una aplicación importante de la operación de transposición es la capacidad de *rotar* en 90° p-vectores. Puesto como veremos a continuación, la definición del producto punto (necesaria para introducir el producto matricial y, de ahí la formulación matricial de un SEL) así lo requiere que los vectores invoilucrados sean ortogonales (un vector fila y un vector columna).
