@@ -246,7 +246,7 @@ $$\begin{align}
 
 #### 6. Producto de matrices
 
-Definido el producto punto entre vectores fila y columna se puede definir el producto entre 2 matrices **A.B**=**C**. Específicamente, la entrada *c*<sub>ij</sub> de la i-ésima fila y j-ésima columna de la matriz de dimensiones *mxn*, obtenida mediante el producto **A.B**, se corresponde al priducto punto del i-ésimo vector fila de **A** y el j.ésimo vector columna de **B**.
+Definido el producto punto entre vectores fila y columna se puede introducir el producto entre 2 matrices **A.B**=**C**. Específicamente, en esta operación la entrada *c*<sub>ij</sub> de la i-ésima fila y j-ésima columna de la matriz de dimensiones *mxn*, obtenida mediante el producto de 2 matrices, **A** de dimensiones *mxp* y **B** de dimensiones *pxn*, se corresponde al producto punto del i-ésimo vector fila de **A** y el j.ésimo vector columna de **B**.
 
 $$\begin{align}
 c_{ij}=\sum_{k=1}^{n} a_{ik}b_{kj}
