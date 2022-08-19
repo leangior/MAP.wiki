@@ -120,8 +120,7 @@ $$\begin{align}
 \mathbf{C} = \begin{bmatrix} 
     c_{11} & c_{12} & c_{13} \\
     c_{21} & c_{22} & c_{23}    
-\end{bmatrix}
-=
+\end{bmatrix}=
 \begin{bmatrix} 
      k.a_{11} & k.a_{12} &  k.a_{13}  \\
      k.a_{21} & k.a_{21} &  k.a_{23}       
