@@ -65,13 +65,27 @@ por una cantidad de:
 -Así, el *i*-ésimo vector fila **a** <sub>i</sub> de la matriz **A** estará compuesto por los siguientes elementos:
 
 $$\begin{align}
-\mathbf{a}_{i}\begin{bmatrix}
-a_{i1} & a_{i2} & ... & a_{in}\end{bmatrix}
+\mathbf{a_i}\begin{bmatrix}
+a_{i1} & a_{i2} & . & . & . & a_{ij} & . & . & . & a_{in}\end{bmatrix}
 \end{align}$$ 
 
 -Mientras el j-ésimo vector columna lo estará mediante
 
-$$b_{.j}=a_{i1},a_{i2},...,a_{in}$$ 
+$$\begin{align}
+\mathbf{b_i}\begin{bmatrix}
+b_{1j}  \\
+a_{2j} \\
+.  \\
+. \\
+. \\
+b_{ij}
+.  \\
+. \\
+. \\
+b_{mj} &
+\end{bmatrix}
+\end{align}$$ 
+ 
 ### Álgebra de Matrices (operaciones fundamentales)
 
 #### 1. Suma
