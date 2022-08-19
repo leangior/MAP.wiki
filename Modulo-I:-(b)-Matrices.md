@@ -235,3 +235,12 @@ a_{ij}
 a_{ip}
 \end{bmatrix}
 \end{align}$$ 
+
+#### 5. Producto punto 
+
+Sean **a** y **b** n-vectores fila y columna, respectivamente. Definimos al producto punto **a*.**b** como la combinación lineal de asignar a cada k-ésimo elemento de b el k-ésimo correspodiente de **a**. Esto es:
+
+$$\begin{align}
+\mathbf{a.b}=a_{11}b_{11}+a_{12}b_{21}+...+a_{1j}b_{j1}+...+a_{1n}b_{n1}=\sum_{k=1}^{n} a_{ik}b_{k1}
+\end{align}$$
+
