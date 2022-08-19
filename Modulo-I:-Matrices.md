@@ -42,7 +42,7 @@ Asimismo, como se viene realizando en el marco de este taller, la perspectiva qu
 
 ### Estructura de una matriz
 
-$$A = \begin{bmatrix} 
+$$\mathbf{A} = \begin{bmatrix} 
     a_{11} & a_{12} & . & . &. & a_{1j} & . & . & . & a_{1n} \\
     a_{21} & a_{22} & . & . &. & a_{2j} & . & . & . & a_{2n} \\
     . & . & . & . &. & . & . & . & . & . \\
