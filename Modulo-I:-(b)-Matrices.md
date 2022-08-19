@@ -200,11 +200,6 @@ $$\begin{align}
 
 $$\begin{align}
 \mathbf{A^T} = \begin{bmatrix} 
-    a^T_{11} & a^T_{12} \\
-    a^T_{21} & a^T_{22} \\
-    a^T_{31} & a^T_{32} \\
-\end{bmatrix}=
-\begin{bmatrix} 
     a_{11} & a_{12} & a_{13} \\
     a_{21} & a_{22} & a_{23}    
 \end{bmatrix}^T=
@@ -212,5 +207,10 @@ $$\begin{align}
     a_{11} & a_{21} \\
     a_{12} & a_{22} \\
     a_{13} & a_{23} \\
-\end{bmatrix}
+\end{bmatrix} 
+\begin{bmatrix} 
+    a^T_{11} & a^T_{12} \\
+    a^T_{21} & a^T_{22} \\
+    a^T_{31} & a^T_{32} \\
+\end{bmatrix}=
 \end{align}$$  
