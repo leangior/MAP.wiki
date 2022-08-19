@@ -110,3 +110,5 @@ Intuitivamente podemos pensar que multiplicar una matriz **A** por un número re
 Luego digamos, sea *k* un valor escalar (un número real cualquiera) y **A** una matriz de *m* filas y *n* columnas, el producto *k***A**=**C** se define mediante la operación
 
 $$k.a_{ij}=c_{ij}$$
+
+Esto es, sencillamente se multiplica cada una de las entradas de la matriz **A** por el escalar para obtener las entradas correspondientes de la matriz **C** resultante
