@@ -61,7 +61,9 @@ Asimismo, $a_{ij}$ es la *entrada* (el valor del elemento) correspodiente a la i
 
 ### Álgebra de Matrices (operaciones fundamentales)
 
-#### Suma
+#### 1. Suma
+
+La primer operación que debe introducirse apra la definición del Álgebra es la suma. 
 
 Sean **A** y **B** dos matrices cualquiera, ambas con igual dimensión de *n* filas y *m* columnas, se define la operación *suma de matrices* **A+B=C**, cuya operación relaciona las entradas de **A** y **B**, para la obtención de las entradas de **C** de la siguiente manera:
 
