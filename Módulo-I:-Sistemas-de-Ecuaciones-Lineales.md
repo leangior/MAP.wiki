@@ -364,6 +364,6 @@ que es la **solución** del sistema.
 Asimismo, puede comprobarse que si el sistema estuviera compuesto por N estratos, la solución queda dada mediante
 
 $$\begin{align}
-q=&{H_1-H_{N+1}} \over {\sum \dfrack{si}{L_i}}
+q=&{H_1-H_{N+1}} \over {\sum \dfrac{si}{L_i}}
 \end{align}$$
 
