@@ -42,7 +42,7 @@ Asimismo, como se viene realizando en el marco de este taller, la perspectiva qu
 
 ### Estructura de una matriz
 
-Entenderemos a toda matriz como un arreglo de números (datos) en *m* filas y *n* columnas. Asimismo, se introduce la notación: por un lado la simplificada, en la cual las matrices se repesentan por letras mayúsculas en *negrita* y, por otro lado, la expandida para la cual sus componentes se representan con la misma letra en minúscula y se les asigna dos subíndices, indicando la situación (fila y columna). Así, si **A** es una matriz, luego su representación matemática queda dada mediante la siguiente igualdad  
+Entenderemos a toda matriz como un arreglo de números (datos) en *m* filas y *n* columnas. Asimismo, se introduce la notación: por un lado la simplificada, en la cual las matrices se repesentan por letras mayúsculas en *negrita* y, por otro lado, la expandida para la cual sus componentes o *entradas* se representan con la misma letra en minúscula y se les asigna dos subíndices, indicando la situación (fila y columna). Así, si **A** es una matriz, luego su representación matemática queda dada mediante la siguiente igualdad:  
 
 $$\mathbf{A} = \begin{bmatrix} 
     a_{11} & a_{12} & . & . &. & a_{1j} & . & . & . & a_{1n} \\
@@ -57,3 +57,4 @@ $$\mathbf{A} = \begin{bmatrix}
     a_{m1} & a_{n2} & . & . &. & a_{mj} & . & . & . & a_{mn} \\
     \end{bmatrix}$$ 
 
+Asimismo, $a_ij$ es la *entrada* (el valor del elemento) correspodiente a la i-ésima fila y j-ésima columna. La dimensión (o dimensiones) de la matriz quedan determinadas por el número de *m* filas y *n* columnas. Luego, diremos que **A** es una matriz de *mxn*. Para el caso que *n*=*m*, diremos que la matriz es **cuadrada**. 
