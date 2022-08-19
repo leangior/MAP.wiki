@@ -70,7 +70,7 @@ $$\begin{align}
 a_{i1} & a_{i2} & . & . & . & a_{ij} & . & . & . & a_{in}\end{bmatrix}
 \end{align}$$ 
 
-- Mientras el j-ésimo vector columna lo estará mediante
+- Mientras el j-ésimo vector columna lo estará mediante:
 
 $$\begin{align}
 \mathbf{b_j}=\begin{bmatrix}
