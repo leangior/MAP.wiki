@@ -113,7 +113,7 @@ $$k.a_{ij}=c_{ij}$$
 
 Esto es, sencillamente se multiplica cada una de las entradas de la matriz **A** por el escalar para obtener las entradas correspondientes de la matriz **C** resultante. 
 
-> Así considerando la matriz **A** del ejemplo 1 y un valor escalar *k*, resulta: 
+> Ejemplo 2. Así considerando la matriz **A** del ejemplo 1 y un valor escalar *k*, resulta: 
 
 
 $$\begin{align}
@@ -131,4 +131,4 @@ $$\begin{align}
 \end{bmatrix}
 \end{align}$$ 
 
-El producto por un escalar cumple con la propiedades distributiva (para la suma de 2 o más matrices) *k*(**A**+**B**)=*k***A**+*k***B** y conmutativa *k***A*=*k***A*.
+El producto por un escalar cumple con la propiedades distributiva (para la suma de 2 o más matrices) *k*(**A**+**B**)=*k***A**+*k***B** y conmutativa *k***A**=*k***A**.
