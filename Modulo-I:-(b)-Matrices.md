@@ -238,9 +238,17 @@ a_{ip}
 
 #### 5. Producto punto 
 
-Sean **a** y **b** n-vectores fila y columna, respectivamente. Definimos al producto punto **a*.**b** como la combinación lineal de asignar a cada k-ésimo elemento de b el k-ésimo correspodiente de **a**. Esto es:
+Sean **a** y **b** n-vectores fila y columna, respectivamente. Definimos al producto punto **a.b** como la combinación lineal de asignar a cada k-ésimo elemento de b el k-ésimo correspodiente de **a**. Esto es:
 
 $$\begin{align}
-\mathbf{a.b}=a_{11}b_{11}+a_{12}b_{21}+...+a_{1j}b_{j1}+...+a_{1n}b_{n1}=\sum_{k=1}^{n} a_{ik}b_{k1}
+\mathbf{a.b}=a_{11}b_{11}+a_{12}b_{21}+...+a_{1j}b_{j1}+...+a_{1n}b_{n1}=\sum_{k=1}^{n} a_{1k}b_{k1}
 \end{align}$$
 
+#### 6. Producto de matrices
+
+Definido el producto punto entre vectores fila y columna se puede definir el producto entre 2 matrices **A.B**=**C**. Específicamente, la entrada *c*<sub>ij</sub> de la i-ésima fila y j-ésima columna de la matriz de dimensiones *mxn*, obtenida mediante el producto **A.B**, se corresponde al priducto punto del i-ésimo vector fila de **A** y el j.ésimo vector columna de **B**.
+
+$$\begin{align}
+c_{ij}=\sum_{k=1}^{n} a_{ik}b_{kj}
+\end{align}$$
+ 
