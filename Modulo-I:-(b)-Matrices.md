@@ -60,8 +60,8 @@ $$\mathbf{A} = \begin{bmatrix}
 Asimismo, $a_{ij}$ es la *entrada* (el valor del elemento) correspodiente a la i-ésima fila y j-ésima columna. La dimensión (o dimensiones) de la matriz quedan determinadas por el número de *m* filas y *n* columnas. Luego, diremos que **A** es una matriz de *mxn*. Para el caso que *n*=*m*, diremos que la matriz es **cuadrada**. Asimismo, como se introdujo en la sección de SELs, podemos observar que tanto las columnas como las filas están compuestas por una *sucesión ordenada de valores reales*, de manera tal que los definiremos respectivamente como **vectores fila** y **vectores columna** de la matriz. En otras palabras, siguiendo la notación propuesta, toda matriz está compuesta
 por una cantidad de:
 
-- Una cantidad de *m* **vectores fila** compuestos por *n* elementos (*n-vectores*, ver definición de *p-vector* más abajo) 
-- Una cantidad de *n* **vectores columna** compuestos por *m* elementos (*m-vectores*, ver definición de *p-vector* más abajo) 
+- *m* **vectores fila** compuestos por *n* elementos (*n-vectores*, ver definición de *p-vector* más abajo) 
+- *n* **vectores columna** compuestos por *m* elementos (*m-vectores*, ver definición de *p-vector* más abajo) 
 
 - Así, el *i*-ésimo vector fila **a**<sub>i</sub> de la matriz **A** estará compuesto por los siguientes elementos:
 
