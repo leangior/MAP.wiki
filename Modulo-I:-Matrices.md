@@ -65,7 +65,7 @@ Asimismo, $a_{ij}$ es la *entrada* (el valor del elemento) correspodiente a la i
 
 La primer operación que debe introducirse apra la definición del Álgebra es la suma. 
 
-Sean **A** y **B** dos matrices cualquiera, ambas con igual dimensión de *n* filas y *m* columnas, se define la operación *suma de matrices* **A+B=C**, cuya operación relaciona las entradas de **A** y **B**, para la obtención de las entradas de **C** de la siguiente manera:
+Sean **A** y **B** dos matrices cualquiera, ambas con igual dimensión de *m* filas y *n* columnas, se define la operación *suma de matrices* **A+B**=**C**, cuya operación relaciona las entradas de **A** y **B**, para la obtención de las entradas de **C** de la siguiente manera:
 
 $$\begin{align}
 a_{ij}+b_{ij}=c_{ij}
@@ -88,7 +88,7 @@ $$\begin{align}
 \end{bmatrix}
 \end{align}$$
 
-> la matriz **C=A+B** estará constituída por 
+> la matriz **C**=**A+B** estará constituída por 
 
 $$\begin{align}
 \mathbf{C} = \begin{bmatrix} 
@@ -105,4 +105,8 @@ $$\begin{align}
 
 Una vez definida la suma, puede introducirse la operación producto por un número real *k* cualquiera. 
 
-Intuitivamente podemos pensar que multiplicar una matriz **A** por un número real *k* equivale a sumar esta matriz *k* veces. En efecto, esto es así y resulta evidente que la operación satisface la restricción de la suma (igual dimensión, pues **A** posee las mismas dimensiones que **A**).
+Intuitivamente podemos pensar que multiplicar una matriz **A** por un número real *k* equivale a sumar esta matriz *k* veces (de ahí *que se produzca escalamiento*), de manera semejante a como se define para el conjunto de números reales. Además, resulta evidente que la operación así definida satisface la restricción precedente de la definición adoptada en la suma (igual dimensión, pues **A** posee las mismas dimensiones que **A**).
+
+Luego digamos, sea *k* un valor escalar (un número real cualquiera) y **A** una matriz de *m* filas y *n* columnas, el producto *k***A**=**C** se define mediante la operación
+
+$$k.a_{ij}=c_{ij}$$
