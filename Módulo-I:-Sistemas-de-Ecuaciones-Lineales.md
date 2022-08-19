@@ -3,7 +3,7 @@
 # Matemática Aplicada (Introducción a la Modelación Matemática en Cs. Ambientales) 
 - Comisión Ecología: Dr. Leandro Giordano / Prof. Silvana Ávila
 
-## Módulo I: a. Sistemas de Ecuaciones Lineales y Modelos Matriciales
+## Módulo I: (a) Sistemas de Ecuaciones Lineales y Modelos Matriciales
 
 ### Objetivo
 
