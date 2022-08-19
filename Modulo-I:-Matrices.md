@@ -132,3 +132,11 @@ $$\begin{align}
 \end{align}$$ 
 
 El producto por un escalar cumple con la propiedades distributiva (para la suma de 2 o más matrices) *k*(**A**+**B**)=*k***A**+*k***B** y asociativa,d e modo tal que si *k* y *d* son dos escalares *k*(*d***A**)=(*kd*)**A**.
+
+#### 2. Resta
+
+Definida la suma y el producto por un escalar puede introducirse la resta. Esto es, sean **A** y **B** 2 matrices de *m* filas y *n* columnas, la resta se define mediante la operación **A**+(-1)**B**=**C**, esto es
+
+$$a_{ij}+(-1)b_{ij}=c_{ij}$$
+
+En otras palabras, se restan las entradas situadas en la misma fila y columna de cada una de las 2 matrices **A** y **B** para obtener las entradas correspondientes de la matriz **C**.
