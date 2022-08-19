@@ -131,4 +131,4 @@ $$\begin{align}
 \end{bmatrix}
 \end{align}$$ 
 
-El producto por un escalar cumple con la propiedades distributiva (para la suma de 2 o más matrices) *k*(**A**+**B**)=*k***A**+*k***B** y conmutativa *k***A**=**A***k*.
+El producto por un escalar cumple con la propiedades distributiva (para la suma de 2 o más matrices) *k*(**A**+**B**)=*k***A**+*k***B** y asociativa,d e modo tal que si *k* y *d* son dos escalares *k*(*d***A**)=(*k**d*)**A**.
