@@ -59,4 +59,12 @@ $$\mathbf{A} = \begin{bmatrix}
 
 Asimismo, $a_{ij}$ es la *entrada* (el valor del elemento) correspodiente a la i-ésima fila y j-ésima columna. La dimensión (o dimensiones) de la matriz quedan determinadas por el número de *m* filas y *n* columnas. Luego, diremos que **A** es una matriz de *mxn*. Para el caso que *n*=*m*, diremos que la matriz es **cuadrada**.
 
-### Álgebra de Matrices 
+### Álgebra de Matrices (operaciones fundamentales)
+
+#### Suma
+
+Sean **A** y **B** dos matrices cualquiera, ambas con igual dimensión de *n* filas y *m* columnas, se define la operación *suma de matrices* **A+B=C**, la cual queda dada mediante:
+
+$$\begin{align}
+a_{ij}+b_{ij}=c_{ij}
+\end{align}$$
