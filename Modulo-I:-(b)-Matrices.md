@@ -179,9 +179,9 @@ En otras palabras, se restan las entradas situadas en la misma fila y columna de
 
 #### 4. Transposición (Matriz Transpuesta)
 
-Sea **A** una matriz de *m* filas, definimos a la matriz transpuesta **A**<sup>**T**</sup> como la resultante de la operación de *transposición* sobre todas las entradas de **A**
+Sea **A** una matriz de *m* filas y *n* columnas (*mxn*), definimos a la matriz transpuesta **A**<sup>**T**</sup> como la resultante de la operación de *transposición* sobre todas las entradas de **A**, la cual establece (el operador $[.]^T$ indica la transpocición sobre la entrada) 
 
 $$[a_{ij}]^T=[a_{ji}]$$
 
-Así se establece que para cualquier entrada $a_{ij}$ de la matriz el operador de transposición $[a_{ij}]^T$ invierte el orden de los subíndices. Consecuentemente, la matriz resultante **A**<sup>**T**</sup> se obtiene al intercambiar los vectores fila de **A** por los vectores columna.
+Así se establece que para cualquier entrada $a_{ij}$ de la matriz el operador de transposición $[a_{ij}]^T$ invierte el orden de los subíndices, de tal forma que a la entrada de la i-ésima fila y j-ésima columna de la matriz **A** se le asigna a la j-ésima fila y a la i-ésima columna de la matriz transpuesta de **A**<sup>**T**</sup>. En síntesis, la matriz resultante **A**<sup>**T**</sup> se obtiene al intercambiar los vectores fila de **A** por los vectores columna. En consecuencia, si las dimensiones de la matriz **A** son *mxn*, **A**<sup>**T**</sup> tendrá dimensiones *nxm*. 
 
