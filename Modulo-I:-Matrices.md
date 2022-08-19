@@ -69,7 +69,7 @@ $$\begin{align}
 a_{ij}+b_{ij}=c_{ij}
 \end{align}$$
 
-En otas palabras, se suman las entradas de cada matriz **A** y **B**, de acuerdo a su situación de fila y columna, para obtener la entrada correspondiente en la matriz **C**.
+En otas palabras, se suman las entradas de cada matriz **A** y **B**, de acuerdo a su situación de fila y columna, para obtener la entrada correspondiente en la matriz **C**. La suma es conmutativa (esto puede demostrarse dado que ambas matrices tienen ídem dimensiones).
 
 
 > Así, por ejemplo, sean **A** y **B** matrices de 2x3:
@@ -79,7 +79,7 @@ $$\begin{align}
     a_{11} & a_{12} & a_{13} \\
     a_{21} & a_{22} & a_{23}    
 \end{bmatrix} 
-\\;
+\\; \\;
 \mathbf{B} = \begin{bmatrix} 
     b_{11} & b_{12} & b_{13} \\
     b_{21} & b_{22} & b_{23}    
