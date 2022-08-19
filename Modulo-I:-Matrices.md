@@ -42,7 +42,7 @@ Asimismo, como se viene realizando en el marco de este taller, la perspectiva qu
 
 ### Estructura de una matriz
 
-Utizando la notación matemática del Álgebra de matrices, diremos que toda estructura/entidad matemática **A** es una matriz si es un arreglo de números (datos) en *m* filas y *n* columnas.  
+Entenderemos a toda matriz como un arreglo de números (datos) en *m* filas y *n* columnas. Asimismo, se introduce la notación: por un lado la simplificada, en la cual las matrices se repesentan por letras mayúsculas en *negrita* y, por otro lado, la expandida para la cual sus componentes se representan con la misma letra en minúscula y se les asigna dos subíndices, indicando la situación (fila y columna). Así, si **A** es una matriz, luego su representación matemática queda dada mediante la siguiente igualdad  
 
 $$\mathbf{A} = \begin{bmatrix} 
     a_{11} & a_{12} & . & . &. & a_{1j} & . & . & . & a_{1n} \\
