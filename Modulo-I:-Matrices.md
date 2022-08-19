@@ -65,14 +65,14 @@ por una cantidad de:
 -Así, el *i*-ésimo vector fila **a** <sub>i</sub> de la matriz **A** estará compuesto por los siguientes elementos:
 
 $$\begin{align}
-\mathbf{a_i}\begin{bmatrix}
+\mathbf{a_i}=\begin{bmatrix}
 a_{i1} & a_{i2} & . & . & . & a_{ij} & . & . & . & a_{in}\end{bmatrix}
 \end{align}$$ 
 
 -Mientras el j-ésimo vector columna lo estará mediante
 
 $$\begin{align}
-\mathbf{b_i}\begin{bmatrix}
+\mathbf{b_j}=\begin{bmatrix}
 b_{1j}  \\
 a_{2j} \\
 .  \\
@@ -85,6 +85,8 @@ b_{ij}
 b_{mj} &
 \end{bmatrix}
 \end{align}$$ 
+
+Desde otro punto de vista, podemos advertir que los vectores fila **a** <sub>i</sub> y columna **b** <sub>j</sub>, son matrices de *1xm* y *nx1*, respectivamente. Cualquier matriz de dimensiones 1xn recibe la denominación de *n-vector* (un vector con *n* componentes), así como cualquier matriz de mx1 recibe la denominación de m-vector (un vector con *m*) componentes. Así, genéricamente, en el desarrollo de este taller, un *p-vector* será un vector (fila o columna) con *p* componentes (valores reales ordenados). 
  
 ### Álgebra de Matrices (operaciones fundamentales)
 
