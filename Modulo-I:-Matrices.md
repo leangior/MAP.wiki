@@ -57,4 +57,6 @@ $$\mathbf{A} = \begin{bmatrix}
     a_{m1} & a_{n2} & . & . &. & a_{mj} & . & . & . & a_{mn} \\
     \end{bmatrix}$$ 
 
-Asimismo, $a_{ij}$ es la *entrada* (el valor del elemento) correspodiente a la i-ésima fila y j-ésima columna. La dimensión (o dimensiones) de la matriz quedan determinadas por el número de *m* filas y *n* columnas. Luego, diremos que **A** es una matriz de *mxn*. Para el caso que *n*=*m*, diremos que la matriz es **cuadrada**. 
+Asimismo, $a_{ij}$ es la *entrada* (el valor del elemento) correspodiente a la i-ésima fila y j-ésima columna. La dimensión (o dimensiones) de la matriz quedan determinadas por el número de *m* filas y *n* columnas. Luego, diremos que **A** es una matriz de *mxn*. Para el caso que *n*=*m*, diremos que la matriz es **cuadrada**.
+
+### Álgebra de Matrices 
