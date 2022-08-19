@@ -63,8 +63,10 @@ Asimismo, $a_{ij}$ es la *entrada* (el valor del elemento) correspodiente a la i
 
 #### Suma
 
-Sean **A** y **B** dos matrices cualquiera, ambas con igual dimensión de *n* filas y *m* columnas, se define la operación *suma de matrices* **A+B=C**, la cual queda dada mediante:
+Sean **A** y **B** dos matrices cualquiera, ambas con igual dimensión de *n* filas y *m* columnas, se define la operación *suma de matrices* **A+B=C**, cuya operación relaciona las entradas de **A** y **B**, para la obtención de las entradas de **C** de la siguiente manera:
 
 $$\begin{align}
 a_{ij}+b_{ij}=c_{ij}
 \end{align}$$
+
+En otas palabras, se suman las entradas de cada matriz **A** y **B**, de acuerdo a su situación de fila y columna, para obtener la entrada correspondiente en la matriz **C**.
