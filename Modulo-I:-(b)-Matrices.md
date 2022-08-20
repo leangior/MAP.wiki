@@ -280,6 +280,42 @@ De acuerdo a las reglas del producto punto, las cuales hereda el producto matric
 - Así, es evidente que la matriz resultante **C** tendrá dimensiones *mxn*.
 - Asimismo, el producto por definición no es conmutable. Esto es, la conmutación no puede aplicarse en todos los casos posibles, si no únicamente cuando sea m=n (esto último siempre se cumple con seguridad en el caso de 2 matrices cuadradas, no así necesariamente para el resto de los casos).   
 
+> Ejemplo 6. Sean **A** y **B**
+
+$$\begin{align}
+\mathbf{A} = \begin{bmatrix} 
+    a_{11} & a_{12} & a_{13} \\
+    a_{21} & a_{22} & a_{23}    
+\end{bmatrix} 
+\\; \\;
+\mathbf{B} = \begin{bmatrix} 
+    b_{11} & b_{12} &  \\
+    b_{21} & b_{22} & \\
+    b_{31} & b_{32}   
+\end{bmatrix}
+\end{align}$$
+
+> Luego, el producto **A.B** será:
+$$\begin{align}
+\mathbf{AB}=
+\begin{bmatrix} 
+    a_{11} & a_{12} & a_{13} \\
+    a_{21} & a_{22} & a_{23}    
+\end{bmatrix}
+\begin{bmatrix} 
+    b_{11} & b_{12} &  \\
+    b_{21} & b_{22} & \\
+    b_{31} & b_{32}   
+\end{bmatrix}=
+\begin{bmatrix} 
+    a_{11}b_{11} + a_{12}b_{21} + a_{13}b_{31} & a_{11}b_{12} + a_{12}b_{22} + a_{13}b_{32} \\
+    a_{21}b_{11} + a_{22}b_{21} + a_{23}b_{31} & a_{21}b_{12} + a_{22}b_{22} + a_{23}b_{32}    
+\end{bmatrix}=
+\begin{bmatrix} 
+    c_{11} & c_{12} \\
+    c_{21} & c_{22}
+\end{bmatrix}=\mathbf{C}
+
 #### 7. Formulación Matricial de un SEL
 
 La definición del producto punto y, de ahí, del producto entre 2 matrices permite formular un SEL utilizando matrices y notación matricial, de manera tal que se podrán utilizar las propiedades de estas entidades/objetos y de su Álgebra (las reglas de operación sobre estos) para evaluar la existencia y el tipo de soluciones posibles.
