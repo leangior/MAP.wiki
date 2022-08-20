@@ -378,10 +378,12 @@ x_{j1}
 . \\
 x_{n1}
 \end{bmatrix}=
+\begin{bmatrix}
 a_{11}x_1+a_{12}x_2+...+a_{1n}x_n&=b_1 \\
 a_{21}x_1+a_{22}x_2+...+a_{1n}x_n&=b_2 \\
 .& \\ 
 .& \\ 
 .& \\
-a_{m1}x_1+a_{m2}x_2+...+a_{mn}x_n&=b_m 
+a_{m1}x_1+a_{m2}x_2+...+a_{mn}x_n&=b_m
+\end{bmatrix} 
 \end{align}$$
