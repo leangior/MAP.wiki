@@ -244,13 +244,12 @@ $$\begin{align}
 \mathbf{ab}=a_{11}b_{11}+a_{12}b_{21}+...+a_{1j}b_{j1}+...+a_{1p}b_{n1}=\sum_{k=1}^{p} a_{1k}b_{k1}
 \end{align}$$
 
-> Ejemplo 5. Sean \mathbf{a} y \mathbf{b} los siguientes 3-vectores fila y columna:
+> Ejemplo 5. Sean $\mathbf{a}$ y $\mathbf{b}$ los siguientes *3-vectores* fila y columna:
 
 $$\begin{align}
 \mathbf{a}=\begin{bmatrix}
 a_{11} & a_{12} & a_{13} \\
 \end{bmatrix}
-\end{align}$$
 \\; \\;
 \mathbf{b}=\begin{bmatrix}
 b_{11} \\ 
