@@ -401,3 +401,9 @@ b_{i} \\
 b_{m}
 \end{bmatrix}=\mathbf{b}
 \end{align}$$
+
+Demostrándose que cualquier SEL con *m* incógnitas y *n* ecuaciones puede expresarse mediante el producto entre la **matriz de coeficientes** **A** (*mxn*) y el **vector de incógnitas x** (nx1), así obteniéndose el **vector de términos independientes b* (mx1). Luego, la formulación matricial de cualquier SEL (*o descomposición en un producto de matrices*), en notación simplificada y siguiendo las definiciones previamente adoptadas sobre **A**,**x** y **b**, queda dada mediante:
+
+$$\begin{align}
+\mathbf{A.x}=b
+\end{align} 
