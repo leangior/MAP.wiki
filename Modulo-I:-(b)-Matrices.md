@@ -78,8 +78,7 @@ a_{2j} \\
 .  \\
 . \\
 . \\
-a_{ij}
-.  \\
+a_{ij} \\
 . \\
 . \\
 a_{mj} &
@@ -215,7 +214,7 @@ Una aplicación importante de la operación de transposición es la capacidad de
 
 $$\begin{align}
 \mathbf{a_i}=\begin{bmatrix}
-a_{i1} & a_{i2} & . & . & . & a_{ij} & . & . & . & a_{ip}\end{bmatrix}
+a_{i1} & a_{i2} & . & . & . & a_{ij} & . & . & a_{ip}\end{bmatrix}
 \end{align}$$ 
 
 > la operación (**a**<sub>i</sub>)<sup>T</sup> lo rota y lo transforma en un p-vector columna (px1)
@@ -227,8 +226,7 @@ a_{i2}  \\
 .  \\
 .  \\
 .  \\
-a_{ij} 
-. \\
+a_{ij} \\
 . \\ 
 . \\  
 a_{ip}
