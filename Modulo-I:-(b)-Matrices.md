@@ -312,4 +312,22 @@ $$\mathbf{A} = \begin{bmatrix}
     a_{m1} & a_{n2} & . & . &. & a_{mj} & . & . & . & a_{mn} \\
     \end{bmatrix}$$ 
 
-de dimensiones *mxn*
+de dimensiones *mxn*.
+
+Asimismo, podríamos ordenar las *n* incógnitas en un n-vector (nx1), obteniéndose el *vector de incógnitas* **x**:
+
+$$\begin{align}
+\mathbf{x}=\begin{bmatrix}
+x_{11} \\ 
+x_{21} \\ 
+x_{21} \\  
+. \\ 
+. \\
+. \\
+x_{j1}
+. \\ 
+. \\
+. \\
+x_{n1}
+\end{bmatrix}
+\end{align}$$ 
