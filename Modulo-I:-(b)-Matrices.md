@@ -284,7 +284,7 @@ De acuerdo a las reglas del producto punto, las cuales hereda el producto matric
 
 #### 7. Formulación Matricial de un SEL
 
-La definición del producto punto y, de ahí, del producto entre 2 matrices permite formular un SEL utilizando matrices y notación matricial, de manera tal que se podrán utilizar las propiedades de etas entidades y de su Álgebra para evaluar la existencia y el tipo de soluciones posibles.
+La definición del producto punto y, de ahí, del producto entre 2 matrices permite formular un SEL utilizando matrices y notación matricial, de manera tal que se podrán utilizar las propiedades de estas entidades/objetos y de su Álgebra (las reglas de operación sobre estos) para evaluar la existencia y el tipo de soluciones posibles.
 
  
 
