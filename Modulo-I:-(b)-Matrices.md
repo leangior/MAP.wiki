@@ -282,7 +282,7 @@ De acuerdo a las reglas del producto punto, las cuales hereda el producto matric
 - Así, es evidente que la matriz resultante **C** tendrá dimensiones *mxn*.
 - Asimismo, el producto por definición no es conmutable. Esto es, la conmutación no puede aplicarse en todos los casos posibles, si no únicamente cuando sea m=n (esto último siempre se cumple con seguridad en el caso de 2 matrices cuadradas, no así necesariamente para el resto de los casos).   
 
-7. Formulación Matricial de un SEL
+#### 7. Formulación Matricial de un SEL
 
 La definición del producto punto y, de ahí, del producto entre 2 matrices permite formular un SEL utilizando matrices y notación matricial, de manera tal que se podrán utilizar las propiedades de etas entidades y de su Álgebra para evaluar la existencia y el tipo de soluciones posibles.
 
