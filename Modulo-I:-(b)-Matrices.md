@@ -252,7 +252,6 @@ a_{11} & a_{12} & a_{13} \\
 \end{bmatrix}
 \end{align}$$
 \\; \\;
-$$\begin{align}
 \mathbf{b}=\begin{bmatrix}
 b_{11} \\ 
 b_{21} \\ 
