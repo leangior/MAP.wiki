@@ -273,7 +273,7 @@ c_{ij}=\sum_{k=1}^{p} a_{ik}b_{kj}
 \end{align}$$
 
 
->  El procedimiento establece que para obtener la entrada *c*<sub>11</sub>, de la matriz resultante **A.B=C**, deberá realizarse el producto punto entre la fila 1 de la matriz **A** (p-vector fila) y la columna 1 (p-vector columna) de la matriz **B**. Luego, para obtener *c*<sub>12</sub> se realizará el producto punto de la fila 1 de **A** por la columna 2 de **B**, y así *evaluando el producto punto de todas las filas de **A** con las columnas de **B***. En suma, se procederá realizando el producto punto de todas las filas de **A** por todas las columnas de **B**, para finalmente obtener **C**. 
+>  El procedimiento establece que para obtener la entrada *c*<sub>11</sub>, de la matriz resultante **A.B=C**, deberá realizarse el producto punto entre la fila 1 de la matriz **A** (p-vector fila) y la columna 1 (p-vector columna) de la matriz **B**. Luego, para obtener *c*<sub>12</sub> se realizará el producto punto de la fila 1 de **A** por la columna 2 de **B**, y así *evaluando el producto punto de todas las filas de* **A** *con las columnas de* **B**. En suma, se procederá realizando el producto punto de todas las filas de **A** por todas las columnas de **B**, para finalmente obtener **C**. 
 
 
 De acuerdo a las reglas del producto punto, las cuales hereda el producto matricial, puede notarse:
