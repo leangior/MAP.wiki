@@ -350,10 +350,10 @@ b_{m1}
 \end{bmatrix}
 \end{align}$$ 
 
-Si observamos, el producto **Ax=b** tendrá dimensiones *mx1* (puesto que las dimensiones de **A** son *mxn* y de **x** son nx1). Así, podemos desarrollar el producto, extendiendo la notación matricial y utilizando las operaciones previamente definidas, de manera tal que:
+Si observamos, el producto **Ax=b** tendrá dimensiones *mx1* (puesto que las dimensiones de **A** son *mxn* y de **x** son nx1). Así, podemos desarrollar el producto, extendiendo la notación matricial y utilizando las operaciones previamente definidas, de manera tal que si desarrollamos el producto observaremos:
 
 $$\begin{align}
-\mathbf{A} = \begin{bmatrix} 
+\begin{bmatrix} 
     a_{11} & a_{12} & . & . &. & a_{1j} & . & . & . & a_{1n} \\
     a_{21} & a_{22} & . & . &. & a_{2j} & . & . & . & a_{2n} \\
     . & . & . & . &. & . & . & . & . & . \\
@@ -365,7 +365,7 @@ $$\begin{align}
     . & . & . & . &. & . & . & . & . & . \\
     a_{m1} & a_{n2} & . & . &. & a_{mj} & . & . & . & a_{mn} \\
     \end{bmatrix}.
-\mathbf{x}=\begin{bmatrix}
+\begin{bmatrix}
 x_{11} \\ 
 x_{21} \\ 
 x_{21} \\  
@@ -378,4 +378,10 @@ x_{j1}
 . \\
 x_{n1}
 \end{bmatrix}=
+a_{11}x_1+a_{12}x_2+...+a_{1n}x_n&=b_1 \\
+a_{21}x_1+a_{22}x_2+...+a_{1n}x_n&=b_2 \\
+.& \\ 
+.& \\ 
+.& \\
+a_{m1}x_1+a_{m2}x_2+...+a_{mn}x_n&=b_m 
 \end{align}$$
