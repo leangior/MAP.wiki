@@ -318,17 +318,17 @@ Asimismo, podríamos ordenar las *n* incógnitas en un n-vector (nx1), obtenién
 
 $$\begin{align}
 \mathbf{x}=\begin{bmatrix}
-x_{11} \\ 
-x_{21} \\ 
-x_{21} \\  
+x_{1} \\ 
+x_{2} \\ 
+x_{3} \\  
 . \\ 
 . \\
 . \\
-x_{j1}
+x_{j}
 . \\ 
 . \\
 . \\
-x_{n1}
+x_{n}
 \end{bmatrix}
 \end{align}$$ 
 
@@ -336,17 +336,17 @@ Asimismo, podríamos ordenar los *m* términos independientes en un m-vector (mx
 
 $$\begin{align}
 \mathbf{b}=\begin{bmatrix}
-b_{11} \\ 
-b_{21} \\ 
-b_{21} \\  
+b_{1} \\ 
+b_{2} \\ 
+b_{3} \\  
 . \\ 
 . \\
 . \\
-b_{i1}
+b_{i}
 . \\ 
 . \\
 . \\
-b_{m1}
+b_{m}
 \end{bmatrix}
 \end{align}$$ 
 
@@ -366,21 +366,25 @@ $$\begin{align}
     a_{m1} & a_{n2} & . & . &. & a_{mj} & . & . & . & a_{mn} \\
     \end{bmatrix}.
 \begin{bmatrix}
-x_{11} \\ 
-x_{21} \\ 
-x_{21} \\  
+x_{1} \\ 
+x_{2} \\ 
+x_{3} \\  
 . \\ 
 . \\
 . \\
-x_{j1}
+x_{j}
 . \\ 
 . \\
 . \\
-x_{n1}
+x_{n}
 \end{bmatrix}=
 \begin{bmatrix}
 a_{11}x_1+a_{12}x_2+...+a_{1n}x_n&=b_1 \\
 a_{21}x_1+a_{22}x_2+...+a_{1n}x_n&=b_2 \\
+.& \\ 
+.& \\ 
+.& \\
+a_{i1}x_1+a_{i2}x_2+...+a_{in}x_n&=b_2 \\
 .& \\ 
 .& \\ 
 .& \\
