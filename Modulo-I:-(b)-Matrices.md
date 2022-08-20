@@ -406,4 +406,4 @@ Demostrándose que cualquier SEL con *m* incógnitas y *n* ecuaciones puede expr
 
 $$\begin{align}
 \mathbf{A.x}=b
-\end{align} 
+\end{align}$$ 
