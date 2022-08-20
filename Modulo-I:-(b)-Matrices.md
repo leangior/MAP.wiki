@@ -335,7 +335,7 @@ x_{n1}
 Asimismo, podríamos ordenar los *m* términos independientes en un m-vector (mx1), obteniéndose el *vector de terminos independientes* **b**:
 
 $$\begin{align}
-\mathbf{x}=\begin{bmatrix}
+\mathbf{b}=\begin{bmatrix}
 b_{11} \\ 
 b_{21} \\ 
 b_{21} \\  
@@ -349,3 +349,36 @@ b_{i1}
 b_{m1}
 \end{bmatrix}
 \end{align}$$ 
+
+Si observamos, el producto **Ax=b** tendrá dimensiones *mx1* (puesto que las dimensiones de **A** son *mxn* y de **x** son nx1). Así, podemos desarrollar el producto, extendiendo la notación matricial y utilizando las operaciones previamente definidas, de manera tal que:
+
+$$\begin{align}
+\mathbf{A} = \begin{bmatrix} 
+    a_{11} & a_{12} & . & . &. & a_{1j} & . & . & . & a_{1n} \\
+    a_{21} & a_{22} & . & . &. & a_{2j} & . & . & . & a_{2n} \\
+    . & . & . & . &. & . & . & . & . & . \\
+    . & . & . & . &. & . & . & . & . & . \\
+    . & . & . & . &. & . & . & . & . & . \\
+    a_{i1} & a_{i2} & . & . &. & a_{ij} & . & . & . & a_{in} \\
+    . & . &  & . &. & . & . & . & . & . \\
+    . & . & . & . &. & . & . & . & . & . \\
+    . & . & . & . &. & . & . & . & . & . \\
+    a_{m1} & a_{n2} & . & . &. & a_{mj} & . & . & . & a_{mn} \\
+    \end{bmatrix}
+$$\begin{align}
+\mathbf{x}=\begin{bmatrix}
+x_{11} \\ 
+x_{21} \\ 
+x_{21} \\  
+. \\ 
+. \\
+. \\
+x_{j1}
+. \\ 
+. \\
+. \\
+x_{n1}
+\end{bmatrix}
+\end{align}$$ 
+
+\end{align}$$
