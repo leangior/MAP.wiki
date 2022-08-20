@@ -295,7 +295,7 @@ $$\begin{align}
 \end{bmatrix}
 \end{align}$$
 
-> Luego, el producto **A.B** será:
+> Luego, el producto **A.B=C** será:
 
 $$\begin{align}
 \mathbf{AB}=
@@ -318,7 +318,7 @@ $$\begin{align}
 \end{bmatrix}=\mathbf{C}
 \end{align}$$
 
-de dimensiones 2x2 (*mxn*).
+con la matriz **C** de dimensiones 2x2 (*mxn*).
 
 #### 7. Formulación Matricial de un SEL
 
