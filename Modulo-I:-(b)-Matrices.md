@@ -348,7 +348,7 @@ b_{m}
 \end{bmatrix}
 \end{align}$$ 
 
-Si observamos, el producto **Ax=b** tendrá dimensiones *mx1* (puesto que las dimensiones de **A** son *mxn* y de **x** son nx1). Así, podemos desarrollar el producto, extendiendo la notación matricial y utilizando las operaciones previamente definidas, de manera tal que si desarrollamos el producto observaremos:
+Si observamos, el producto **Ax=b** tendrá dimensiones *mx1* (puesto que las dimensiones de **A** son *mxn* y de **x** son nx1). Así, podemos desarrollar el producto, extendiendo la notación matricial y utilizando las operaciones previamente definidas, de manera tal que observaremos:
 
 $$\begin{align}
 \begin{bmatrix} 
