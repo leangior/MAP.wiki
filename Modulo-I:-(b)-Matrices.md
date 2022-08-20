@@ -316,6 +316,7 @@ $$\begin{align}
     c_{11} & c_{12} \\
     c_{21} & c_{22}
 \end{bmatrix}=\mathbf{C}
+\end{align}$$
 
 #### 7. Formulación Matricial de un SEL
 
