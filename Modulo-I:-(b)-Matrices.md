@@ -238,10 +238,32 @@ a_{ip}
 
 #### 5. Producto punto 
 
-Sean **a** y **b** n-vectores fila y columna, respectivamente. Definimos al producto punto **a.b** como la combinación lineal de asignar a cada k-ésimo elemento de b el k-ésimo correspodiente de **a**. Esto es:
+Sean **a** y **b** p-vectores fila (1xp) y columna (px1), respectivamente. Definimos al producto punto **ab** como la combinación lineal de asignar a cada k-ésimo elemento de b el k-ésimo correspodiente de **a**. Esto es:
 
 $$\begin{align}
-\mathbf{a.b}=a_{11}b_{11}+a_{12}b_{21}+...+a_{1j}b_{j1}+...+a_{1n}b_{n1}=\sum_{k=1}^{n} a_{1k}b_{k1}
+\mathbf{ab}=a_{11}b_{11}+a_{12}b_{21}+...+a_{1j}b_{j1}+...+a_{1p}b_{n1}=\sum_{k=1}^{p} a_{1k}b_{k1}
+\end{align}$$
+
+> Ejemplo 5. Sean \mathbf{a} y \mathbf{b} los siguientes 3-vectores fila y columna:
+
+$$\begin{align}
+\mathbf{a}=\begin{bmatrix}
+a_{11} & a_{12} & a_{13} \\
+\end{bmatrix}
+\end{align}$$
+\\; \\;
+$$\begin{align}
+\mathbf{b}=\begin{bmatrix}
+b_{11} \\ 
+b_{21} \\ 
+b_{31}
+\end{bmatrix}
+\end{align}$$ 
+
+> Luego, **ab** será 
+
+$$\begin{align}
+\mathbf{ab}=a_{11}b_{11} + a_{11}b_{21} + a_{13}b_{31}=c 
 \end{align}$$
 
 #### 6. Producto de matrices
