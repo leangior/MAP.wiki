@@ -318,7 +318,7 @@ $$\begin{align}
 \end{bmatrix}=\mathbf{C}
 \end{align}$$
 
-con la matriz **C** de dimensiones 2x2 (*mxn*).
+> con la matriz **C** de dimensiones 2x2 (*mxn*).
 
 #### 7. Formulación Matricial de un SEL
 
