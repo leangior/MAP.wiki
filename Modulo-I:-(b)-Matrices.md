@@ -69,20 +69,20 @@ $$\begin{align}
 a_{i1} & a_{i2} & . & . & . & a_{ij} & . & . & . & a_{in}\end{bmatrix}
 \end{align}$$ 
 
-- Mientras el j-ésimo vector columna **b**<sub>j</sub> lo estará mediante:
+- Mientras el j-ésimo vector columna **a**<sub>j</sub> lo estará mediante:
 
 $$\begin{align}
-\mathbf{b_j}=\begin{bmatrix}
-b_{1j}  \\
+\mathbf{a_j}=\begin{bmatrix}
+a_{1j}  \\
 a_{2j} \\
 .  \\
 . \\
 . \\
-b_{ij}
+a_{ij}
 .  \\
 . \\
 . \\
-b_{mj} &
+a_{mj} &
 \end{bmatrix}
 \end{align}$$ 
 
