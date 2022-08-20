@@ -280,7 +280,7 @@ De acuerdo a las reglas del producto punto, las cuales hereda el producto matric
 - Así, es evidente que la matriz resultante **C** tendrá dimensiones *mxn*.
 - Asimismo, el producto por definición no es conmutable. Esto es, la conmutación no puede aplicarse en todos los casos posibles, si no únicamente cuando sea m=n (esto último siempre se cumple con seguridad en el caso de 2 matrices cuadradas, no así necesariamente para el resto de los casos).   
 
-> Ejemplo 6. Sean **A** y **B** 2 matrices de 2x3 y 3x2, respectivamente:
+> Ejemplo 6. Sean **A** y **B** 2 matrices de 2x3 (*mxp*) y 3x2 (*pxm*), respectivamente:
 
 $$\begin{align}
 \mathbf{A} = \begin{bmatrix} 
@@ -317,6 +317,8 @@ $$\begin{align}
     c_{21} & c_{22}
 \end{bmatrix}=\mathbf{C}
 \end{align}$$
+
+de dimensiones 2x2 (*mxn*).
 
 #### 7. Formulación Matricial de un SEL
 
