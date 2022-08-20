@@ -297,7 +297,7 @@ a_{21}x_1+a_{22}x_2+...+a_{1n}x_n&=b_2 \\
 a_{m1}x_1+a_{m2}x_2+...+a_{mn}x_n&=b_m \\
 \end{align*}$$
 
-Luego, si ordenáramos los coeficientes según sus filas y columnas en una matriz, se obtendría la matriz **A**:
+Luego, si ordenáramos los *mxn* coeficientes según sus filas y columnas en una matriz, se obtendría la *matriz de coeficientes* **A**:
 
 $$\mathbf{A} = \begin{bmatrix} 
     a_{11} & a_{12} & . & . &. & a_{1j} & . & . & . & a_{1n} \\
@@ -312,7 +312,7 @@ $$\mathbf{A} = \begin{bmatrix}
     a_{m1} & a_{n2} & . & . &. & a_{mj} & . & . & . & a_{mn} \\
     \end{bmatrix}$$ 
 
-de dimensiones *mxn*.
+obviamente, de dimensiones *mxn*.
 
 Asimismo, podríamos ordenar las *n* incógnitas en un n-vector (nx1), obteniéndose el *vector de incógnitas* **x**:
 
@@ -329,5 +329,23 @@ x_{j1}
 . \\
 . \\
 x_{n1}
+\end{bmatrix}
+\end{align}$$ 
+
+Asimismo, podríamos ordenar los *m* términos independientes en un m-vector (mx1), obteniéndose el *vector de terminos independientes* **b**:
+
+$$\begin{align}
+\mathbf{x}=\begin{bmatrix}
+b_{11} \\ 
+b_{21} \\ 
+b_{21} \\  
+. \\ 
+. \\
+. \\
+b_{i1}
+. \\ 
+. \\
+. \\
+b_{m1}
 \end{bmatrix}
 \end{align}$$ 
