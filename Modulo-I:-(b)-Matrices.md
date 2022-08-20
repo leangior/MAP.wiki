@@ -297,7 +297,7 @@ a_{21}x_1+a_{22}x_2+...+a_{1n}x_n&=b_2 \\
 a_{m1}x_1+a_{m2}x_2+...+a_{mn}x_n&=b_m \\
 \end{align*}$$
 
-Luego, si ordenáramos los coeficientes según sus filas y columnas en una matriz, se obtendría la matrix **A**:
+Luego, si ordenáramos los coeficientes según sus filas y columnas en una matriz, se obtendría la matriz **A**:
 
 $$\mathbf{A} = \begin{bmatrix} 
     a_{11} & a_{12} & . & . &. & a_{1j} & . & . & . & a_{1n} \\
