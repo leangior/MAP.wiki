@@ -364,8 +364,7 @@ $$\begin{align}
     . & . & . & . &. & . & . & . & . & . \\
     . & . & . & . &. & . & . & . & . & . \\
     a_{m1} & a_{n2} & . & . &. & a_{mj} & . & . & . & a_{mn} \\
-    \end{bmatrix}
-$$\begin{align}
+    \end{bmatrix}.
 \mathbf{x}=\begin{bmatrix}
 x_{11} \\ 
 x_{21} \\ 
@@ -378,7 +377,5 @@ x_{j1}
 . \\
 . \\
 x_{n1}
-\end{bmatrix}
-\end{align}$$ 
-
+\end{bmatrix}=
 \end{align}$$
