@@ -266,11 +266,13 @@ $$\begin{align}
 
 #### 6. Producto de matrices
 
-Definido el producto punto entre vectores fila y columna se puede introducir el producto entre 2 matrices **A.B**=**C**. Específicamente, la entrada *c*<sub>ij</sub> de la i-ésima fila y j-ésima columna de la matriz de dimensiones *mxn*, obtenida por el producto de 2 matrices  **A** de dimensiones *mxp* y **B** de dimensiones *pxn*, se corresponde al **producto punto** del i-ésimo vector fila de **A** y el j-ésimo vector columna de **B**.
+Definido el producto punto entre vectores fila y columna se puede introducir el producto entre 2 matrices **A.B**=**C**. Específicamente, la entrada *c*<sub>ij</sub> de la i-ésima fila y j-ésima columna de la matriz de dimensiones *mxn*, obtenida por el producto de 2 matrices  **A** de dimensiones *mxp* y **B** de dimensiones *pxn*, corresponde al **producto punto** del i-ésimo vector fila de **A** y el j-ésimo vector columna de **B**.
 
 $$\begin{align}
-c_{ij}=\sum_{k=1}^{n} a_{ik}b_{kj}
+c_{ij}=\sum_{k=1}^{p} a_{ik}b_{kj}
 \end{align}$$
+
+Así, para obtener *c*<sub>11>/sub> deberá realizarse el producto punto entre la fila 1 de la matriz **A** (p-vector fila) y la columna 1 (p-vector columna) de la matriz **B**. Luego, para obtener *c*<sub>12>/sub> se realizará el producto punro de la fila 1 de **A** por la columna 2 de **B**. Y se procederá realizando el *producto punto de todas las filas de **A** por todas las columnas de **B** para finalmente obtener **C**. 
 
 De acuerdo a las reglas del producto punto, las cuales hereda el producto matricial, puede notarse:
 
