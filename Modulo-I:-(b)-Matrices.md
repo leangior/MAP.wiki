@@ -286,5 +286,30 @@ De acuerdo a las reglas del producto punto, las cuales hereda el producto matric
 
 La definición del producto punto y, de ahí, del producto entre 2 matrices permite formular un SEL utilizando matrices y notación matricial, de manera tal que se podrán utilizar las propiedades de estas entidades/objetos y de su Álgebra (las reglas de operación sobre estos) para evaluar la existencia y el tipo de soluciones posibles.
 
- 
+Un sistema de ecuaciones lineales de *m* ecuaciones y *n* incógnitas queda expresado mediante
 
+$$\begin{align*}
+a_{11}x_1+a_{12}x_2+...+a_{1n}x_n&=b_1 \\
+a_{21}x_1+a_{22}x_2+...+a_{1n}x_n&=b_2 \\
+.& \\ 
+.& \\ 
+.& \\
+a_{m1}x_1+a_{m2}x_2+...+a_{mn}x_n&=b_m \\
+\end{align*}$$
+
+Luego, si ordenáramos los coeficientes según sus filas y columnas en una matriz, se obtendría la matrix **A**:
+
+$$\mathbf{A} = \begin{bmatrix} 
+    a_{11} & a_{12} & . & . &. & a_{1j} & . & . & . & a_{1n} \\
+    a_{21} & a_{22} & . & . &. & a_{2j} & . & . & . & a_{2n} \\
+    . & . & . & . &. & . & . & . & . & . \\
+    . & . & . & . &. & . & . & . & . & . \\
+    . & . & . & . &. & . & . & . & . & . \\
+    a_{i1} & a_{i2} & . & . &. & a_{ij} & . & . & . & a_{in} \\
+    . & . &  & . &. & . & . & . & . & . \\
+    . & . & . & . &. & . & . & . & . & . \\
+    . & . & . & . &. & . & . & . & . & . \\
+    a_{m1} & a_{n2} & . & . &. & a_{mj} & . & . & . & a_{mn} \\
+    \end{bmatrix}$$ 
+
+de dimensiones *mxn*
