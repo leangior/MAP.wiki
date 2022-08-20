@@ -241,7 +241,7 @@ a_{ip}
 Sean **a** y **b** p-vectores fila (1xp) y columna (px1), respectivamente. Definimos al producto punto **ab** como la combinación lineal de asignar a cada k-ésimo elemento de b el k-ésimo correspodiente de **a**. Esto es:
 
 $$\begin{align}
-\mathbf{ab}=a_{11}b_{11}+a_{12}b_{21}+...+a_{1j}b_{j1}+...+a_{1p}b_{n1}=\sum_{k=1}^{p} a_{1k}b_{k1}
+\mathbf{ab}=a_{11}b_{11}+a_{12}b_{21}+...+a_{1j}b_{j1}+...+a_{1p}b_{p1}=\sum_{k=1}^{p} a_{1k}b_{k1}
 \end{align}$$
 
 > Ejemplo 5. Sean $\mathbf{a}$ y $\mathbf{b}$ los siguientes *3-vectores* fila y columna:
