@@ -523,7 +523,7 @@ a_{in} \\
 .& \\ 
 .& \\
 a_{mn}
-\end{bmatrix} x_n =\sum_{j=1}^{n} a_{j}x_{j}
+\end{bmatrix} x_n =\sum_{j=1}^{n} \mathbf{a_{j}}x_{j}
 \end{align}$$
 
 esto es, mediante la sumatoria del producto escalar de cada uno de los *a*<sub>j</sub> n-vectores asociados a la j-ésima columna de **A**  al respecto de cada una de las *n* incógnitas *x*<sub>j</sub>.  
