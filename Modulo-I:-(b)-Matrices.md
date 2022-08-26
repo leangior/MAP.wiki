@@ -445,3 +445,74 @@ Demostrándose que cualquier SEL con *m* incógnitas y *n* ecuaciones puede expr
 $$\begin{align}
 \mathbf{A.x}=\mathbf{b}
 \end{align}$$ 
+
+
+Además, en el desarrollo precedente puede demostrase que **b** puede formularse como una combinación lineal, 
+
+$$\begin{align}
+\mathbf{b}=\begin{bmatrix}
+b_{1} \\ 
+b_{2} \\ 
+b_{3} \\  
+. \\ 
+. \\
+b_{i} \\
+. \\ 
+. \\
+. \\
+b_{m}
+\end{bmatrix}=
+\begin{bmatrix}
+a_{11}x_1+a_{12}x_2+...+a_{1n}x_n \\
+a_{21}x_1+a_{22}x_2+...+a_{1n}x_n \\
+.& \\ 
+.& \\ 
+.& \\
+a_{i1}x_1+a_{i2}x_2+...+a_{in}x_n \\
+.& \\ 
+.& \\ 
+.& \\
+a_{m1}x_1+a_{m2}x_2+...+a_{mn}x_n
+\end{bmatrix}=
+\begin{bmatrix}
+a_{11} \\
+a_{21} \\
+.& \\ 
+.& \\ 
+.& \\
+a_{i1} \\
+.& \\ 
+.& \\ 
+.& \\
+a_{m1}
+\end{bmatrix} x_1 +
+\end{bmatrix}=
+\begin{bmatrix}
+a_{12} \\
+a_{22} \\
+.& \\ 
+.& \\ 
+.& \\
+a_{i2} \\
+.& \\ 
+.& \\ 
+.& \\
+a_{m2}
+\end{bmatrix} x_2 +
+...+
+\end{bmatrix}=
+\begin{bmatrix}
+a_{1n} \\
+a_{2n} \\
+.& \\ 
+.& \\ 
+.& \\
+a_{in} \\
+.& \\ 
+.& \\ 
+.& \\
+a_{mn}
+\end{bmatrix} x_n
+\end{align}$$
+
+esto es mediante la sumatoria del producto escalar entre cada uno de los n-vectores asociados a la j-ésima columna de **A**  y cada una de las j-ésima incógnitas *x*<sub>j</sub>, respectivamente.  
