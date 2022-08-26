@@ -447,7 +447,7 @@ $$\begin{align}
 \end{align}$$ 
 
 
-Además, en el desarrollo precedente puede demostrase que **b** puede formularse como una combinación lineal, 
+Además, en el desarrollo precedente puede demostrase que **b** puede formularse como una combinación lineal. En efecto, 
 
 $$\begin{align}
 \mathbf{b}=\begin{bmatrix}
@@ -500,6 +500,19 @@ a_{m2}
 \end{bmatrix} x_2 +
 ...+
 \begin{bmatrix}
+a_{1j} \\
+a_{2j} \\
+.& \\ 
+.& \\ 
+.& \\
+a_{ij} \\
+.& \\ 
+.& \\ 
+.& \\
+a_{mj}
+\end{bmatrix} x_j
++...+
+\begin{bmatrix}
 a_{1n} \\
 a_{2n} \\
 .& \\ 
@@ -510,7 +523,7 @@ a_{in} \\
 .& \\ 
 .& \\
 a_{mn}
-\end{bmatrix} x_n
+\end{bmatrix} x_n =\sum_{j=1}^{n} a_{j}x_{j}
 \end{align}$$
 
-esto es mediante la sumatoria del producto escalar entre cada uno de los n-vectores asociados a la j-ésima columna de **A**  y cada una de las j-ésima incógnitas *x*<sub>j</sub>, respectivamente.  
+esto es, mediante la sumatoria del producto escalar de cada uno de los *a*<sub>j</sub> n-vectores asociados a la j-ésima columna de **A**  al respecto de cada una de las *n* incógnitas *x*<sub>j</sub>.  
