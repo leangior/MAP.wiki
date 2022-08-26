@@ -499,7 +499,6 @@ a_{i2} \\
 a_{m2}
 \end{bmatrix} x_2 +
 ...+
-\end{bmatrix}=
 \begin{bmatrix}
 a_{1n} \\
 a_{2n} \\
