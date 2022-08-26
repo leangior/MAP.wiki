@@ -447,7 +447,7 @@ $$\begin{align}
 \end{align}$$ 
 
 
-Además, en el desarrollo precedente puede demostrase que **b** puede formularse como una combinación lineal. En efecto, 
+Además, en el desarrollo precedente puede demostrase que **b** también puede formularse como una combinación lineal (ciertamente, cada ecuación lineal es una combinación lineal). En efecto, 
 
 $$\begin{align}
 \mathbf{b}=\begin{bmatrix}
