@@ -486,7 +486,6 @@ a_{i1} \\
 .& \\
 a_{m1}
 \end{bmatrix} x_1 +
-\end{bmatrix}=
 \begin{bmatrix}
 a_{12} \\
 a_{22} \\
