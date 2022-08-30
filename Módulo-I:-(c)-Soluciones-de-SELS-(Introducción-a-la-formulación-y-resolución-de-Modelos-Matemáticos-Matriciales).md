@@ -115,3 +115,38 @@ $$\begin{align}
   a_{m1} & a_{m2} & . &. &. & a_{mn} &|& b_{m1}
   \end{bmatrix}
 \end{align}$$ 
+
+### Matriz con Forma Escalonada Reducida por Filas
+
+A fin de sistematizar el **método de eliminación** de incógnitas, se propone iniciar el cómputo elaborando la matriz aumentada **[A|b]** (agrupando la **matriz de coeficientes** y el **vector de términos independientes**), y mediante un conjunto de operaciones sobre la base de los principios de proporcionalidad y aditividad, para luego obtener una matriz o sistema equivalente **[C|d]** que sea más sencillo de resolver.
+
+Por ejemplo, si 
+
+$$\begin{align}
+  \mathbf{[c|d]}=\begin{bmatrix}
+  1 & 1 & 0 & 2 &|& 4 \\
+  0 & 1 & 0 & -1 &|& -5 \\
+  0 & 1 & 0 & 3 &|& 6 \\
+  \end{bmatrix}
+\end{align}$$ 
+
+representa la matriz aumentada de un sistema lineal, ya reducida a una forma simple mediante operaciones elementales basadas en los principios de linealidad, podremos observar que es relativamente sencilla la solución a partir de las ecuaciones correspondientes (podemos definir $x_4$ en función de $x_3$ y reemplazar en el resto de las ecuaciones) 
+
+$$\begin{align}
+ \begin{matrix}
+  x_1&+&0&+&0&+&x_4&=&4 \\
+  0&+&0&+&x_2&-&x_4&=&-5  \\
+  0&+&0&+&x_3&+&3x_4&=&6
+  \end{matrix}
+\end{align}$$
+
+>Sol: Es un sistema compatible e indeterminaado con $\mathbf{s}=\begin{bmatrix}\dfrac{2x_3}{3},-1(3+\dfrac{x_3}{3}),x_3,2-\dfrac{x_3}{3})\end{bmatrix}$ [verifique]
+
+Luego, se podría intuir que la manipulación de la matriz aumentada mediante un conjunto de reglas simples (brindadas por los principios de linealidad) podría permitirnos obtener formas simples como la precedente, de manera tal que puedan deducirse fácilmente las soluciones y más aun si el sistema es compatible y determinado. 
+
+En efecto, la *forma simple* que observamos en la matriz precedente se denomina **forma escalonada reducida por filas**, para lo cual debe satisfacer las siguientes propiedades:
+
+- Todas las filas que constan sólo de ceros, si las hay, estarán en la parte inferior de la matriz.
+- La **primera entrada o elemento distinto de cero en una fila**, al leer de izquierda a derecha, **es un uno**. Esta entrada o elemento se denomina **uno principial** de su fila
+- Para cada *fila que no consta de ceros*, el **uno principal** aparece a la *derecha y abajo de cualquier otro uno principal de las filas precedentes*. 
+- Si una *columna contiene* un **uno principal**, el *resto de las entradas o elementos de esta son iguales a cero*.
