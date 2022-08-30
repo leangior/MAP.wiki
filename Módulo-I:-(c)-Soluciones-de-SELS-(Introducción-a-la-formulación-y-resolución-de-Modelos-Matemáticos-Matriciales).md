@@ -83,4 +83,8 @@ Luego, además puede observarse la siguiente propiedad. Sea **A** una matriz de 
 
 $$\mathbf{I_m A}=\mathbf{A I_n}=\mathbf{A}$$
 
-Luego, cuando desarrollemos el método de eliminación valiéndonos de las propiedades de equivalencia de matrices y SELS y aplicando la reducción a la forma escalonada por filas, veremos que esta igualdad nos brindará un soporte teórico robusto para la resolución de sistemas compatibles y determinados.  
+Luego, cuando desarrollemos el método de eliminación valiéndonos de las propiedades de equivalencia de matrices y SELS y aplicando la reducción a la forma escalonada por filas, veremos que esta igualdad nos brindará un soporte teórico robusto, más específicamente para la resolución de sistemas compatibles y determinados.  
+
+Ahora bien, suponga que **A** es una matriz cuadrada (de dimensiones *nxn*). Se definen las potencias de una matriz:
+
+$$\mathbf{A^p}=A.A.A.....A (p veces)$$
