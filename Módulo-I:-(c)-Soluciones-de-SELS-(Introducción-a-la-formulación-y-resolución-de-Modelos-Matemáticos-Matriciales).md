@@ -103,7 +103,7 @@ Sea
 
 $$\mathbf{Ax=b}$$
 
-la representación matricial de un SEL de *mxn*. Se denomina **matriz aumentada o ampliada** **[A|b]**, a la matriz de dimensiones *mx(n+1)* que se obtiene al combinar la **matriz de coeficientes A** de *mxn* con el *m*-vector **columna de términos independientes**,d e la siguiente manera:
+la representación matricial de un SEL de *mxn*. Se denomina **matriz aumentada o ampliada** **[A|b]**, a la matriz de dimensiones *mx(n+1)* que se obtiene al combinar la **matriz de coeficientes A** de *mxn* con el *m*-vector **columna de términos independientes**, de la siguiente manera:
 
 $$\begin{align}
   \mathbf{[A|b]}=\begin{bmatrix}
