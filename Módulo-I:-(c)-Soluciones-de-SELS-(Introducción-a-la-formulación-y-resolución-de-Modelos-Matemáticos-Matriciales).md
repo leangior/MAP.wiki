@@ -173,8 +173,34 @@ $$\begin{align}
 Lo que finalmente conduce a:
 
 $$\begin{align}
-\mathbf{I_nx=d} \\
+\mathbf{I_n x=d} \\
 \mathbf{x=d} \\
 \end{align}$$
 
 Igualdad que nos permite observar que el vector solución del sistema **Ax=b** está constituido por los elementos del vector de términos independientes de la matriz **[C|d]**, de forma escalonada reducida por filas.
+
+#### Matriz inversa y sokución de SELs compatibles y determinados
+
+Sea **A** una matriz cuadrada de dimensiones *nxn*. Se define a la inversa de la matriz *A<sup>-1</sup>*, como aquella que satisface la siguiente relación
+
+$$\begin{align}
+\mathbf{A^{-1}A=AA^{-1}=I_n}
+\end{align}$$ 
+
+Si una matriz presenta inversa se dice que es invertible (esto ocurre para matyrices de dimensiones *nxn*, en donde las filas sean linealmente independientes).
+
+De acuerdo a la definición precedente, también es posible advertir que la solución de un SEL determinado y compatible puede obtenerse aplciando el producto de la matriz de la inversa de la matriz de coeficientes en ambos términos de la igualdad, de manera tal que: 
+
+$$\begin{align}
+\mathbf{Ax=b}
+\mathbf{A^{-1}Ax=A^{-1}b}
+\mathbf{I_{n}x=A^{-1}b}
+\end{align}$$ 
+
+Lo que conduce a la solución del sistema:
+
+$$\begin{align}
+\mathbf{Ax=b}
+\mathbf{A^{-1}Ax=A^{-1}b}
+\mathbf{x=A^{-1}b}
+\end{align}$$ 
