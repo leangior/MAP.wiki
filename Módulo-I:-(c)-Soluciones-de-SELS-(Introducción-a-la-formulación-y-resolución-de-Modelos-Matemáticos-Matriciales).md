@@ -87,4 +87,10 @@ Luego, cuando desarrollemos el método de eliminación valiéndonos de las propi
 
 Ahora bien, suponga que **A** es una matriz cuadrada (de dimensiones *nxn*). Se definen las potencias de una matriz:
 
-$$\mathbf{A^p}=A.A.A.....A (p veces)$$
+$$\mathbf{A^p}=A.A.A.....A \\; \\; (p \\; veces)$$
+
+y se establece que
+
+$$\mathbf{A^0}=\mathbf{I_n}$$
+
+Más adelante, veremos que en Sistemas Dinámicos Lineales la potenciación adquiere especial interés (si **A** es una matriz de transformación transferencia, el valor del n-vector de n-estados del sistema en el k-ésimo paso de cálculo, desde el instante inicial, será igual al producto matricial entre esta matriz y el n-vector de estados iniciales).   
