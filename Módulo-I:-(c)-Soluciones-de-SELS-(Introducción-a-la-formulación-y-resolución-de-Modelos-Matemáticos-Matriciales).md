@@ -157,4 +157,24 @@ Finalmente si se parte de una matriz aumentada **[A|b]** y *se desea obtener una
 - Multiplicar una fila por un valor escalar $k$ distinto de 0 (multiplicar la i-ésima fila por un valor $k$).
 - Sumar $k$ veces la *r*-ésima fila a la *i*-ésima fila, siendo *i* y *r* distintos.   
 
-> Cualquier operación elemental por fila terminará afectando los valores de los coeficientes de dicha fila. Luego si **A<sub>1</sub>** es una matriz de *mxn*, si se intercambia la fila 1 por la 2, en la nueva matriz equivalente obtenida **A<sub>2</sub>**, los elementos de la primera fila serán los elementos de la segunda fila de **A<sub>1</sub>** y los de la segunda los de la primera de **A<sub>1</sub>**. También, si se multiplica por 2 la 3ra fila de **A<sub>1</sub>**, en la matriz equivalente resultante **A<sub>2</sub>** la tercera fila estará compuesta por los elementos resultantes de este producto. Finalmente, si a la *m*-ésima fila de **A<sub>1</sub>** se le suma **k** veces la *i*-ésima fila, la *m*-ésima fila de **A<sub>2</sub>** estará conformada por esta suma de vectores.  
+> Cualquier operación elemental por fila terminará afectando los valores de los coeficientes de dicha fila. Luego si **A<sub>1</sub>** es una matriz de *mxn*, si se intercambia la fila 1 por la 2, en la nueva matriz equivalente obtenida **A<sub>2</sub>**, los elementos de la primera fila serán los elementos de la segunda fila de **A<sub>1</sub>** y los de la segunda los de la primera de **A<sub>1</sub>**. También, si se multiplica por 2 la 3ra fila de **A<sub>1</sub>**, en la matriz equivalente resultante **A<sub>2</sub>** la tercera fila estará compuesta por los elementos resultantes de este producto. Finalmente, si a la *m*-ésima fila de **A<sub>1</sub>** se le suma *k* veces la *i*-ésima fila, la *m*-ésima fila de **A<sub>2</sub>** estará conformada por esta suma de vectores.  
+
+#### La forma escalonada reducida por filas en SELs compatibles y determinados
+
+Sea **Ax=b** un SEL compatible y determinado de dimensiones *nxn*. De acuerdo a lo previamente definido, se procede a resolver el sistema represenatndo la matriz ampliada **[A|b]**. Veremos que si se procede con cautela, en este caso la reducción por filas a la forma escalonada, si se cumplen las propiedades previamente enunciadas, conduce a una matriz ampliada **[C|d]**, en donde **C** es **I<sub>n</sub>, la matriz identinad de orden *n*.
+
+Luego, utilizando las reglas elementales del Álgebra de matrices que se han desarrollado, sea **Ax=b** un SEL compatible y determinado de dimensiones de *nxn* y **[C|d]** la forma escalonada reducida por filas de **[A|b]**, podemos formular:
+
+$$\begin{align}
+\mathbf{Cx=d} \\
+\mathbf{C=I_n} \\
+\end{align}$$
+
+Lo que finalmente conduce a:
+
+$$\begin{align}
+\mathbf{I_nx=d} \\
+\mathbf{x=d} \\
+\end{align}$$
+
+Igualdad que nos permite observar que el vector solución del sistema **Ax=b** está constituido por los elementos del vector de términos independientes de la matriz **[C|d]**, de forma escalonada reducida por filas.
