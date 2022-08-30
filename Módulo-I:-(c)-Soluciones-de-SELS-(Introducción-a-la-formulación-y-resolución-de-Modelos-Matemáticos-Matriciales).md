@@ -177,7 +177,7 @@ $$\begin{align}
 \mathbf{x=d} \\
 \end{align}$$
 
-Igualdad que nos permite observar que *el vector solución del sistema* **Ax=b** está **constituido por los elementos del vector de términos independientes de la matriz* **[C|d]**, *de forma escalonada reducida por filas*.
+> Igualdad que nos permite concluir que *el vector solución del sistema* **Ax=b** está *constituido por los elementos del vector de términos independientes de la matriz* **[C|d]**, *de forma escalonada reducida por filas*.
 
 #### Matriz inversa y solución de SELs compatibles y determinados
 
