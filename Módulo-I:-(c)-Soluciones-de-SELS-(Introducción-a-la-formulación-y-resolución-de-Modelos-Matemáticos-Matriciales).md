@@ -177,9 +177,9 @@ $$\begin{align}
 \mathbf{x=d} \\
 \end{align}$$
 
-Igualdad que nos permite observar que el vector solución del sistema **Ax=b** está constituido por los elementos del vector de términos independientes de la matriz **[C|d]**, de forma escalonada reducida por filas.
+Igualdad que nos permite observar que *el vector solución del sistema* **Ax=b** está **constituido por los elementos del vector de términos independientes de la matriz* **[C|d]**, *de forma escalonada reducida por filas*.
 
-#### Matriz inversa y sokución de SELs compatibles y determinados
+#### Matriz inversa y solución de SELs compatibles y determinados
 
 Sea **A** una matriz cuadrada de dimensiones *nxn*. Se define a la inversa de la matriz *A<sup>-1</sup>*, como aquella que satisface la siguiente relación
 
@@ -192,15 +192,15 @@ Si una matriz presenta inversa se dice que es invertible (esto ocurre para matyr
 De acuerdo a la definición precedente, también es posible advertir que la solución de un SEL determinado y compatible puede obtenerse aplciando el producto de la matriz de la inversa de la matriz de coeficientes en ambos términos de la igualdad, de manera tal que: 
 
 $$\begin{align}
-\mathbf{Ax=b}
-\mathbf{A^{-1}Ax=A^{-1}b}
-\mathbf{I_{n}x=A^{-1}b}
+\mathbf{Ax}&=\mathbf{b} \\
+\mathbf{A^{-1}Ax}&=\mathbf{A^{-1}b} \\
+\mathbf{I_{n}x}&=\mathbf{A^{-1}b}
 \end{align}$$ 
 
-Lo que conduce a la solución del sistema:
+Lo que conduce a la solución del sistema, expresada mediante la operación del producto de **I<sub>n</sub>** y **b**:
 
 $$\begin{align}
-\mathbf{Ax=b}
-\mathbf{A^{-1}Ax=A^{-1}b}
-\mathbf{x=A^{-1}b}
+\mathbf{x}&=\mathbf{A^{-1}b}
 \end{align}$$ 
+
+> En estos dos últimos puntos se ha podido ver cómo se vinculan la forma escalonada reducdia por filas, la matriz identidad y el vector solución de un SEL compatible y determinado. Esto es relevante, puesto que gracias a lo primero veremos que podremos valernos de la reducción mediante operaciones elementales por filas para obtener una matriz **C=I<sub>n</sub>** en la forma **[C|d]**, de tal manera que **x=d** es el vector solución de **Ax=b**. En relación a lo segundo, al menos la mayoría de las planillas de cálculo permite realizar el cómputo de la matriz inversa, tanto como el producto entre matrices, de manera tal que conociendo **A** y **b** puede hallarse fácilmente **x** operando en una planilla de cáluclo (lo que puede resultar muy útil para sistemas compatibles y determinados de dimensiones grandes) 
