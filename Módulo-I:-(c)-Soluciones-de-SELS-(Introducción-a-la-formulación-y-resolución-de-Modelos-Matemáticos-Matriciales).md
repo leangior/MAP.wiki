@@ -34,8 +34,47 @@ Es sabido que el $1$ desempeña un papel fundamental en los conjuntos de número
 
 En efecto, esto es así. Más específicamente, se introduce la definición de un tipo especial de matriz cuadrada, la *matriz identidad de orden n*.
 
-Sea I una matriz de *nxn*
+Sea *I<sub>n</sub>* una matriz de *nxn*, cuyas entradas o elementos de la diagonal principal son iguales a 1 y el resto de los elementos es igual a 0
 
-\begin{align}
+$$\mathbf{I_n}=\begin{align}
+  \begin{bmatrix}
+  1 & 0 & . &. & . & 0 \\
+  0 & 1 & . &. & . & 0 \\
+  . & . & . &. & . & . \\
+  . & . & . &. & . & . \\
+  . & . & . &. & . & . \\
+  0 & 0 & . &. & . & 1
+  \end{bmatrix}
+\end{align}$$ 
 
-\end{align} 
+diremos que *I<sub>n</sub>* es la *matriz identidad de orden n*.
+
+Así, podemos establecer que:
+
+$$\begin{align}
+  \mathbf{I_2}=
+  \begin{bmatrix}
+  1 & 0  \\
+  0 & 1 
+  \end{bmatrix}
+  \\; 
+  \\; 
+  \\; 
+  \mathbf{I_3}=
+  \begin{bmatrix}
+  1 & 0 & 0 \\
+  0 & 1 & 0 \\
+  0 & 0 & 1 \\
+  \end{bmatrix}
+  \\; 
+  \\; 
+  \\;
+  \mathbf{I_5}=
+  \begin{bmatrix}
+  1 & 0 & 0 & 0 & 0 \\
+  0 & 1 & 0 & 0 & 0 \\
+  0 & 0 & 1 & 0 & 0 \\
+  0 & 0 & 0 & 1 & 0 \\
+  0 & 0 & 0 & 0 & 1
+  \end{bmatrix}
+\end{align}$$ 
