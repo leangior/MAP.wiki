@@ -150,3 +150,11 @@ En efecto, la *forma simple* que observamos en la matriz precedente se denomina 
 - La **primera entrada o elemento distinto de cero en una fila**, al leer de izquierda a derecha, **es un uno**. Esta entrada o elemento se denomina **uno principial** de su fila
 - Para cada *fila que no consta de ceros*, el **uno principal** aparece a la *derecha y abajo de cualquier otro uno principal de las filas precedentes*. 
 - Si una *columna contiene* un **uno principal**, el *resto de las entradas o elementos de esta son iguales a cero*.
+
+Finalmente si se parte de una matriz aumentada **[A|b]** y *se desea obtener una matriz equivalente con forma* **escalonada reducida por filas** **[C|d]**, sobre la base de los principios de proporcionalidad y aditividad pueden definirse las siguientes **operaciones elementales por fila**:
+
+- Intercambiar filas (reemplazar la *i*-ésima fila por la r-ésima fila). 
+- Multiplicar una fila por un valor escalar $k$ distinto de 0 (multiplicar la i-ésima fila por un valor $k$).
+- Sumar $k$ veces la *r*-ésima fila a la *i*-ésima fila, siendo *i* y *r* distintos.   
+
+> Cualquier operación elemental por fila terminará afectando los valores de los coeficientes de dicha fila. Luego si **A_1** es una matriz de *mxn*, si se intercambia la fila 1 por la 2, en la nueva matriz equivalente obtenida **A_2**, los elementos de la primera fila serán los elementos de la segunda fila de **A_1** y los de la segunda los de la primera de **A_1**. También, si se multiplica por 2 la 3ra fila de **A_1**, en la matriz equivalente **A_2** la tercera fila estará compuesta por los elementos resultantes del producto. Finalmente, si a la *m*-ésima fila de **A_1** se le suma 2 veces la i-ésima fila, la *m*-ésima fila de **A_2** estará conformada por esta suma.  
