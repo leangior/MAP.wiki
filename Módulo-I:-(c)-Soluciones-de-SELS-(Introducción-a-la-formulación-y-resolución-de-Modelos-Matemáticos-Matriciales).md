@@ -81,4 +81,6 @@ $$\begin{align}
 
 Luego, además puede observarse la siguiente propiedad. Sea **A** una matriz de dimensiones *nxm*, luego es relativamente sencillo verificar que:
 
-$$\mathbf{I_mA}=\mathbf{AI_n}=A$$
+$$\mathbf{I_m A}=\mathbf{A I_n}=\mathbf{A}$$
+
+Luego, cuando desarrollemos el método de eliminación valiéndonos de las propiedades de equivalencia de matrices y SELS y aplicando la reducción a la forma escalonada por filas, veremos que esta igualdad nos brindará un soporte teórico robusto para la resolución de sistemas compatibles y determinados.  
