@@ -93,4 +93,25 @@ y se establece que
 
 $$\mathbf{A^0}=\mathbf{I_n}$$
 
-Más adelante, veremos que en Sistemas Dinámicos Lineales la potenciación adquiere especial interés (si **A** es una matriz de transformación transferencia, el valor del n-vector de n-estados del sistema en el k-ésimo paso de cálculo, desde el instante inicial, será igual al producto matricial entre esta matriz y el n-vector de estados iniciales).   
+Más adelante, veremos que en Sistemas Dinámicos Lineales la potenciación adquiere especial interés 
+
+> Por ejemplo, para el Sistema Lineal $\mathbf{A.x_{(p)}=x_{(p+1)}}$, en donde **A** es una matriz de orden *nxn* (denominada de transición o transformación) y **x<sub>p</sub>** es un *n*-vector de *n* variables (denominadas variables de estado) que varían entre dos intervalos de tiempo *p* y *p+1* (de acuerdo a la información contenida en **A**), puede demostrarse que determinados los *n*-valores iniciales de **x<sub>(0)</sub>**  para cualquier valor entero *p* que $$\mathbf{A^p x_{(0)}=x_{(p)}}$$.
+
+### Matriz Aumentada (Ampliada)
+
+Sea 
+
+$$\mathbf{Ax=b}$$
+
+la representación matricial de un SEL de *mxn*. Se denomina **matriz aumentada o ampliada** **[A|b]**, a la matriz de dimensiones *mx(n+1)* que se obtiene al combinar la **matriz de coeficientes A** de *mxn* con el *m*-vector **columna de términos independientes**
+
+$$\begin{align}
+  \mathbf{[A|b]}=\begin{bmatrix}
+  a_{11} & a_{12} & . &. &. & a_{1n} &|& b_{11} \\
+  a_{21} & a_{22} & . &. &. & a_{2n} &|& b_{21} \\
+  . & . & . &. & . &. &|& . \\
+  . & . & . &. & . &. &|& . \\
+  . & . & . &. & . &. &|& . \\
+  a_{m1} & a_{m2} & . &. &. & a_{mn} &|& b_{m1}
+  \end{bmatrix}
+\end{align}$$ 
