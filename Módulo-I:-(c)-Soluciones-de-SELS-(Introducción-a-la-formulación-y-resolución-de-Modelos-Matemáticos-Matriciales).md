@@ -273,7 +273,7 @@ Luego, aplicando los principios de operación expuestos durante el desarrollo de
 Así, a continuación se representa la matriz aumentada del sistema **At=b**:
 
 $$\begin{align}
-  \mathbf{[A|t]}=\begin{bmatrix}
+  \mathbf{[A|b]}=\begin{bmatrix}
   4 & -1 & -1 & 0 &|& 160 \\
   -1 & 4 & 0 & -1 &|& 140 \\
   -1 & 0 & 4 & -1 &|& 60 \\
@@ -324,8 +324,33 @@ $$\begin{bmatrix}
 \end{bmatrix}$$
 
 
+> Nótese que la fila 3 está completamente reducida, por lo que si los cálculos son correctos T<sub>3</sub>=40°.
 
- 
+- A continuación, a fin de eliminar el resto de los coeficientes que se encuentran por encima de la diagonal principal y transformar en **uno principal** a los elementos restantes en esta (para obtener una submatriz **C=I<sub>4</sub>** en la forma escalonada reducida por filas **[C|d]** de **[A|b]**, se propone sumarle a la fila 2 la fila 3 y dividir el resultado de esta suma por 15 (para reducir completamente la fila 2) y a la fila 1 sumarle la fila 3, a fin de anular la entrada (1,3). Así se obtiene (verifique):   
+
+$$\begin{bmatrix}
+4 & -1 & 0 & 0 &|& 200 \\
+0 & 1 & 0 & 0 &|& 60 \\
+0 & 0 & 1 & 0 &|& 40 \\
+0 & 0 & 0 & 1 &|& 35
+\end{bmatrix}$$
+
+> Nótese que la fila 2 está completamente reducida, de forma tal que la estimación es T<sub>2</sub>=60°
+
+- Finalmente, siguiendo el principio de reducción adoptado queda claro que si a la fila 1 le sumamos la fila 2 y al resultado lo dividimos por 4 se anula la entrada (1,2) y la entrada (1,1) se transforma en **uno principal**, obteniéndose la forma escalonada reducida por filas **[C|d]** de **[A|b]** (verifique):
+
+$$\begin{bmatrix}
+1 & 0 & 0 & 0 &|& 65 \\
+0 & 1 & 0 & 0 &|& 60 \\
+0 & 0 & 1 & 0 &|& 40 \\
+0 & 0 & 0 & 1 &|& 35
+\end{bmatrix}$$ 
+
+> La fila 1 se redujo completamente, luego la estimación es T<sub>2</sub>=65°
+
+- Así, aplicando la igualdad **t=d** ya que **C=I<sub>4</sub>**, el conjunto solución queda dado por:
+
+$$s=(T_1=65°,T_2=60°,T_3=40°,T_4=35°)$$
 
 #### Ejemplo de Aplicación 2. Interpolación Polinomial de una curva *y(x)* para estimar otra magnitud *p(y)* 
 
