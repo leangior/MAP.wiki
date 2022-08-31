@@ -264,11 +264,11 @@ En consecuencia, este SEL de 4x4 es el modelo matemático que utilizaremos para 
 
 Luego, aplicando los principios de operación expuestos durante el desarrollo de este taller, queda claro que: 
 
-- (a) Es un sistema compatble y determinado (**A.t=b**, siendo *t* el 4-vector columna de incógnitas *T<sub>i</sub>*, con *i=1,2,3,4*) 
+- (a) Es un sistema **compatible y determinado** (**A.t=b**, siendo *t* el 4-vector columna de incógnitas *T<sub>i</sub>*, con *i=1,2,3,4*) 
 
-- (b) En consecuencia, el conjunto solución estará compuesto por una solución única y sus elementos serán las estimaciones *T<sub>i</sub>* (con *i=1,2,3,4*), que constituyen los valores que se desean hallar.
+- (b) En consecuencia, el conjunto solución estará compuesto por una **solución única** y sus elementos serán las estimaciones *T<sub>i</sub>* (con *i=1,2,3,4*), que constituyen los valores que se desean hallar.
 
-- (c) Luego puede procedese a representar la matriz aumentada o ampliada **[A|b]** y procederse a la reducción por filas hasta obtener la forma escalonada **[C|d]**, de manera tal de reducir **C** hasta que sea **I_4** y establecer el valor de las estimaciones mediante la igualdad **t=d**. 
+- (c) Luego puede **procedese a representar la matriz aumentada o ampliada** **[A|b]** y a la **posterior reducción por filas** hasta obtener la forma escalonada **[C|d]**, de manera tal de reducir **C** hasta que sea **I<sub>4</sub>** y establecer el valor de las estimaciones mediante la igualdad **t=d**. 
  
 #### Ejemplo de Aplicación 2. Interpolación Polinomial de una curva *y(x)* para estimar otra magnitud *p(y)* 
 
