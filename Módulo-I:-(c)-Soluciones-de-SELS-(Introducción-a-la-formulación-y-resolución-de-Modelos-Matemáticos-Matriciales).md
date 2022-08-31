@@ -346,7 +346,7 @@ $$\begin{bmatrix}
 0 & 0 & 0 & 1 &|& 35
 \end{bmatrix}$$ 
 
-> La fila 1 se redujo completamente, luego la estimación es T<sub>2</sub>=65°
+> La fila 1 se redujo completamente, luego la estimación es T<sub>1</sub>=65°
 
 - Así, aplicando la igualdad **t=d** ya que **C=I<sub>4</sub>**, el conjunto solución queda dado por:
 
