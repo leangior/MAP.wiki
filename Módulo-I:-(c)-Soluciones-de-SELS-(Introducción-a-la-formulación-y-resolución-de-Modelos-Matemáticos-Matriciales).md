@@ -219,9 +219,46 @@ Luego, se presentarán algunos elementos teóricos para la formulación de Model
 
 ### Modelos Estáticos
 
-En el transcurso de este taller, se entiende como modelo estático (lineal) a todo aquel que caracteriza una situación específica en tiempo o espacio. Así, un modelo estático lineal estará conformado por un SEL de *m* ecuaciones y *n* incógnitas (con *mxn* coeficientes y *m* términos independientes), utilizadas para describir las relaciones entre magnitudes de un fenómeno observado,  en un intervalo tiempo o instante específico o para una situación de régimen permanente, ya sea de forma distribuida (en varios puntos) o agregada (concentrada en un punto) en el espacio de interés. En pocas palabras, sin considerar al tiempo como variable (ya sea por el caráter teórico de la situación - e.g. régimen permanente - o por que el interés esté centrado en el cómputo de magnitudes de atributos en una situación temporal específica).
+En el transcurso de este taller, se entenderá como **modelo estático (lineal)** a **todo aquel que caracteriza una situación específica en tiempo o espacio**. Así, un modelo estático lineal estará conformado por un SEL de *m* ecuaciones y *n* incógnitas (con *mxn* coeficientes y *m* términos independientes), utilizadas para describir las relaciones entre magnitudes de un fenómeno observado,  en un intervalo tiempo o instante específico o para una situación de régimen permanente, ya sea de forma distribuida (en varios puntos) o agregada (concentrada en un punto) en el espacio de interés. En pocas palabras, sin considerar al tiempo como variable (ya sea por el caráter teórico de la situación - e.g. régimen permanente - o por que el interés esté centrado en el cómputo de magnitudes de atributos en una situación temporal específica).
 
-#### Ejemplo de Aplicación 1. Modelo de Distribución de Temperatura (interpolación puntual en un campo escalar)
+#### Ejemplo de Aplicación 1. Modelo de Distribución de Temperatura para una placa aislada y con bordes a temperatura constante
+
+Supóngase que se dispone de una placa perfectamente aislada térmicamente tanto por arriba y por debajo. A la vez, asuma que los bordes de la placa se encuentran a temperatura constante y que el fin perseguido consiste en estimar la temperatura en 4 puntos, igualmente espaciados, como lo muestra la Fig. 1.
+
+<p align="center">
+    [[https://github.com/leangior/MAP/blob/main/imgs/placa.png]]
+</p>
+
+<p align = "center">
+Fig.1 - Condiciones observadas para formular el desarrollo de un modelo matemático lineal a fin de estimar la temperatura *T<sub>1</sub>,T<sub>2</sub>,T<sub>3</sub>,T<sub>4</sub>*
+</p>
+
+Para poder estimar las temperaturas, veremos que bien **podría formularse un sistema lineal como modelo matemático**. La definición de este modelo lineal puede desarrollarse mediante 2 pasos, que implican la asunción de criterios que *impongan linealidad*:
+
+- El primero consiste en dividir 'teóricamente' la placa 9 nueve celdas (trazando 2 líneas horizontales y 2 verticales que pasen por los puntos en los que se desea estimar la temperatura), señalando los puntos de intersección entre estas celdas (como se muestra en la Fig. 1). Primeramente, por las condiciones observadas, a los puntos situados en los bordes se les asignará la temperatura del borde correspondiente.
+
+- El segundo, consiste en definir un criterio para la interpolación de los valores, el cual sea lineal. En este caso se puede elegir aplicar 
+la regla del promedio (media aritmética) de los 4 vecinos más próximos para estimar el valor en *T<sub>1</sub>,T<sub>2</sub>,T<sub>3</sub>,T<sub>4</sub>*. 
+
+En esto último, de acuerdo a la *definición de media aritmética* (i.e. cociente entre la suma de valores y el número de elementos considerados), puede advertirse que **la interpolación de cualquiera de los valores** *T<sub>i</sub>* (con *i=1,2,3,4*) procediendo con la **media aritmética como criterio es en efecto una combinación lineal** de los valores de los 4 vecinos más próximos y, de ahí, **un método de interpolación lineal**. Además, al utilizar los 4 vecinos más próximos y tener que desarrollar 4 ecuaciones para la interpolación de cada uno de los valores *T<sub>i</sub>* (con *i=1,2,3,4*), queda claro que esto da lugar a un SEL de 4x4. 
+
+Por ejemplo, en principio se postulan las ecuaciones que definen la estimación en cada punto, en términos del valor medio de los 4 puntos maś próximos. Así, de acuerdo a la información disponible (métodos y datos) podemos establecer que las estimaciones serán:
+
+$$\begin{align}
+ T_1&=\dfrac{600+100+T_2+T_3}{4} \\
+ T_2&=\dfrac{T_1+100+40+T_4}{4} \\
+ T_3&=\dfrac{60+T_1+T_4+0}{4} \\
+ T_4&=\dfrac{T_3+T_2+40+0}{4} 
+\end{align}$$ 
+
+Esto es, un sistema de ecuaciones lineales de 4x4. Reordenando, esto resulta aun más evidente:
+
+$$\begin{matrix}
+ 4T_1&-T_2&-T3&+0&=160 \\
+ -T_1&+4T_2&+0&-T_4&=140 \\
+-T_1&+0&+4T_3&-T_4&=60 \\
+0&-T2&+T_3&-4T_4&=60 
+\end{matrix}$$ 
 
 #### Ejemplo de Aplicación 2. Interpolación Polinomial de una curva *y(x)* para estimar otra magnitud *p(y)* 
 
