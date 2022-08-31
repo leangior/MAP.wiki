@@ -254,12 +254,22 @@ $$\begin{align}
 Esto es, un sistema de ecuaciones lineales de 4x4. Reordenando, esto resulta aun más evidente:
 
 $$\begin{matrix}
- 4T_1&-T_2&-T3&+0&=160 \\
- -T_1&+4T_2&+0&-T_4&=140 \\
--T_1&+0&+4T_3&-T_4&=60 \\
-0&-T2&+T_3&-4T_4&=60 
+ 4T_1&-&T_2&-&T3&+&0&=160 \\
+ -T_1&+&4T_2&+&0&-&T_4&=140 \\
+-T_1&+&0&+&4T_3&-&T_4&=60 \\
+0&-&T2&+&T_3&-&4T_4&=40 
 \end{matrix}$$ 
 
+En consecuencia, este SEL de 4x4 es el modelo matemático que utilizaremos para estimar *T<sub>i</sub>* (con *i=1,2,3,4*), el cual se obtiene al tomar en cuenta las consideraciones previamente formuladas (i.e. condiciones de borde conocidas, adopción del criterio de la media).
+
+Luego, aplicando los principios de operación expuestos durante el desarrollo de este taller, queda claro que: 
+
+- (a) Es un sistema compatble y determinado (**A.t=b**, siendo *t* el 4-vector columna de incógnitas *T<sub>i</sub>*, con *i=1,2,3,4*) 
+
+- (b) En consecuencia, el conjunto solución estará compuesto por una solución única y sus elementos serán las estimaciones *T<sub>i</sub>* (con *i=1,2,3,4*), que constituyen los valores que se desean hallar.
+
+- (c) Luego puede procedese a representar la matriz aumentada o ampliada **[A|b]** y procederse a la reducción por filas hasta obtener la forma escalonada **[C|d]**, de manera tal de reducir **C** hasta que sea **I_4** y establecer el valor de las estimaciones mediante la igualdad **t=d**. 
+ 
 #### Ejemplo de Aplicación 2. Interpolación Polinomial de una curva *y(x)* para estimar otra magnitud *p(y)* 
 
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
