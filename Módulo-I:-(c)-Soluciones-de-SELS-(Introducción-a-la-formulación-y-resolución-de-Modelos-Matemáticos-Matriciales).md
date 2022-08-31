@@ -215,7 +215,19 @@ $$\begin{align}
 
 En esta sección primeramente veremos como aplicar los principios teóricos expuestos en las secciones precedentes. Ya sea para la formulación de modelos lineales mediante sistemas de ecuaciones, tanto como para su posterior resolución mediante la representación matricial (producto matricial y matriz aumentada) y la aplicación de la reducción por filas de la matriz aumentada a una forma equivalente y escalonada, a fin de hallar las posibles soluciones, generalmente en el contexto de estimación de magnitudes que caracterizan una situación específica en tiempo o espacio (modelos estáticos).
 
-Luego, se presentarán algunos elementos teóricos para la formulación de Modelos Dinámicos Lineales (Matriciales), particularmente presentando formulaciones clásicas en el contexto de Ecología de Poblaciones mediante el uso de *transformaciones lineales*. Asimismo, se verá la utilidad del cómputo del **determinante** para la estimación de autovalores, los cuales serán útiles para la interpretación de la dinámica de estos sistemas (i.e. establecer si son estacionarios, inflacionarios, deflacionarios). Específicamente, para este tema en particular se dispone de una ficha elaborada por la Comisión, a la que referiremos en las ocasiones que sean necesarias a fin de simplificar la redundancia (). Finalmente, se introucirá el uso de funciones de transferencia u operadores lineales, introduciendo a la teoría de sistemas lineales y su aplicación en procesos de propagación o tránsito de energía/masa.   
+Luego, se presentarán algunos elementos teóricos para la formulación de Modelos Dinámicos Lineales (Matriciales), particularmente presentando formulaciones clásicas en el contexto de Ecología de Poblaciones mediante el uso de *transformaciones lineales*. Asimismo, se verá la utilidad del cómputo del **determinante** para la estimación de autovalores, los cuales serán útiles para la interpretación de la dinámica de estos sistemas (i.e. establecer si son estacionarios, inflacionarios, deflacionarios). Específicamente, para este tema en particular se dispone de una ficha elaborada por la Comisión, a la que referiremos en las ocasiones que sean necesarias a fin de simplificar la redundancia (<a href="https://github.com/leangior/MAP/blob/main/docs/ResumenSistemasDinamicos.pdf"></a>). Finalmente, se introucirá el uso de funciones de transferencia u operadores lineales, introduciendo a la teoría de sistemas lineales y su aplicación en procesos de propagación o tránsito de energía/masa.   
+
+Por último, podrá notarse que el desarrollo del problema siempre se dividirá en dos componentes:
+
+- (a) Identificación/Visualización/Conceptualización:
+      
+      - Consiste en la identificación del objetivo perseguido, la visualización de los datos e información disponible y la elaboración del modelo matemático que permitirá abordar la resolución del problema (expresado como SEL o en su represntación matricial)
+
+- (b) Operación/Resolución
+
+      - Consiste en la aplicación de los principios teóricos de resolución para la determinación de las posibles soluciones al problema
+
+El corrrecto desarrollo de ambas componentes conducirá a un resultado satisfactorio, el error operacional puede ser tanto más frecuente que el conceptual. Un error conceptual no conducirá a una resolución satisfactoria, pues la operación se apoya sobre la conceptualización (al menos en el ámbito de la modelación).  
 
 ### Modelos Estáticos
 
@@ -223,7 +235,7 @@ En el transcurso de este taller, se entenderá como **modelo estático (lineal)*
 
 #### Ejemplo de Aplicación 1. Modelo de Distribución de Temperatura para una placa aislada y con bordes a temperatura constante
 
-##### (a) Planteo del Problema (visualización/conceptualización/identificación)
+##### (a) Planteo del Problema (identificación/visualización/conceptualización)
 
 Supóngase que se dispone de una placa perfectamente aislada térmicamente tanto por arriba y por debajo. A la vez, asuma que los bordes de la placa se encuentran a temperatura constante y que el fin perseguido consiste en estimar la temperatura en 4 puntos, igualmente espaciados, como lo muestra la Fig. 1.
 
