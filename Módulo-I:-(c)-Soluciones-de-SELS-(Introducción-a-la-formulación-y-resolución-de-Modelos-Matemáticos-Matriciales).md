@@ -30,7 +30,7 @@
 
 ### Matriz Identidad
 
-Es sabido que el $1$ desempeña un papel fundamental en los conjuntos de números. En efecto, se sabe que el producto entre cualquier número real $k$ y el número $1$ es, siempre, el primero. Luego, cabe preguntarse ¿Existirá algún tipo de matriz dentro del Álgebra de matrices que bien pueda cumplir con esta propiedad? Esto es ¿existirá algún tipo de matriz que *sea algo así como el número 1 en las matrices*? 
+Es sabido que el número *1* desempeña un papel fundamental en los conjuntos de números. En efecto, se sabe que el producto entre cualquier número real *k* y el número *1* es, siempre, el primero (*k.1=k*). Esto se conoce como **propiedad de identidad** del número *1*. Luego, cabe preguntarse ¿Existirá algún tipo de matriz dentro del Álgebra de matrices que bien pueda cumplir con esta propiedad? Esto es ¿existirá algún tipo de matriz que *sea algo así como el número 1 en las matrices*? 
 
 En efecto, esto es así. Más específicamente, se introduce la definición de un tipo especial de matriz cuadrada, la *matriz identidad de orden n*.
 
@@ -212,3 +212,15 @@ $$\begin{align}
 > En estos dos últimos puntos se ha podido ver cómo se vinculan la forma escalonada reducida por filas, la matriz identidad, la inversa de la matriz de coeficientes y el vector solución de un SEL compatible y determinado **Ax=b**. Esto es relevante, puesto que gracias a lo primero veremos que podremos valernos de la reducción mediante operaciones elementales por filas para obtener una matriz **C=I<sub>n</sub>** en la forma **[C|d]**, de tal manera que **x=d** es el vector solución de **Ax=b**. En relación a lo segundo, al menos la mayoría de las aplicaciones de planillas de cálculo (escritorio o web) permiten realizar el cómputo de la matriz inversa, tanto como el producto entre matrices, de manera tal que conociendo **A** y **b** puede hallarse fácilmente **x** operando en una planilla de cáluclo (lo que puede resultar muy útil para sistemas compatibles y determinados de dimensiones grandes)
 
 ## Formulación y Resolución de Modelos Lineales (Matriciales) 
+
+En esta sección primeramente veremos como aplicar los principios teóricos expuestos en las secciones precedentes. Ya sea para la formulación de modelos lineales mediante sistemas de ecuaciones, tanto como para su posterior resolución mediante la representación matricial (producto matricial y matriz aumentada) y la aplicación de la reducción por filas de la matriz aumentada a una forma equivalente y escalonada, a fin de hallar las posibles soluciones, generalmente en el contexto de estimación de magnitudes que caracterizan una situación específica en tiempo o espacio (modelos estáticos).
+
+Luego, se presentarán algunos elementos teóricos para la formulación de Modelos Dinámicos Lineales (Matriciales), particularmente presentando formulaciones clásicas en el contexto de Ecología de Poblaciones mediante el uso de *transformaciones lineales*. Asimismo, se verá la utilidad del cómputo del **determinante** para la estimación de autovalores, los cuales serán útiles para la interpretación de la dinámica de estos sistemas (i.e. establecer si son estacionarios, inflacionarios, deflacionarios). Específicamente, para este tema en particular se dispone de una ficha elaborada por la Comisión, a la que referiremos en las ocasiones que sean necesarias a fin de simplificar la redundancia (). Finalmente, se introucirá el uso de funciones de transferencia u operadores lineales, introduciendo a la teoría de sistemas lineales y su aplicación en procesos de propagación o tránsito de energía/masa.   
+
+### Modelos Estáticos
+
+En el transcurso de este taller, se entiende como modelo estático (lineal) a todo aquel que caracteriza una situación específica en tiempo o espacio. Así, un modelo estático lineal estará conformado por un SEL de *m* ecuaciones y *n* incógnitas (con *mxn* coeficientes y *m* términos independientes), utilizadas para describir las relaciones entre magnitudes de un fenómeno observado,  en un intervalo tiempo o instante específico o para una situación de régimen permanente, ya sea de forma distribuida (en varios puntos) o agregada (concentrada en un punto) en el espacio de interés. En pocas palabras, sin considerar al tiempo como variable (ya sea por el caráter teórico de la situación - e.g. régimen permanente - o por que el interés esté centrado en el cómputo de magnitudes de atributos en una situación temporal específica).
+
+#### Ejemplo de Aplicación 1. Modelo de Distribución de temperatura
+
+#### Ejemplo de Aplicación 2. Interpolación Polinomial de una variable *y(x)* para estimar otra magnitud *p(y)*
