@@ -163,11 +163,11 @@ Finalmente si se parte de una matriz aumentada **[A|b]** y *se desea obtener una
 - Multiplicar una fila por un valor escalar $k$ distinto de 0 (multiplicar la i-ésima fila por un valor $k$).
 - Sumar $k$ veces la *r*-ésima fila a la *i*-ésima fila, siendo *i* y *r* distintos.   
 
-> Cualquier operación elemental por fila terminará afectando los valores de los coeficientes de dicha fila. Luego si **A<sub>1</sub>** es una matriz de *mxn*, si se intercambia la fila 1 por la 2, en la nueva matriz equivalente obtenida **A<sub>2</sub>**, los elementos de la primera fila serán los elementos de la segunda fila de **A<sub>1</sub>** y los de la segunda los de la primera de **A<sub>1</sub>**. También, si se multiplica por 2 la 3ra fila de **A<sub>1</sub>**, en la matriz equivalente resultante **A<sub>2</sub>** la tercera fila estará compuesta por los elementos resultantes de este producto. Finalmente, si a la *m*-ésima fila de **A<sub>1</sub>** se le suma *k* veces la *i*-ésima fila, la *m*-ésima fila de **A<sub>2</sub>** estará conformada por esta suma de vectores.  
+> Cualquier operación elemental por fila terminará afectando los valores de los coeficientes de dicha fila. Luego si **A<sub>1</sub>** es una matriz de *mxn*, si se intercambia la fila 1 por la 2, en la nueva matriz equivalente obtenida **A<sub>2</sub>**, los elementos de la primera fila serán los elementos de la segunda fila de **A<sub>1</sub>** y los de la segunda los de la primera de **A<sub>1</sub>**. También, si se multiplica por 2 la tercera fila de **A<sub>1</sub>**, en la matriz equivalente resultante **A<sub>2</sub>** la tercera fila estará compuesta por los elementos resultantes de este producto. Finalmente, si a la *m*-ésima fila de **A<sub>1</sub>** se le suma *k* veces la *i*-ésima fila, la *m*-ésima fila de **A<sub>2</sub>** estará conformada por esta suma de vectores.  
 
 #### La forma escalonada reducida por filas en SELs compatibles y determinados
 
-Sea **Ax=b** un SEL compatible y determinado de dimensiones *nxn*. De acuerdo a lo previamente definido, se procede a resolver el sistema represenatndo la matriz ampliada **[A|b]**. Veremos que si se procede con cautela, en este caso la reducción por filas a la forma escalonada, si se cumplen las propiedades previamente enunciadas, conduce a una matriz ampliada **[C|d]**, en donde **C** es **I<sub>n</sub>, la matriz identinad de orden *n*.
+Sea **Ax=b** un SEL compatible y determinado de dimensiones *nxn*. De acuerdo a lo previamente definido, se procede a resolver el sistema representando la matriz ampliada **[A|b]**. Veremos que si se procede con cautela, en este caso la reducción por filas a la forma escalonada, si se cumplen las propiedades previamente enunciadas, conduce a una matriz ampliada **[C|d]**, en donde **C** será igual a **I<sub>n</sub>**, la matriz identinad de orden *n*.
 
 Luego, utilizando las reglas elementales del Álgebra de matrices que se han desarrollado, sea **Ax=b** un SEL compatible y determinado de dimensiones de *nxn* y **[C|d]** la forma escalonada reducida por filas de **[A|b]**, podemos formular:
 
@@ -183,7 +183,7 @@ $$\begin{align}
 \mathbf{x=d} \\
 \end{align}$$
 
-> Igualdad que nos permite concluir que *el vector solución del sistema* **Ax=b** está *constituido por los elementos del vector de términos independientes de la matriz* **[C|d]**, *de forma escalonada reducida por filas*.
+> Igualdad que nos permite concluir que *el vector solución del sistema* **Ax=b** está *constituido por los elementos del vector **d** de términos independientes de la matriz* **[C|d]**, *de forma escalonada reducida por filas* (i.e. los elementos que conforman la columna *n+1*).
 
 #### Matriz inversa y solución de SELs compatibles y determinados
 
@@ -193,9 +193,9 @@ $$\begin{align}
 \mathbf{A^{-1}A=AA^{-1}=I_n}
 \end{align}$$ 
 
-Si una matriz presenta inversa se dice que es invertible (esto ocurre para matyrices de dimensiones *nxn*, en donde las filas sean linealmente independientes).
+Si una matriz presenta inversa se dice que es **invertible** (esto ocurre sólo para matrices cuadradas de dimensiones *nxn*, en donde todas las filas sean linealmente independientes).
 
-De acuerdo a la definición precedente, también es posible advertir que la solución de un SEL determinado y compatible puede obtenerse aplciando el producto de la matriz de la inversa de la matriz de coeficientes en ambos términos de la igualdad, de manera tal que: 
+De acuerdo a la definición precedente, se establece que la solución de un SEL determinado y compatible **Ax=b**  (esto es, con *n* ecuaciones linealmente independientes y *n* incógnitas) puede obtenerse **aplicando el producto de la matriz de la inversa de** la matriz de coeficientes **A** en **ambos términos de la igualdad**, de manera tal que operando se obtiene: 
 
 $$\begin{align}
 \mathbf{Ax}&=\mathbf{b} \\
@@ -203,10 +203,10 @@ $$\begin{align}
 \mathbf{I_{n}x}&=\mathbf{A^{-1}b}
 \end{align}$$ 
 
-Lo que conduce a la solución del sistema, expresada mediante la operación del producto de **I<sub>n</sub>** y **b**:
+Lo que conduce a la solución del sistema, expresada mediante la operación del producto de **A<sup>-1</sup>** y **b**:
 
 $$\begin{align}
 \mathbf{x}&=\mathbf{A^{-1}b}
 \end{align}$$ 
 
-> En estos dos últimos puntos se ha podido ver cómo se vinculan la forma escalonada reducdia por filas, la matriz identidad y el vector solución de un SEL compatible y determinado. Esto es relevante, puesto que gracias a lo primero veremos que podremos valernos de la reducción mediante operaciones elementales por filas para obtener una matriz **C=I<sub>n</sub>** en la forma **[C|d]**, de tal manera que **x=d** es el vector solución de **Ax=b**. En relación a lo segundo, al menos la mayoría de las aplicaciones de planillas de cálculo (escritorio o web) permiten realizar el cómputo de la matriz inversa, tanto como el producto entre matrices, de manera tal que conociendo **A** y **b** puede hallarse fácilmente **x** operando en una planilla de cáluclo (lo que puede resultar muy útil para sistemas compatibles y determinados de dimensiones grandes) 
+> En estos dos últimos puntos se ha podido ver cómo se vinculan la forma escalonada reducida por filas, la matriz identidad y el vector solución de un SEL compatible y determinado. Esto es relevante, puesto que gracias a lo primero veremos que podremos valernos de la reducción mediante operaciones elementales por filas para obtener una matriz **C=I<sub>n</sub>** en la forma **[C|d]**, de tal manera que **x=d** es el vector solución de **Ax=b**. En relación a lo segundo, al menos la mayoría de las aplicaciones de planillas de cálculo (escritorio o web) permiten realizar el cómputo de la matriz inversa, tanto como el producto entre matrices, de manera tal que conociendo **A** y **b** puede hallarse fácilmente **x** operando en una planilla de cáluclo (lo que puede resultar muy útil para sistemas compatibles y determinados de dimensiones grandes) 
