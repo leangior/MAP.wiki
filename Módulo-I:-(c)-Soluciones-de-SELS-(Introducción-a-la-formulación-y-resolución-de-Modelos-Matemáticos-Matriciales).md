@@ -237,10 +237,9 @@ Fig.1 - Condiciones observadas para formular el desarrollo de un modelo matemát
 
 Para poder estimar las temperaturas, veremos que bien **podría formularse un sistema lineal como modelo matemático**. La definición de este modelo lineal puede desarrollarse mediante 2 pasos, que implican la asunción de criterios que *impongan linealidad*:
 
-- El primero consiste en dividir 'teóricamente' la placa 9 nueve celdas (trazando 2 líneas horizontales y 2 verticales que pasen por los puntos en los que se desea estimar la temperatura), señalando los puntos de intersección entre estas celdas (como se muestra en la Fig. 1). Primeramente, por las condiciones observadas, a los puntos situados en los bordes se les asignará la temperatura del borde correspondiente.
+- El primero consiste en dividir 'teóricamente' la placa en 9 nueve celdas (trazando 2 líneas horizontales y 2 verticales que pasen por los puntos en los que se desea estimar la temperatura), señalando los puntos de intersección entre estas celdas (como se muestra en la Fig. 1). Primeramente, por las condiciones observadas, a los puntos situados en los bordes se les asignará la temperatura del borde correspondiente.
 
-- El segundo, consiste en definir un criterio para la interpolación de los valores, el cual sea lineal. En este caso se puede elegir aplicar 
-la regla del promedio (media aritmética) de los 4 vecinos más próximos para estimar el valor en *T<sub>1</sub>,T<sub>2</sub>,T<sub>3</sub>,T<sub>4</sub>*. 
+- El segundo, consiste en definir un criterio para la interpolación de los valores en aquellos puntos en donde se desconozca el valor, el cual debe ser lineal. En este caso se puede elegir aplicar la regla del promedio (media aritmética) de los 4 vecinos más próximos para estimar el valor en *T<sub>1</sub>,T<sub>2</sub>,T<sub>3</sub>,T<sub>4</sub>*. 
 
 En esto último, de acuerdo a la *definición de media aritmética* (i.e. cociente entre la suma de valores y el número de elementos considerados), puede advertirse que **la interpolación de cualquiera de los valores** *T<sub>i</sub>* (con *i=1,2,3,4*) procediendo con la **media aritmética como criterio es en efecto una combinación lineal** de los valores de los 4 vecinos más próximos y, de ahí, **un método de interpolación lineal**. Además, al utilizar los 4 vecinos más próximos y tener que desarrollar 4 ecuaciones para la interpolación de cada uno de los valores *T<sub>i</sub>* (con *i=1,2,3,4*), queda claro que esto da lugar a un SEL de 4x4. 
 
