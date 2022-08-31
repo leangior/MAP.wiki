@@ -223,7 +223,7 @@ En el transcurso de este taller, se entenderá como **modelo estático (lineal)*
 
 #### Ejemplo de Aplicación 1. Modelo de Distribución de Temperatura para una placa aislada y con bordes a temperatura constante
 
-##### Planteo del Problema
+##### (a) Planteo del Problema (visualización/conceptualización/identificación)
 
 Supóngase que se dispone de una placa perfectamente aislada térmicamente tanto por arriba y por debajo. A la vez, asuma que los bordes de la placa se encuentran a temperatura constante y que el fin perseguido consiste en estimar la temperatura en 4 puntos, igualmente espaciados, como lo muestra la Fig. 1.
 
@@ -264,7 +264,7 @@ $$\begin{matrix}
 
 En consecuencia, este SEL de 4x4 es el modelo matemático que utilizaremos para estimar *T<sub>i</sub>* (con *i=1,2,3,4*), el cual se obtiene al tomar en cuenta las consideraciones previamente formuladas (i.e. condiciones de borde conocidas, adopción del criterio de la media).
 
-##### Resolución del problema
+##### (b) Resolución del problema (operación)
 
 Luego, aplicando los principios de operación expuestos durante el desarrollo de este taller, queda claro que: 
 
