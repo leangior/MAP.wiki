@@ -221,8 +221,8 @@ Luego, se presentarán algunos elementos teóricos para la formulación de Model
 
 En el transcurso de este taller, se entiende como modelo estático (lineal) a todo aquel que caracteriza una situación específica en tiempo o espacio. Así, un modelo estático lineal estará conformado por un SEL de *m* ecuaciones y *n* incógnitas (con *mxn* coeficientes y *m* términos independientes), utilizadas para describir las relaciones entre magnitudes de un fenómeno observado,  en un intervalo tiempo o instante específico o para una situación de régimen permanente, ya sea de forma distribuida (en varios puntos) o agregada (concentrada en un punto) en el espacio de interés. En pocas palabras, sin considerar al tiempo como variable (ya sea por el caráter teórico de la situación - e.g. régimen permanente - o por que el interés esté centrado en el cómputo de magnitudes de atributos en una situación temporal específica).
 
-#### Ejemplo de Aplicación 1. Modelo de Distribución de temperatura (interpolación puntual en un campo escalar)
+#### Ejemplo de Aplicación 1. Modelo de Distribución de Temperatura (interpolación puntual en un campo escalar)
 
-#### Ejemplo de Aplicación 2. Interpolación Polinomial de una variable *y(x)* para estimar otra magnitud *p(y)* (interpolación puntual en series temporales o perfiles longitudinales)
+#### Ejemplo de Aplicación 2. Interpolación Polinomial de una curva *y(x)* para estimar otra magnitud *p(y)* 
 
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
