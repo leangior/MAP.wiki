@@ -30,7 +30,7 @@
 
 ### Matriz Identidad
 
-Es sabido que el $1$ desempeña un papel fundamental en los conjuntos de números. En efecto, se sabe que el producto entre cualquier número real y el número $1$ es, siempre, el primero. Luego, cabe preguntarse ¿Existirá algún tipo de matriz dentro del Álgebra de matrices que bien pueda cumplir con esta propiedad? Esto es ¿existirá algún tipo de matriz que *sea algo así como el número 1 en las matrices*? 
+Es sabido que el $1$ desempeña un papel fundamental en los conjuntos de números. En efecto, se sabe que el producto entre cualquier número real $k$ y el número $1$ es, siempre, el primero. Luego, cabe preguntarse ¿Existirá algún tipo de matriz dentro del Álgebra de matrices que bien pueda cumplir con esta propiedad? Esto es ¿existirá algún tipo de matriz que *sea algo así como el número 1 en las matrices*? 
 
 En efecto, esto es así. Más específicamente, se introduce la definición de un tipo especial de matriz cuadrada, la *matriz identidad de orden n*.
 
