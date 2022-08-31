@@ -79,11 +79,11 @@ $$\begin{align}
   \end{bmatrix}
 \end{align}$$ 
 
-Luego, además puede observarse la siguiente propiedad. Sea **A** una matriz de dimensiones *nxm*, luego es relativamente sencillo verificar que:
+Luego, además puede observarse la propiedad señalada previamente (*¿Existe lo que es un 1 a los números en el Álgebra de las matrices?*). Sea **A** una matriz de dimensiones *mxn*, luego es relativamente sencillo verificar que:
 
 $$\mathbf{I_m A}=\mathbf{A I_n}=\mathbf{A}$$
 
-Luego, cuando desarrollemos el método de eliminación valiéndonos de las propiedades de equivalencia de matrices y SELS y aplicando la reducción a la forma escalonada por filas, veremos que esta igualdad nos brindará un soporte teórico robusto, más específicamente para la resolución de sistemas compatibles y determinados.  
+Más adelante, cuando introduzcamos el desarrollo del método de eliminación valiéndonos de las propiedades de equivalencia de matrices y SELS y aplicando la reducción por filas a la forma escalonada, veremos que esta igualdad nos brindará un soporte teórico robusto, más específicamente para la resolución de sistemas compatibles y determinados.  
 
 Ahora bien, suponga que **A** es una matriz cuadrada (de dimensiones *nxn*). Se definen las potencias de una matriz:
 
@@ -103,7 +103,9 @@ Sea
 
 $$\mathbf{Ax=b}$$
 
-la representación matricial de un SEL de *mxn*. Se denomina **matriz aumentada o ampliada** **[A|b]**, a la matriz de dimensiones *mx(n+1)* que se obtiene al combinar la **matriz de coeficientes A** de *mxn* con el *m*-vector **columna de términos independientes**, de la siguiente manera:
+la representación matricial de un SEL de *mxn*. Se denomina **matriz aumentada o ampliada** **[A|b]**, a la matriz de dimensiones *mx(n+1)* que se obtiene al combinar la **matriz de coeficientes A** de *mxn* con **b**, el *m*-vector **columna de términos independientes**, de la siguiente manera:
+
+> 
 
 $$\begin{align}
   \mathbf{[A|b]}=\begin{bmatrix}
@@ -118,17 +120,19 @@ $$\begin{align}
 
 ### Matriz con Forma Escalonada Reducida por Filas
 
-A fin de sistematizar el **método de eliminación** de incógnitas, se propone iniciar el cómputo elaborando la matriz aumentada **[A|b]** (agrupando la **matriz de coeficientes** y el **vector de términos independientes**), y mediante un conjunto de operaciones sobre la base de los principios de proporcionalidad y aditividad, para luego obtener una matriz o sistema equivalente **[C|d]** que sea más sencillo de resolver.
+A fin de sistematizar el **método de eliminación** de incógnitas, se propone iniciar el cómputo elaborando la matriz aumentada **[A|b]** (agrupando la **matriz de coeficientes** y el **vector de términos independientes**), y mediante un conjunto de operaciones sobre la base de los principios de proporcionalidad y aditividad, para luego obtener una *matriz equivalente por filas* **[C|d]** que sea más sencillo de resolver.
 
 Por ejemplo, si 
 
 $$\begin{align}
-  \mathbf{[c|d]}=\begin{bmatrix}
+  \mathbf{[C|d]}=\begin{bmatrix}
   1 & 1 & 0 & 2 &|& 4 \\
   0 & 1 & 0 & -1 &|& -5 \\
   0 & 1 & 0 & 3 &|& 6 \\
   \end{bmatrix}
 \end{align}$$ 
+
+> 
 
 representa la matriz aumentada de un sistema lineal, ya reducida a una forma simple mediante operaciones elementales basadas en los principios de linealidad, podremos observar que es relativamente sencilla la solución a partir de las ecuaciones correspondientes (podemos definir $x_4$ en función de $x_3$ y reemplazar en el resto de las ecuaciones) 
 
@@ -140,7 +144,9 @@ $$\begin{align}
   \end{matrix}
 \end{align}$$
 
->Sol: Es un sistema compatible e indeterminaado con $\mathbf{s}=\begin{bmatrix}\dfrac{2x_3}{3},-1(3+\dfrac{x_3}{3}),x_3,2-\dfrac{x_3}{3})\end{bmatrix}$ [verifique]
+> 
+
+>Sol: Es un sistema compatible e indeterminado con $\mathbf{s}=\begin{bmatrix}\dfrac{2x_3}{3},-1(3+\dfrac{x_3}{3}),x_3,2-\dfrac{x_3}{3})\end{bmatrix}$ [verifique]
 
 Luego, se podría intuir que la manipulación de la matriz aumentada mediante un conjunto de reglas simples (brindadas por los principios de linealidad) podría permitirnos obtener formas simples como la precedente, de manera tal que puedan deducirse fácilmente las soluciones y más aun si el sistema es compatible y determinado. 
 
