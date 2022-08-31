@@ -230,7 +230,7 @@ Supóngase que se dispone de una placa perfectamente aislada térmicamente tanto
 </p>
 
 <p align = "center">
-Fig.1 - Condiciones observadas para formular el desarrollo de un modelo matemático lineal a fin de estimar la temperatura *T<sub>1</sub>,T<sub>2</sub>,T<sub>3</sub>,T<sub>4</sub>*
+Fig.1 - Condiciones observadas para formular el desarrollo de un modelo matemático lineal a fin de estimar la temperatura T<sub>1</sub>,T<sub>2</sub>,T<sub>3</sub>,T<sub>4</sub>
 </p>
 
 Para poder estimar las temperaturas, veremos que bien **podría formularse un sistema lineal como modelo matemático**. La definición de este modelo lineal puede desarrollarse mediante 2 pasos, que implican la asunción de criterios que *impongan linealidad*:
@@ -268,8 +268,65 @@ Luego, aplicando los principios de operación expuestos durante el desarrollo de
 
 - (b) En consecuencia, el conjunto solución estará compuesto por una **solución única** y sus elementos serán las estimaciones *T<sub>i</sub>* (con *i=1,2,3,4*), que constituyen los valores que se desean hallar.
 
-- (c) Luego puede **procedese a representar la matriz aumentada o ampliada** **[A|b]** y a la **posterior reducción por filas** hasta obtener la forma escalonada **[C|d]**, de manera tal de reducir **C** hasta que sea **I<sub>4</sub>** y establecer el valor de las estimaciones mediante la igualdad **t=d**. 
+- (c) Luego puede **procedese a representar la matriz aumentada o ampliada** **[A|b]** y a la **posterior reducción por filas** hasta obtener la forma escalonada **[C|d]**, de manera tal de reducir **C** hasta que sea **I<sub>4</sub>** y establecer el valor de las estimaciones mediante la igualdad **t=d** . 
+
+Así, a continuación se representa la matriz aumentada del sistema **At=b**:
+
+$$\begin{align}
+  \mathbf{[A|t]}=\begin{bmatrix}
+  4 & -1 & -1 & 0 &|& 160 \\
+  -1 & 4 & 0 & -1 &|& 140 \\
+  -1 & 0 & 4 & -1 &|& 60 \\
+   0 & -1 & -1 & 4 &|& 40 \\
+  \end{bmatrix}
+\end{align}$$ 
+
+Y, finalmente, se procede a realizar las operaciones elementales por fila para reducirla hasta la forma escalonada. 
+
+En primer lugar se nota una diagonal principal compuesta todas por elementos con valor 4 (de forma tal que sería fácil convertir a estos elementos en 1 si se multiplcia cada fila por 1/4). Empezamos procediendo de forma tal que los elementos por debajo del 4 de la primer fila se eliminen ('todos los elementos que se sitúen debajo de un 1 principal en una columna deben valer 0'):
+
+- Para esto podemos empezar multiplicando por 4 la fila 2 y le sumandole la fila 1, a fin de 'actualizar' los valores de esta fila, eliminando el -1 que se sitúa debajo del 4. Asimismo, por ídem razón, multiplicamos por 4 la fila 3 y le sumamos la fila 1, para obtener una 'actualización' de la fila 3, con el primer elemento igual a 0. Así, la matriz **[A|b]** se reduce a (verifique):
+
+$$\begin{bmatrix}
+4 & -1 & -1 & 0 &|& 160 \\
+0 & 15 & -1 & -4 &|& 720 \\
+0 & -1 & 15 & -4 &|& 400 \\
+0 & -1 & -1 & 4 &|& 40
+\end{bmatrix}$$
+
+- Luego, podemos continuar eliminando los elementos que se encuentran por debajo del 15 en la fila 2 y columna 2, a fin de simplificar la columna 2, siguiendo los principios de la forma escalonada. Para esto multiplicamos por 15 a la fila 3 y la fila 4 y les sumamos respectivamente a cada una la fila 2, a fin de 'actualizarlas'. Así, se continua reduciendo la matriz ampliada original obteniéndose (verifique):
+
+$$\begin{bmatrix} 
+4 & -1 & -1 & 0 &|& 160 \\
+0 & 15 & -1 & -4 &|& 720 \\
+0 & 0 & 224 & -64 &|& 6720 \\
+0 & 0 & -16 & 56 &|& 1320
+\end{bmatrix}$$
+
+- En este punto y prosiguiendo con *el procedimiento de eliminar todos los coeficientes que se encuentren por debajo, en la columna respectiva, de cada elemento de la diagonal principal* (esto es, los coeficientes con subíndice *i*=*j*), se puede multiplicar por 14 la fila 4 y sumarle la fila 3, a fin de eliminar la entrada o elemento (4,3) que es igual a -16 , ya que -16.14=224. Al mismo tiempo, la fila 'actualzada' resultante puede divirse por 720, a fin de que la entrada (4,4) de la diagonal principal adquiera el valor 1, de forma tal de obtener (verifique):
+
+$$\begin{bmatrix}
+4 & -1 & -1 & 0 &|& 160 \\
+0 & 15 & -1 & -4 &|& 720 \\
+0 & 0 & 224 & -64 &|& 6720 \\
+0 & 0 & 0 & 1 &|& 35
+\end{bmatrix}$$
+
+> Nótese que la fila 4 se encuentra completamente reducida, de acuerdo a la forma escalonada reducida por filas. Luego, podemos suponer que si los cálculos son correctos, la estimación para T<sub>4</sub> será 35° o lo que es lo mismo T<sub>4</sub>=35°.
+
+- Ahora bien, llegado este punto conviene realizar el procedimiento en sentido contrario al que se venía desarrollando (ya que la última fila está completamente reducida). Esto es, *se intentará eliminar los coeficientes que se encuentren por encima de la* **diagonal principal** y establecer en 1 el valor de los elementos de esta diagonal (i.e. transformarlos en **unos principales**). Así, se puede sumar la fila 3 al producto entre 64 y la fila 4 (anulando el valor -64  de la fila 4) y finalmente divirlo por 224 para que la entrada (3,3) adquiera el valor 1. Por otro lado, si a la fila 2 se le suma 4 veces la fila 4 puede anularse la entrada (2,4) que se ubica encima del **uno principal** de dicha columna. Así se obtiene una forma aun más simplificada (verifique):
+
+$$\begin{bmatrix}
+4 & -1 & -1 & 0 &|& 160 \\
+0 & 15 & -1 & 0 &|& 860 \\
+0 & 0 & 1 & 0 &|& 40 \\
+0 & 0 & 0 & 1 &|& 35
+\end{bmatrix}$$
+
+
+
  
+
 #### Ejemplo de Aplicación 2. Interpolación Polinomial de una curva *y(x)* para estimar otra magnitud *p(y)* 
 
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
