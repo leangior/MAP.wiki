@@ -320,7 +320,7 @@ $$\begin{bmatrix}
 0 & 0 & -16 & 56 &|& 1320
 \end{bmatrix}$$
 
-- En este punto y prosiguiendo con *el procedimiento de eliminar todos los coeficientes que se encuentren por debajo, en la columna respectiva, de cada elemento de la diagonal principal*, se puede *multiplicar por 14 la fila 4 y sumarle la fila 3*, a fin de eliminar la entrada o elemento (4,3) que es igual a -16 (ya que -16.14=224). Al mismo tiempo, el *resultado puede divirse por 720*, a fin de que *la entrada (4,4) de la diagonal principal adquiera el valor 1*, de forma tal de obtener con estas operaciones elementales la forma equivalente por filas (verifique):
+- En este punto y prosiguiendo con *el procedimiento de eliminar todos los coeficientes que se encuentren por debajo, en la columna respectiva, de cada elemento de la diagonal principal*, se puede *multiplicar por 14 la fila 4 y sumarle la fila 3*, a fin de eliminar la entrada o elemento (4,3) que es igual a -16 (ya que -16.14=-224). Al mismo tiempo, el *resultado puede divirse por 720*, a fin de que *la entrada (4,4) de la diagonal principal adquiera el valor 1*, de forma tal de obtener con estas operaciones elementales la forma equivalente por filas (verifique):
 
 $$\begin{bmatrix}
 4 & -1 & -1 & 0 &|& 160 \\
