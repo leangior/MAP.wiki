@@ -383,7 +383,7 @@ Este tipo de aplicación presenta al siguiente forma:
 
 > Luego, una **solución propuesta** para este tipo de problema **consiste en elaborar un modelo matemático que permita aproximar** *y(x)*. Así posteriormente se puede **evaluar** *p(y(x))* para *x=x<sub>p</sub>*, **a fin de proveer una estimación**. Esto último se deduce por *composición de funciones*, ya que se establece una relación explícita *y(x)* y se conoce explícitamente *p(y)*, entonces es posible obtener *p(y(x))* o *p* en función de *x*. 
 
-En efecto, *la llave* del problema es la determinación de una forma explícita *y(x)* que *ajuste* a los pares ordenados *(x<sub>1</sub>,y<sub>1</sub>),(x<sub>2</sub>,y<sub>2</sub>),...,(x<sub>n</sub>,y<sub>n</sub>)*. Para esto existen distintos métodos (estadísticos, deteminísticos). Aquí se desarrollará un método determinístico que se apoya en el hecho que dados estos *n-1* puntos **existe uno y sólo un polinomio de grado n que enlaza estos n-1 puntos observados en el plano*. Como este polinomio se utilizará para interpolación lo denominaremos **polinomio de interpolación**.
+En efecto, *la llave* del problema es la determinación de una forma explícita *y(x)* que *ajuste* a los pares ordenados *(x<sub>1</sub>,y<sub>1</sub>),(x<sub>2</sub>,y<sub>2</sub>),...,(x<sub>n</sub>,y<sub>n</sub>)*. Para esto existen distintos métodos (estadísticos, deteminísticos). Aquí se desarrollará un método determinístico que se apoya en el hecho que dados estos *n-1* puntos **existe un y sólo un polinomio de grado n que enlaza estos n-1 puntos observados en el plano**. Como este polinomio se utilizará para interpolación lo denominaremos **polinomio de interpolación**.
 
 Veamos todo polinomio *y(x)* de grado *n-1* estará definido por la ecuación:
 
@@ -404,7 +404,7 @@ $$\begin{align}
   \end{matrix}
 \end{align}$$  
 
-El cual es un sistema *compatible y determinado*  de *n* ecuaciones (linealmente independientes, puesto que todos los pares *x,y* son distintos) y *n* incógnitas (los coeficientes del polinomio de interpolación). Esto último demuestra lo previamente enunciado (*'Existe uno y sólo un polinomio...'*). A la vez, el sistema puede expresarse mediante el producto matricial:
+El cual es un sistema *compatible y determinado*  de *n* ecuaciones (linealmente independientes, puesto que todos los pares *x,y* son distintos) y *n* incógnitas (los coeficientes del polinomio de interpolación). Esto último demuestra lo previamente enunciado (*'existe un y sólo un polinomio...'*). A la vez, el sistema puede expresarse mediante el producto matricial:
 
 $$\begin{align}
 \begin{bmatrix}
