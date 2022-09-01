@@ -505,9 +505,9 @@ Puede operarse siguiendo la táctica del ejemplo anterior (eliminando los elemen
 
 $$\begin{align}
 \begin{bmatrix}
-1 & 0 & 0 | 1 \\
-0 & 1 & 0 | -2\\
-0 & 0 & 1 | 4
+1 & 0 & 0 &|& 1 \\
+0 & 1 & 0 &|& -2\\
+0 & 0 & 1 &|& 4
 \end{bmatrix}
 \end{align}$$ 
 
