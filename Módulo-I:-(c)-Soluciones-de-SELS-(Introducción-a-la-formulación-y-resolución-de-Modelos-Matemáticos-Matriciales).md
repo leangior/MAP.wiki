@@ -296,13 +296,13 @@ $$\begin{align}
 
 Posteriormente, se procede a realizar las operaciones elementales por fila para reducirla hasta la forma escalonada. 
 
-En primer lugar se nota una **diagonal principal** en la matriz de coeficientes **A** incluida en **[A|b]** (a partir de ahora se referirá a esta como diagonal principal), compuesta por todas las entradas con *i=j* (mismo subíndice para fila y columna), con valor 4 para todos sus elementos (de forma tal que sería fácil convertir a estos elementos en 1 si se multiplica cada fila por 1/4). 
+> En primer lugar se nota una **diagonal principal** en la matriz de coeficientes **A** incluida en **[A|b]** (a partir de ahora se referirá a esta como diagonal principal), compuesta por todas las entradas con *i=j* (mismo subíndice para fila y columna), con valor 4 para todos sus elementos (de forma tal que sería fácil convertir a estos elementos en 1 si se multiplica cada fila por 1/4). 
 
-Utilizaremos la siguiente **táctica para la reducción**: primeramente **se intentará eliminar todos los coeficientes situados por debajo de la diagonal principal y luego todos aquellos situdaos por encima de esta**, valiéndonos de **operaciones elementales por fila**. Asimismo, siempre que sea posible se intentará **reducir** los elementos de la **diagonal principal** para que constituyan **unos principales** (que como se mostró anteriormente generalmente implica la operación de multiplicación de la fila por un escalar).
+> Utilizaremos la siguiente **táctica para la reducción**: primeramente **se intentará eliminar todos los coeficientes situados por debajo de la diagonal principal y luego todos aquellos situdaos por encima de esta**, valiéndonos de **operaciones elementales por fila**. Asimismo, siempre que sea posible se intentará **reducir** los elementos de la **diagonal principal** para que constituyan **unos principales** (que como se mostró anteriormente generalmente implica la operación de multiplicación de la fila por un escalar).
 
 Así, empezamos procediendo de forma tal que los elementos por debajo del 4 de la primer fila se eliminen ('todos los elementos que se sitúen debajo de un 1 principal en una columna deben valer 0'):
 
-- Para esto podemos empezar multiplicando por 4 la fila 2 y le sumandole la fila 1, a fin de 'actualizar' los valores de esta fila, eliminando el -1 que se sitúa debajo del 4. Asimismo, por ídem razón, multiplicamos por 4 la fila 3 y le sumamos la fila 1, para obtener una 'actualización' de la fila 3, con el primer elemento igual a 0. Así, la matriz **[A|b]** se reduce a (verifique):
+- Para esto podemos empezar *multiplicando por 4 la fila 2 y sumandole la fila 1*, a fin de 'actualizar' los valores de esta fila, eliminando el -1 que se sitúa debajo del 4. Asimismo, por ídem razón, *multiplicamos por 4 la fila 3 y le sumamos la fila 1*, para obtener una 'actualización' de la fila 3, con el primer elemento igual a 0. Así, la matriz **[A|b]** se reduce con estas operaciones elementales a (verifique):
 
 $$\begin{bmatrix}
 4 & -1 & -1 & 0 &|& 160 \\
@@ -311,7 +311,7 @@ $$\begin{bmatrix}
 0 & -1 & -1 & 4 &|& 40
 \end{bmatrix}$$
 
-- Luego, podemos continuar eliminando los elementos que se encuentran por debajo del 15 en la fila 2 y columna 2, a fin de simplificar la columna 2, siguiendo los principios de la forma escalonada. Para esto multiplicamos por 15 a la fila 3 y la fila 4 y les sumamos respectivamente a cada una la fila 2, a fin de 'actualizarlas'. Así, se continua reduciendo la matriz ampliada original obteniéndose (verifique):
+- Luego, podemos continuar eliminando los elementos que se encuentran por debajo del 15 en la fila 2 y columna 2, a fin de simplificar la columna 2, siguiendo los principios de la forma escalonada. Para esto *multiplicamos por 15 a la fila 3 y a la fila 4 y les sumamos respectivamente a cada una la fila 2*, a fin de 'actualizarlas'. Así, se continua reduciendo la matriz ampliada original obteniéndose con estas operaciones elementales a (verifique):
 
 $$\begin{bmatrix} 
 4 & -1 & -1 & 0 &|& 160 \\
@@ -320,7 +320,7 @@ $$\begin{bmatrix}
 0 & 0 & -16 & 56 &|& 1320
 \end{bmatrix}$$
 
-- En este punto y prosiguiendo con *el procedimiento de eliminar todos los coeficientes que se encuentren por debajo, en la columna respectiva, de cada elemento de la diagonal principal* (esto es, los coeficientes con subíndice *i*=*j*), se puede multiplicar por 14 la fila 4 y sumarle la fila 3, a fin de eliminar la entrada o elemento (4,3) que es igual a -16 , ya que -16.14=224. Al mismo tiempo, la fila 'actualzada' resultante puede divirse por 720, a fin de que la entrada (4,4) de la diagonal principal adquiera el valor 1, de forma tal de obtener (verifique):
+- En este punto y prosiguiendo con *el procedimiento de eliminar todos los coeficientes que se encuentren por debajo, en la columna respectiva, de cada elemento de la diagonal principal*, se puede *multiplicar por 14 la fila 4 y sumarle la fila 3*, a fin de eliminar la entrada o elemento (4,3) que es igual a -16 (ya que -16.14=224). Al mismo tiempo, el *resultado puede divirse por 720*, a fin de que *la entrada (4,4) de la diagonal principal adquiera el valor 1*, de forma tal de obtener con estas operaciones elementales la forma equivalente por filas (verifique):
 
 $$\begin{bmatrix}
 4 & -1 & -1 & 0 &|& 160 \\
@@ -331,7 +331,7 @@ $$\begin{bmatrix}
 
 > Nótese que la fila 4 se encuentra completamente reducida, de acuerdo a la forma escalonada reducida por filas. Luego, podemos suponer que si los cálculos son correctos, la estimación para T<sub>4</sub> será 35° o lo que es lo mismo T<sub>4</sub>=35°.
 
-- Ahora bien, llegado este punto conviene realizar el procedimiento en sentido contrario al que se venía desarrollando (ya que la última fila está completamente reducida). Esto es, *se intentará eliminar los coeficientes que se encuentren por encima de la* **diagonal principal** y establecer en 1 el valor de los elementos de esta diagonal (i.e. transformarlos en **unos principales**). Así, se puede sumar la fila 3 al producto entre 64 y la fila 4 (anulando el valor -64  de la fila 4) y finalmente divirlo por 224 para que la entrada (3,3) adquiera el valor 1. Por otro lado, si a la fila 2 se le suma 4 veces la fila 4 puede anularse la entrada (2,4) que se ubica encima del **uno principal** de dicha columna. Así se obtiene una forma aun más simplificada (verifique):
+- Ahora bien, llegado este punto conviene realizar el procedimiento en sentido contrario al que se venía desarrollando (ya que la última fila está completamente reducida). Esto es, *se intentará eliminar los coeficientes que se encuentren por encima de la* **diagonal principal** y establecer en 1 el valor de los elementos de esta (i.e. transformarlos en **unos principales**). Así, se puede *sumar la fila 3 al producto entre 64 y la fila 4* (anulando el valor -64  de la fila 4) y *finalmente divirlo por 224 para que la entrada (3,3) adquiera el valor 1*. Por otro lado, si a la *fila 2 se le suma 4 veces la fila 4* puede anularse la entrada (2,4) que se ubica encima del **uno principal** de dicha columna. Así se obtiene una forma aun más simplificada con estas operaciones elementales (verifique):
 
 $$\begin{bmatrix}
 4 & -1 & -1 & 0 &|& 160 \\
@@ -343,7 +343,7 @@ $$\begin{bmatrix}
 
 > Nótese que la fila 3 está completamente reducida, por lo que si los cálculos son correctos T<sub>3</sub>=40°.
 
-- A continuación, a fin de eliminar el resto de los coeficientes que se encuentran por encima de la diagonal principal y transformar en **uno principal** a los elementos restantes en esta (para obtener una submatriz **C=I<sub>4</sub>** en la forma escalonada reducida por filas **[C|d]** de **[A|b]**, se propone sumarle a la fila 2 la fila 3 y dividir el resultado de esta suma por 15 (para reducir completamente la fila 2) y a la fila 1 sumarle la fila 3, a fin de anular la entrada (1,3). Así se obtiene (verifique):   
+- A continuación, a fin de eliminar el resto de los coeficientes que se encuentran por encima de la diagonal principal y transformar en **uno principal** a los elementos restantes en esta (para obtener una submatriz **C=I<sub>4</sub>** en la forma escalonada reducida por filas **[C|d]** de **[A|b]**), se propone *sumarle a la fila 2 la fila 3 y dividir el resultado de esta suma por 15* (para reducir completamente la fila 2) y a la *fila 1 sumarle la fila 3*, a fin de anular la entrada (1,3). Así se obtiene, con estas operaciones elementales (verifique):   
 
 $$\begin{bmatrix}
 4 & -1 & 0 & 0 &|& 200 \\
@@ -354,7 +354,7 @@ $$\begin{bmatrix}
 
 > Nótese que la fila 2 está completamente reducida, de forma tal que la estimación es T<sub>2</sub>=60°
 
-- Finalmente, siguiendo el principio de reducción adoptado queda claro que si a la fila 1 le sumamos la fila 2 y al resultado lo dividimos por 4 se anula la entrada (1,2) y la entrada (1,1) se transforma en **uno principal**, obteniéndose la forma escalonada reducida por filas **[C|d]** de **[A|b]** (verifique):
+- Finalmente, siguiendo el principio de reducción adoptado queda claro que si a la *fila 1 le sumamos la fila 2 y al resultado lo dividimos por 4* se anula la entrada (1,2) y la entrada (1,1) se transforma en **uno principal**, obteniéndose la forma escalonada reducida por filas **[C|d]** de **[A|b]** (verifique):
 
 $$\begin{bmatrix}
 1 & 0 & 0 & 0 &|& 65 \\
