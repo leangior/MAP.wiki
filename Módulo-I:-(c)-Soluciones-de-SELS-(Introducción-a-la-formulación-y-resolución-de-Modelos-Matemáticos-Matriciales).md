@@ -277,7 +277,7 @@ En consecuencia, este SEL de 4x4 es el modelo matemático que utilizaremos para 
 
 Luego, aplicando los principios de operación expuestos durante el desarrollo de este taller, queda claro que: 
 
-- (a) Es un sistema **compatible y determinado** (**A.t=b**, siendo *t* el 4-vector columna de incógnitas *T<sub>i</sub>*, con *i=1,2,3,4*) 
+- (a) Es un sistema **compatible y determinado** de 4x4 (**A.t=b**, siendo *t* el 4-vector columna de incógnitas *T<sub>i</sub>*, con *i=1,2,3,4*) 
 
 - (b) En consecuencia, el conjunto solución estará compuesto por una **solución única** y sus elementos serán las estimaciones *T<sub>i</sub>* (con *i=1,2,3,4*), que constituyen los valores que se desean hallar.
 
