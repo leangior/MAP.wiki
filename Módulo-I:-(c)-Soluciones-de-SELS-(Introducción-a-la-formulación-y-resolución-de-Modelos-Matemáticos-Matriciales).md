@@ -519,14 +519,20 @@ Luego, reemplazando en:
 
 $$p(y)=-0.02y+2$$
 
-por composición, se obtiene:
+por composición de funciones, se obtiene:
 
 $$\begin{align}
 p(y)&=-0.02y(x)+2 \\
-p(y(x))&=-0.02(x^2-2x+4)+2\\
-p(y(x))=p(x)&=-0.02(x^2-2x+4)+2
+p(y(x))&=-0.02(x^2-2x+4)+2=p(x)\\
+p(x)&=-0.02(x^2-2x+4)+2
 \end{align}
 $$
 
-En consecuencia, se evalúa *p(y(x))=p(x)* 
+En consecuencia, se evalúa *p(x)* para *x=1.5* km, obteniéndose 
+
+$p(x)=-0.02*y(x)+2=-0.02(1.5^2-2*1.5+4)+2=-0.02*3.25+2=1.935$
+
+>Así, finalmente puede afimarse que la densidad de la especie arbórea a una distancia de 1.5 km del inicio de la transecta se estima en 1.935 individuos/m².
+
+  
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
