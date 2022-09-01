@@ -296,7 +296,11 @@ $$\begin{align}
 
 Posteriormente, se procede a realizar las operaciones elementales por fila para reducirla hasta la forma escalonada. 
 
-En primer lugar se nota una **diagonal principal**, compuesta por todas las entradas con *i=j* (mismo subíndice para fila y columna), con valor 4 para todos los elementos de esta (de forma tal que sería fácil convertir a estos elementos en 1 si se multiplcia cada fila por 1/4). Empezamos procediendo de forma tal que los elementos por debajo del 4 de la primer fila se eliminen ('todos los elementos que se sitúen debajo de un 1 principal en una columna deben valer 0'):
+En primer lugar se nota una **diagonal principal** en la matriz de coeficientes **A** incluida en **[A|b]** (a partir de ahora se referirá a esta como diagonal principal), compuesta por todas las entradas con *i=j* (mismo subíndice para fila y columna), con valor 4 para todos sus elementos (de forma tal que sería fácil convertir a estos elementos en 1 si se multiplica cada fila por 1/4). 
+
+Utilizaremos la siguiente **táctica para la reducción**: primeramente **se intentará eliminar todos los coeficientes situados por debajo de la diagonal principal y luego todos aquellos situdaos por encima de esta**, valiéndonos de **operaciones elementales por fila**. Asimismo, siempre que sea posible se intentará **reducir** los elementos de la **diagonal principal** para que constituyan **unos principales** (que como se mostró anteriormente generalmente implica la operación de multiplicación de la fila por un escalar).
+
+Así, empezamos procediendo de forma tal que los elementos por debajo del 4 de la primer fila se eliminen ('todos los elementos que se sitúen debajo de un 1 principal en una columna deben valer 0'):
 
 - Para esto podemos empezar multiplicando por 4 la fila 2 y le sumandole la fila 1, a fin de 'actualizar' los valores de esta fila, eliminando el -1 que se sitúa debajo del 4. Asimismo, por ídem razón, multiplicamos por 4 la fila 3 y le sumamos la fila 1, para obtener una 'actualización' de la fila 3, con el primer elemento igual a 0. Así, la matriz **[A|b]** se reduce a (verifique):
 
