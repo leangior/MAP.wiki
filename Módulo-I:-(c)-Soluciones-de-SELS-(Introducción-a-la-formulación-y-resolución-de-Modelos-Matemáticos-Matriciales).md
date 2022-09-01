@@ -495,7 +495,7 @@ $$\begin{align}
 4 & 2 & 1 | 4\\
 9 & 3 & 1 | 7
 \end{bmatrix}
-\begin{bmatrix}
+\begin{bmatrix}$$
 
 
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
