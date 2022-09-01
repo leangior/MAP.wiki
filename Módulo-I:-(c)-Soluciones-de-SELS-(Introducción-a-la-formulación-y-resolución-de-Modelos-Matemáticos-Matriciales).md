@@ -464,8 +464,28 @@ $$\begin{align}
   a_{2}9&+&a_{1}3&+&a_0&=&7 
   \end{matrix}
 \end{align}$$  
- 
 
+
+Cuya descomposición como producto dematrices (modelo Matricial) es:
+
+ 
+$$\begin{align}
+\begin{bmatrix}
+1 & 1 & 1 \\
+4 & 2 & 1 \\
+9 & 3 & 1 
+\end{bmatrix}
+\begin{bmatrix}
+a_2 \\
+a_1 \\
+a_0
+\end{bmatrix}=
+\begin{bmatrix}
+3 \\
+4 \\
+7
+\end{bmatrix}
+\end{align}$$
 
 
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
