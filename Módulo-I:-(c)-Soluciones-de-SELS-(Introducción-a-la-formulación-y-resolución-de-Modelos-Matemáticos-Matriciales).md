@@ -283,7 +283,7 @@ Luego, aplicando los principios de operación expuestos durante el desarrollo de
 
 - (c) Luego puede **procedese a representar la matriz aumentada o ampliada** **[A|b]** y a la **posterior reducción por filas** hasta obtener la forma escalonada **[C|d]**, de manera tal de reducir **C** hasta que sea **I<sub>4</sub>** y establecer el valor de las estimaciones mediante la igualdad **t=d** . 
 
-Así, a continuación se representa la matriz aumentada del sistema **At=b**:
+Así, a continuación se representa la matriz aumentada del sistema **At=b** (verifique):
 
 $$\begin{align}
   \mathbf{[A|b]}=\begin{bmatrix}
@@ -294,7 +294,7 @@ $$\begin{align}
   \end{bmatrix}
 \end{align}$$ 
 
-Y, finalmente, se procede a realizar las operaciones elementales por fila para reducirla hasta la forma escalonada. 
+Posteriormente, se procede a realizar las operaciones elementales por fila para reducirla hasta la forma escalonada. 
 
 En primer lugar se nota una diagonal principal compuesta todas por elementos con valor 4 (de forma tal que sería fácil convertir a estos elementos en 1 si se multiplcia cada fila por 1/4). Empezamos procediendo de forma tal que los elementos por debajo del 4 de la primer fila se eliminen ('todos los elementos que se sitúen debajo de un 1 principal en una columna deben valer 0'):
 
