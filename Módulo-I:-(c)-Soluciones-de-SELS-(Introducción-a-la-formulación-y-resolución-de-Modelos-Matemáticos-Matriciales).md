@@ -584,6 +584,7 @@ a_2 x+a_1 y+a_0=z
 \end{align}$$  
 
 Luego considere los tres puntos que definen cada triángulo. Así sean (x<sub>i</sub>,y<sub>i</sub>,z<sub>i</sub>) los datos que se poseen para cada punto en el espacio con el subíndice *i=1,2,3* notando a cada arista del triángulo con coordenadas planas *x<sub>i</sub>,y<sub>i</sub>* y con valor de precipitación *z<sub>i</sub>*. A continuación podrá visualizarse que para cada uno de estos triángulos puede formularse el siguiente SEL de 3x3:
+
 $$\begin{align}
  \begin{matrix}
   a_{2}x_1&+&a_{1}y_1&+&a_0&=&z_1 \\
