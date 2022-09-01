@@ -407,7 +407,6 @@ $$\begin{align}
 El cual es un sistema *compatible y determinado*  de *n* ecuaciones (linealmente independientes, puesto que todos los pares *x,y* son distintos) y *n* incógnitas (los coeficientes del polinomio de interpolación). Esto último demuestra lo previamente enunciado (*'Existe uno y sólo un polinomio...'*). A la vez, el sistema puede expresarse mediante el producto matricial:
 
 $$\begin{align}
-\mathbf{Xa=y}=
 \begin{bmatrix}
 x_1^{n-1}& x_1^{n-2}&.&.&.&x_1&1 \\
 x_2^{n-1}& x_2^{n-2}&.&.&.&x_2&1 \\
@@ -424,6 +423,7 @@ a_{n-2} \\
 . \\
 a_{0}
 \end{bmatrix}=
+\begin{bmatrix}
 y_{1} \\
 y_{2} \\
 . \\
@@ -432,5 +432,13 @@ y_{2} \\
 y_{n}
 \end{bmatrix}
 \end{align}$$
+
+o en notación simplificada:
+
+$$\mathbf{Xa=y}$$
+
+En donde **a** es el vector de incógnitas del SEL (coeficientes del polinomio de interpolación).
+
+> Luego, para la **resolución del problema** se procede a representar la matriz aumentada **[X|y]** y se la reduce mediante operaciones elementales por fila a la forma escalonada **[C|d]**, de tal forma que es posible determinar el **vector solucion** mediante la igualdad **a=d**. 
 
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
