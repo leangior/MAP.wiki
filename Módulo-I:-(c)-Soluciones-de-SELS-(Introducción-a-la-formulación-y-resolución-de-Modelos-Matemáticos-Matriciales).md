@@ -616,7 +616,7 @@ z_{3}
 \end{align}$$
 
 
-en donde el vector de incógnitas está constituído por los coeficientes del plano. Por tanto, se procederá a formular la matriz aumentada:
+en donde el vector de incógnitas está constituído por los coeficientes del plano. Por tanto, se procederá a formular la matriz aumentada que denominaremos **[X|z]**:
 
 $$\begin{align}
 \begin{bmatrix}
@@ -625,3 +625,5 @@ x_2 & y_2 & 1 &|& z_2\\
 x_3 & y_3 & 1 &|& z_3
 \end{bmatrix}
 \end{align}$$ 
+
+para reducirla por operaciones elementales por fila a su forma escalonada **[C|d]**, de manera tal que el vector solución será **a=d**, tal como se vio para el caso de interpolación polinomial.
