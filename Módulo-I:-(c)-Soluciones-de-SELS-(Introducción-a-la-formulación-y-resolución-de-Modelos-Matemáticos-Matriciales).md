@@ -497,7 +497,36 @@ $$\begin{align}
 \end{bmatrix}
 \end{align}$$
 
-la cual debe reducirse por filas a la forma escalonada **[C|d]** a fin de obtener el vector solución para el valor de incógnitas (coeficienets del polinomio). Luego, concociendo la estructura específica de *y(x)* se reemplaza la misma en **p(y)=p(y(x))** y se evalúa el resultado para *x=1.5* km. 
+la cual debe reducirse por filas a la forma escalonada **[C|d]** a fin de obtener el vector solución para el valor de incógnitas (coeficienets del polinomio). Luego, concociendo la estructura específica de *y(x)* se reemplaza la misma se obtiene *p(y)=p((y(x)))* (reemplazando *y* por *y(x)* en la expresión *p(y)*) y se evalúa el resultado para *x=1.5* km.
 
+### Resolución
 
+Puede operarse siguiendo la táctica del ejemplo anterior (eliminando los elementos por debajo y por encima de la diagonal principal de **X** por operaciones elementales por fila), de tal forma se obtiene en una serie reducida de pasos la matriz **[C|d]** (verifique):
+
+$$\begin{align}
+\begin{bmatrix}
+1 & 0 & 0 | 1 \\
+0 & 1 & 0 | -2\\
+0 & 0 & 1 | 4
+\end{bmatrix}
+\end{align}$$ 
+
+Así, el polinomio de interpolación para este caso es:
+
+$$y(x)=x^2-2x+4$$
+
+Luego, reemplazando en:
+
+$$p(y)=-0.02y+2$$
+
+por composición, se obtiene:
+
+$$\begin{align}
+p(y)&=-0.02y(x)+2 \\
+p(y(x))&=-0.02(x^2-2x+4)+2\\
+p(y(x))=p(x)&=-0.02(x^2-2x+4)+2
+\end{align}
+$$
+
+En consecuencia, se evalúa *p(y(x))=p(x)* 
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
