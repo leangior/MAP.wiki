@@ -443,7 +443,7 @@ En donde **a** es el vector de incógnitas del SEL (coeficientes del polinomio d
 
 >  En conclusión, para la **resolución del problema** se procede a representar la matriz aumentada **[X|y]** y se la reduce mediante operaciones elementales por fila a la forma escalonada **[C|d]**, de tal forma que es posible determinar el **vector solucion** mediante la igualdad **a=d**, obteniéndose los valores de los coeficientes del polinomio de interpolación *y(x)* que enlaza los pares *(y<sub>i</sub>,y<sub>i</sub>)* con *i=1,2,...,n*. 
 
-#### Formulación de un caso típico (conceptualización)
+#### Procedimiento en un caso típico (conceptualización)
 
 - Supóngase en una reserva natural se ha realizado un relevamiento topográfico en tres puntos a lo largo de una transecta, como muestra la Fig. 2. En abcisas, los valores *x* representan la distancia al origen de la transecta. En ordenadas, los valores *y* representan la elevación del terreno.
 
@@ -466,7 +466,7 @@ $$\begin{align}
 \end{align}$$  
 
 
-a continuación, se formula su expresión como producto dematrices (modelo Matricial) es:
+a continuación, se formula el modelo Matricial:
 
  
 $$\begin{align}
@@ -487,7 +487,7 @@ a_0
 \end{bmatrix}
 \end{align}$$
 
-obteniéndose la matriz aumentada:
+obteniéndose la matriz aumentada **[X|y]**:
 
 $$\begin{align}
 \begin{bmatrix}
@@ -495,7 +495,9 @@ $$\begin{align}
 4 & 2 & 1 | 4\\
 9 & 3 & 1 | 7
 \end{bmatrix}
-\begin{bmatrix}$$
+\end{align}$$
+
+la cual debe reducirse por filas a la forma escalonada **[C|d]** a fin de obtener el vector solución para el valor de incógnitas (coeficienets del polinomio). Luego, concociendo la estructura específica de *y(x)* se reemplaza la misma en **p(y)=p(y(x))** y se evalúa el resultado para *x=1.5* km. 
 
 
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
