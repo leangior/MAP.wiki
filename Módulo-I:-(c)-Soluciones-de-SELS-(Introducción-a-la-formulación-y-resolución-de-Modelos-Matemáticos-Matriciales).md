@@ -448,7 +448,7 @@ En donde **a** es el vector de incógnitas del SEL (coeficientes del polinomio d
 - Supóngase en una reserva natural se ha realizado un relevamiento topográfico en tres puntos a lo largo de una transecta, como muestra la Fig. 2. En abcisas, los valores *x* representan la distancia al origen de la transecta. En ordenadas, los valores *y* representan la elevación del terreno.
 
 <p align="center">
-    [[https://github.com/leangior/MAP/blob/main/imgs/placa.png]]
+    [[https://github.com/leangior/MAP/blob/main/imgs/Interpolacion.png]]
 </p>
 
 <p align = "center">
