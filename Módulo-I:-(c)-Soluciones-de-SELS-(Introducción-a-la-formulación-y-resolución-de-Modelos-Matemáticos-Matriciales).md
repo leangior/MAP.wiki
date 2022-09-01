@@ -667,11 +667,9 @@ $$\begin{align}
 -10x-20y+330=z
 \\end{align}$$
 
-Reemplazando por los valores *x=3.5* e *y=4* se obtiene la solución:
+Reemplazando por los valores *x=3.5* e *y=4*, se obtiene la solución:
 
-$$
--10*3.5-20*4+330=z \\
-$$
+$$-10 * 3.5-20 *4+330=z$$
 
 de manera tal que
 
