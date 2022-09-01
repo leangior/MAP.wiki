@@ -575,7 +575,7 @@ Fig.3 - Representación típica de un campo escalar mediante un mapa de colores 
 <p align = "center">
 Fig.4 - Puntos de medición (nodos) y valores obtenidos para la precipitación mensual (en mm). En azul se han trazado distintos triángulos para delimitar subdominios de interpolación
 
-- Ahora suponga que se desea estimar la temperatura para un punto cualquiera de coordenadas *x,y* que se sitúe dentro de alguno de estos triángulos.
+- Ahora suponga que se desea estimar la temperatura para un punto cualquiera de coordenadas *x,y* que se sitúe dentro de alguno de estos triángulos, utilizando un método de interpolación lineal (de manera tal que el modelo adoptado para la interpolación sea un SEL)
 
 Pues bien, en principio se recuerda que toda ecuación de un plano tiene la forma:
 
@@ -583,7 +583,9 @@ $$\begin{align}
 a_2 x+a_1 y+a_0=z
 \end{align}$$  
 
-Luego considere los tres puntos que definen cada triángulo. Así sean (x<sub>i</sub>,y<sub>i</sub>,z<sub>i</sub>) los datos que se poseen para cada punto en el espacio con el subíndice *i=1,2,3* notando a cada arista del triángulo con coordenadas planas *x<sub>i</sub>,y<sub>i</sub>* y con valor de precipitación *z<sub>i</sub>*. A continuación podrá visualizarse que para cada uno de estos triángulos puede formularse el siguiente SEL de 3x3:
+Así, se verá que es posible desarrollar un método de interpolación linear basado en la ecuación de un plano definido por 3 puntos: las aristas de cada triángulo (piense que en todo caso cada triángulo tendrá una inclinación igual a la del plano definido por estos 3 puntos). En efecto, este método implica hallar los coeficientes de la ecuación del plano definido por cada conjutno de 3 puntos, que definen cada triángulo. Cada triángulo será un subdominio de interpolación espacial con su ecuaciónd e plano correspondiente.  
+
+En consecuencia, considere los tres puntos que definen cada triángulo. Así sean (x<sub>i</sub>,y<sub>i</sub>,z<sub>i</sub>), con el subíndice *i=1,2,3*, los datos que se poseen para cada punto en el espacio, esto es cada arista del triángulo con coordenadas planas *x<sub>i</sub>,y<sub>i</sub>* y con valor de precipitación *z<sub>i</sub>*. A continuación podrá visualizarse que para cada uno de estos triángulos puede formularse el siguiente SEL de 3x3:
 
 $$\begin{align}
  \begin{matrix}
@@ -607,8 +609,19 @@ a_1 \\
 a_0
 \end{bmatrix}=
 \begin{bmatrix}
-y_{1} \\
-y_{2} \\
-y_{3}
+z_{1} \\
+z_{2} \\
+z_{3}
 \end{bmatrix}
 \end{align}$$
+
+
+en donde el vector de incógnitas está constituído por los coeficientes del plano. Por tanto, se procederá a formular la matriz aumentada:
+
+$$\begin{align}
+\begin{bmatrix}
+x_1 & y_1 & 1 &|& z_1 \\
+x_2 & y_2 & 1 &|& z_2\\
+x_3 & y_3 & 1 &|& z_3
+\end{bmatrix}
+\end{align}$$ 
