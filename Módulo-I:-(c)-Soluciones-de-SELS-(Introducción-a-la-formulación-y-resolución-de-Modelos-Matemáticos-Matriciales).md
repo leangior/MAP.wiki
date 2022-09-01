@@ -452,7 +452,7 @@ En donde **a** es el vector de incógnitas del SEL (coeficientes del polinomio d
 </p>
 
 <p align = "center">
-Fig.2 - Pares de distancia y elevación, relevados sobre la transecta. Nótese el dominio de interpolación, definido para *x* en el intervalo *[1,3]* (valores mínimos y máximos de distancia en los pares disponibles). Asimismo se grafica en rojo el polinomio de interpolación de grado 2 que enlaza a los 3 puntos
+Fig.2 - Pares de distancia y elevación, relevados sobre la transecta. Nótese el dominio de interpolación, definido para la variable x en el intervalo [1,3] (valores mínimos y máximos de distancia en los pares disponibles, a fines de visualización las recats perpendicualres están ligeramente corridas). Asimismo se grafica en rojo el polinomio de interpolación y(x) de grado 2 que enlaza a los 3 puntos y para el cual pretenden obtenerse los valores de los coeficientes
 
 > Luego, se sabe que la elevación para *x=1* [km] es *y=3* [metros], que *x=2* [km] es *y=4* [metros] y *x=3* [km] es *y=7* [metros]. O lo que es lo mismo, se conocen los pares *(1,3),(2,4) y (3,7)*.
 
