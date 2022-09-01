@@ -447,6 +447,13 @@ En donde **a** es el vector de incógnitas del SEL (coeficientes del polinomio d
 
 - Supóngase en una reserva natural se ha realizado un relevamiento topográfico en tres puntos a lo largo de una transecta, como muestra la Fig. 2. En abcisas, los valores *x* representan la distancia al origen de la transecta. En ordenadas, los valores *y* representan la elevación del terreno.
 
+<p align="center">
+    [[https://github.com/leangior/MAP/blob/main/imgs/placa.png]]
+</p>
+
+<p align = "center">
+Fig.2 - Pares de distancia y elevación, relevados sobre la transecta. Nótese el dominio de interpolación, definido para *x* en el intervalo *[1,3]* (valores mínimos y máximos de distancia en los pares disponibles). Asimismo se grafica en rojo el polinomio de interpolación de grado 2 que enlaza a los 3 puntos
+
 > Luego, se sabe que la elevación para *x=1* [km] es *y=3* [metros], que *x=2* [km] es *y=4* [metros] y *x=3* [km] es *y=7* [metros]. O lo que es lo mismo, se conocen los pares *(1,3),(2,4) y (3,7)*.
 
 - Por otro lado se sabe que la densidad de una especie arbórea, al menos en esta reserva natural, depende linealmente de la elevación, de acuerdo a la relación:
