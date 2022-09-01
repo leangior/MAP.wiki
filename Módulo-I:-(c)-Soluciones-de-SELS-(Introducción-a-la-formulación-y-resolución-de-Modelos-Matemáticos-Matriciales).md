@@ -561,4 +561,27 @@ La Fig. 3 muestra una representación típica en 2D de un campo escalar, corresp
 
 <p align = "center">
 Fig.3 - Representación típica de un campo escalar mediante un mapa de colores (Modelo DIgital de Elevación del Terreno para Dominio de Cuenca del Plata). Valores de la escala de colores expresados en metros sobre nivel del mar
-  
+
+#### PLanteo del problema (visualización/identificación/conceptualización)
+
+- Supóngase que se ha medido la precipitación acumulada mensual en 6 puntos como se muestra en la Fig. 4, en donce los valores *x,y* corresponden a las coordenadas en el plano y el valor *z* a la precipitación observada en dicha situación geográfica.
+
+- A la vez, para definir el dominio de interpolación supóngase que se grafican una serie de triángulos tal cual lo muestra la Fig. 4, construyendo una red de triangular irregular.
+
+<p align="center">
+    [[https://github.com/leangior/MAP/blob/main/imgs/TIN.png]]
+</p>
+
+<p align = "center">
+Fig.4 - Puntos de medición (nodos) y valores obtenidos para la precipitación mensual (en mm). En azul se han trazado distintos triángulos para delimitar subdominios de interpolación
+
+- Ahora suponga que se desea estimar la temperatura para un punto cualquiera de coordenadas *x,y* que se sitúe dentro de alguno de estos triángulos.
+
+Pues bien, en principio se recuerda que toda ecuación de un plano tiene la forma:
+
+$$\begin{align}
+a_2 x+a_1 y+a_0=z
+\end{align}$$  
+
+- Ahora bien, supóngase que se 
+ 
