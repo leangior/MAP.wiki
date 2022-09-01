@@ -639,7 +639,7 @@ para reducirla por operaciones elementales por fila a su forma escalonada **[C|d
 
 #### Resolución (operación)
 
-Supóngase que se desea estimar la precipitación mensual de acuerdo a los datos de la Fig. 4 y utilizando el método propuesto para un punto situado en *(x,y)=(3.5,4)*. Pues bien, en principio se advierte que esta localización queda dentro del triángulo definido por los nodos 1,4 y 2. 
+Supóngase que se desea estimar la precipitación mensual de acuerdo a los datos de la Fig. 4 y utilizando el método propuesto para un punto situado en *(x,y)=(2.5,4)*. Pues bien, en principio se advierte que esta localización queda dentro del triángulo definido por los nodos 1,4 y 2. 
 
 Por tanto, se procede a elaborar el SEL de 3x3 con la información provista para estos nodos y se obtiene la siguiente matriz aumentada **[X|z]** (verifique):
 
@@ -667,12 +667,12 @@ $$\begin{align}
 -10x-20y+330=z
 \\end{align}$$
 
-Reemplazando por los valores *x=3.5* e *y=4*, se obtiene la solución:
+Reemplazando por los valores *x=2.5* e *y=4*, se obtiene la solución:
 
-$$-10 * 3.5-20 *4+330=z$$
+$$-10 * 2.5-20 *4+330=z$$
 
 de manera tal que
 
-$$z=215$$ 
+$$z=225$$ 
 
-> Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(3.5,4)* será igual a 215 mm.
+> Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(3.5,4)* será igual a 225 mm.
