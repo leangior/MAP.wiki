@@ -443,7 +443,7 @@ En donde **a** es el vector de incógnitas del SEL (coeficientes del polinomio d
 
 >  En conclusión, para la **resolución del problema** se procede a representar la matriz aumentada **[X|y]** y se la reduce mediante operaciones elementales por fila a la forma escalonada **[C|d]**, de tal forma que es posible determinar el **vector solucion** mediante la igualdad **a=d**, obteniéndose los valores de los coeficientes del polinomio de interpolación *y(x)* que enlaza los pares *(y<sub>i</sub>,y<sub>i</sub>)* con *i=1,2,...,n*. 
 
-#### Procedimiento en un caso típico (conceptualización)
+#### (a) Procedimiento en un caso típico (identificación/conceptualización)
 
 - Supóngase en una reserva natural se ha realizado un relevamiento topográfico en tres puntos a lo largo de una transecta, como muestra la Fig. 2. En abcisas, los valores *x* representan la distancia al origen de la transecta. En ordenadas, los valores *y* representan la elevación del terreno.
 
@@ -499,7 +499,7 @@ $$\begin{align}
 
 la cual debe reducirse por filas a la forma escalonada **[C|d]** a fin de obtener el vector solución para el valor de incógnitas (coeficienets del polinomio). Luego, concociendo la estructura específica de *y(x)* se reemplaza la misma se obtiene *p(y)=p((y(x)))* (reemplazando *y* por *y(x)* en la expresión *p(y)*) y se evalúa el resultado para *x=1.5* km.
 
-#### Resolución (operatoria propuesta)
+#### (b) Resolución (operación)
 
 Puede operarse siguiendo la táctica del ejemplo anterior (eliminando los elementos por debajo y por encima de la diagonal principal de **X** por operaciones elementales por fila), de tal forma se obtiene en una serie reducida de pasos la matriz **[C|d]** (verifique):
 
