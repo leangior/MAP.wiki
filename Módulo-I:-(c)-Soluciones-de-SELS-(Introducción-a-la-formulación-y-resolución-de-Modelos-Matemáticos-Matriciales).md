@@ -529,14 +529,16 @@ $$p(y)=-0.02y+2$$
 por composición de funciones, se obtiene:
 
 $$\begin{align}
-p(y)&=-0.02y(x)+2 \\
+p(y(x))&=-0.02y(x)+2 \\
 p(y(x))&=-0.02(x^2-2x+4)+2\\
 \end{align}
 $$
 
 o lo que es lo mismo
 
-$$p(x)&=-0.02(x^2-2x+4)+2$$
+$$\begin{align}
+p(x)&=-0.02(x^2-2x+4)+2
+\end{align}$$
 
 En consecuencia, se evalúa *p(x)* para *x=1.5* km, obteniéndose: 
 
