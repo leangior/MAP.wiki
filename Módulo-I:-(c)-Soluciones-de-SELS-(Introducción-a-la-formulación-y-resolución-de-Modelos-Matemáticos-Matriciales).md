@@ -670,11 +670,11 @@ $$\begin{align}
 Reemplazando por los valores *x=3.5* e *y=4* se obtiene la solución:
 
 $$
--10*3.5-20*4+330&=z \\
+-10*3.5-20*4+330=z \\
 $$
 
 de manera tal que
 
-$$z&=215$$ 
+$$z=215$$ 
 
 > Así, finalmente se puede adirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(3.5,4)* será igual a 215 mm.
