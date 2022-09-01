@@ -499,7 +499,7 @@ $$\begin{align}
 
 la cual debe reducirse por filas a la forma escalonada **[C|d]** a fin de obtener el vector solución para el valor de incógnitas (coeficienets del polinomio). Luego, concociendo la estructura específica de *y(x)* se reemplaza la misma se obtiene *p(y)=p((y(x)))* (reemplazando *y* por *y(x)* en la expresión *p(y)*) y se evalúa el resultado para *x=1.5* km.
 
-### Resolución
+#### Resolución (operatoria propuesta)
 
 Puede operarse siguiendo la táctica del ejemplo anterior (eliminando los elementos por debajo y por encima de la diagonal principal de **X** por operaciones elementales por fila), de tal forma se obtiene en una serie reducida de pasos la matriz **[C|d]** (verifique):
 
@@ -530,9 +530,9 @@ $$
 
 En consecuencia, se evalúa *p(x)* para *x=1.5* km, obteniéndose 
 
-$p(x)=-0.02*y(x)+2=-0.02(1.5^2-2*1.5+4)+2=-0.02*3.25+2=1.935$
+$$p(x)=-0.02*y(x)+2=-0.02(1.5^2-2*1.5+4)+2=-0.02*3.25+2=1.935$$
 
->Así, finalmente puede afimarse que la densidad de la especie arbórea a una distancia de 1.5 km del inicio de la transecta se estima en 1.935 individuos/m².
+>**Así, finalmente puede afimarse que la densidad de la especie arbórea a una distancia de 1.5 km del inicio de la transecta se estima en 1.935 individuos/m²**.
 
   
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
