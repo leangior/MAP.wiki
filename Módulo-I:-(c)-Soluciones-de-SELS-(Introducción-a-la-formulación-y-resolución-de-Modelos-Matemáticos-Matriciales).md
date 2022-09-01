@@ -455,7 +455,7 @@ En donde **a** es el vector de incógnitas del SEL (coeficientes del polinomio d
 
 - Finalmente, se desea estimar la densidad de esta especie par un valor *x=1.5* km 
 
-Así, si *n=3*, se sabe que puede ajustarse un polinomio de interpolación de grado 2 (*n-1*). Para esto, primeramente se debe formular el SEL que describe tal situación (verifique)
+Así, si *n=3*, se sabe que puede ajustarse un polinomio de interpolación de grado 2 (*n-1*). Para esto, primeramente se debe formular el SEL de 3x3 que describe tal situación (verifique):
 
 $$\begin{align}
  \begin{matrix}
@@ -466,7 +466,7 @@ $$\begin{align}
 \end{align}$$  
 
 
-Cuya descomposición como producto dematrices (modelo Matricial) es:
+a continuación, se formula su expresión como producto dematrices (modelo Matricial) es:
 
  
 $$\begin{align}
@@ -486,6 +486,16 @@ a_0
 7
 \end{bmatrix}
 \end{align}$$
+
+obteniéndose la matriz aumentada:
+
+$$\begin{align}
+\begin{bmatrix}
+1 & 1 & 1 | 3 \\
+4 & 2 & 1 | 4\\
+9 & 3 & 1 | 7
+\end{bmatrix}
+\begin{bmatrix}
 
 
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
