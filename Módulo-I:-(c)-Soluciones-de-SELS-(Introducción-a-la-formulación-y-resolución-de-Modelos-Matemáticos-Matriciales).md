@@ -553,12 +553,12 @@ Se entiende por **campo escalar** a *toda distribución espacial de una magnitud
 
 Ejemplos de campo escalar son la topografía del terreno, la temperatura, la precipitación (específicamente durante el desarrollo de un evento que cubra todo el dominio espacial considerado si se quiere garantizar la hipótesis de continuidad) o la densidad de población. Por regla general, todo campo escalar es continuo en el dominio espacial para el cual se define. Luego, *la técnica que se desarrollará sólo es aplicable si la variable que pretende interpolarse puede definirse de manera continua en el dominio espacial que se considere*. 
 
-La Fig. 3 muestra una representación típica en 2D de un campo escalar, correspondiente a la topografía de Cuenca del Plata (de acuerdo a un Modelo Digital de Elevación del Terreno), en al cual a cada situación en el plano *x,y* (longitud, latitud) se le asigna un valor *z* de elevación del terreno, representado por una escala de colores. Otra forma típica y muy útil de representar un campo escalar es mediante *isolíneas* o *líneas que unen puntos con igual valor* para la magnitud *z* considerada. 
+La Fig. 3 muestra una representación típica en 2D de un campo escalar, correspondiente a la topografía de Cuenca del Plata (de acuerdo a un Modelo Digital de Elevación del Terreno). En este tipo de repŕesentación a cada situación en el plano *x,y* (longitud, latitud) se le asigna un valor *z* de elevación del terreno, representado por una escala de colores. Otra forma típica y muy útil de representar un campo escalar es mediante *isolíneas* o *líneas que unen puntos con igual valor* para la magnitud *z* considerada (posiblemente hayan utilizado alguna vez isohipsas o curvas de nivel para la determinación de cuencas hidrográficas o direcciónd el flujo superficial). 
 
 <p align="center">
     [[https://github.com/leangior/MAP/blob/main/imgs/CampoEscalar.png]]
 </p>
 
 <p align = "center">
-Fig.3 - Representaciópn típica de un campo escalar mediante un mapa de colores (Modelo DIgital de Elevación del Terreno para Dominio de Cuenca del Plata). Valores de la escala de colores expresados en metros sobre nivel del mar
+Fig.3 - Representación típica de un campo escalar mediante un mapa de colores (Modelo DIgital de Elevación del Terreno para Dominio de Cuenca del Plata). Valores de la escala de colores expresados en metros sobre nivel del mar
   
