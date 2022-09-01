@@ -534,7 +534,7 @@ p(y(x))&=-0.02(x^2-2x+4)+2\\
 \end{align}
 $$
 
-o lo que es lo mismo
+o lo que es lo mismo:
 
 $$\begin{align}
 p(x)&=-0.02(x^2-2x+4)+2
