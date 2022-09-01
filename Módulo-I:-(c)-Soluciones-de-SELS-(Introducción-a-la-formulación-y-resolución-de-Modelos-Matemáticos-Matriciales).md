@@ -373,7 +373,7 @@ $$s=(T_1=65°,T_2=60°,T_3=40°,T_4=35°)$$
 
 Este tipo de aplicación presenta al siguiente forma:
 
-- En primer lugar supóngase que se conocen *n* pares ordenados *(x<sub>1</sub>,y<sub>1</sub>),(x<sub>2</sub>,y<sub>2</sub>),...,(x<sub>n</sub>,y<sub>n</sub>)* de puntos en un sistemas de coordenadas planas. En el ámbito de aplciación, estos puntos refieren a pares de valores de una variable explicativa *x* (e.g. distancia a un punto de referencia sobre una trayectoria, duración o permanencia) y una variable respuesta *y* (e.g. elevación, concentración de una sustancia, densidad de población), por ejemplo obtenidos mediante relevamiento por muestreo. 
+- En primer lugar supóngase que se conocen *n* pares ordenados *(x<sub>1</sub>,y<sub>1</sub>),(x<sub>2</sub>,y<sub>2</sub>),...,(x<sub>n</sub>,y<sub>n</sub>)* de puntos en un sistemas de coordenadas planas. En el **ámbito de aplicación**, estos puntos referirán a pares de valores de una variable explicativa *x* (e.g. distancia a un punto de referencia sobre una trayectoria, duración o permanencia) y una variable respuesta *y* (e.g. elevación, concentración de una sustancia, densidad de población), por ejemplo obtenidos mediante relevamiento por muestreo. 
 
 - No se sabe exactamente cuál es la forma explícita de la función *y=f(x)* o *y(x)* (la estructura matemática que vincula *y* con *x*).
 
