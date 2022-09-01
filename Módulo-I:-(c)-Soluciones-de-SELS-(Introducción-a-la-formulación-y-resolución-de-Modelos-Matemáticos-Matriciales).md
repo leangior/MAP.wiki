@@ -374,8 +374,13 @@ $$s=(T_1=65°,T_2=60°,T_3=40°,T_4=35°)$$
 Este tipo de aplicación presenta al siguiente forma:
 
 - En primer lugar supóngase que se conocen *n* pares ordenados *(x<sub>1</sub>,y<sub>1</sub>),(x<sub>2</sub>,y<sub>2</sub>),...,(x<sub>n</sub>,y<sub>n</sub>)" de puntos en un sistemas de coordenadas planas. En el ámbito de aplciación, estos puntos refieren a pares de valores de una variable explicativa *x* (e.g. distancia a un punto de referencia sobre una trayectoria, duración o permanencia) y una variable respuesta *y* (e.g. elevación, concentración de una sustancia, densidad de población), por ejemplo obtenidos mediante relevamiento por muestreo. 
-- No se sabe exactamente cuál es la forma explícita de la función *y=f(x)*.
-- Se desea saber el valor de *f(x)* para un valor de *x* situado entre los valores mínimos y máximos de *x* en los pares ordenados conocidos (problema de interpolación, si se deseara conocer el valor de *f(x)* para todo valor *x* menor a este mínimo o mayor a este máximo se estaría *extrapolando* y esto no es necesariamente *buena práctica* científica, si bien muchas veces es la única alternativa)  
--  
+
+- No se sabe exactamente cuál es la forma explícita de la función *y=f(x)* o *y(x)* (la estructura matemática que vincula *y* con *x*).
+
+- Se desea saber el valor de *y(x)* para un valor de *x* situado entre los valores mínimos y máximos de los valores *x* observados en los *n* pares ordenados conocidos, pero para el cual no se dipone de par *y* conocido (problema de interpolación, si se deseara conocer el valor de *f(x)* para todo valor *x* menor a este mínimo o mayor a este máximo se estaría *extrapolando* y esto no es necesariamente *buena práctica* científica, si bien muchas veces es la única alternativa)  
+
+- Y, mas aun, se desea evaluar el valor de función *p(y)* conocida, , que pone en relación una magnitud *p* con la variable respuesta *y*, para ese valor de *x*. 
+
+Luego, la solución al problema **consiste en proponer un modelo matemático que permita aproximar** *y(x)* y luego valiéndonos de esto, **evaluar** *p(y(x))* en *x*, *a fin de proveer una estimación* (esto último se deduce por *composición de funciones*, esto es: ya que se establece una relación explícita y(x) y se conoce *p(y)* entonces es posible obtener *p(y(x))* o *p* en función de *x*).     
 
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
