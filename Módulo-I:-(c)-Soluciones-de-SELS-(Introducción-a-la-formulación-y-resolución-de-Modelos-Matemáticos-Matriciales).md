@@ -566,7 +566,7 @@ Fig.3 - Representación típica de un campo escalar mediante un mapa de colores 
 
 - Supóngase que se ha medido la precipitación acumulada mensual en 6 puntos de una región de interés, como se muestra en la Fig. 4. En donde los valores *x,y* corresponden a las coordenadas horizontales (en km) y el valor *z* a la precipitación observada en dicha situación geográfica (en mm).
 
-- A la vez, para definir el dominio de interpolación supóngase que se grafican una serie de triángulos tal cual lo muestra la Fig. 4, construyendo una red de triangular irregular.
+- A la vez, para definir el dominio de interpolación supóngase que se grafican una serie de triángulos tal cual lo muestra la Fig. 4, construyendo una red triangular irregular.
 
 <p align="center">
     [[https://github.com/leangior/MAP/blob/main/imgs/TIN.png]]
