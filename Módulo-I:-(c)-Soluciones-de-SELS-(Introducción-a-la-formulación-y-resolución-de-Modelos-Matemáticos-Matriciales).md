@@ -371,6 +371,8 @@ $$s=(T_1=65°,T_2=60°,T_3=40°,T_4=35°)$$
 
 #### Ejemplo de Aplicación 2. Interpolación Polinomial de una curva *y(x)* para estimar otra magnitud *p(y)*
 
+#### Planteo general 
+
 Este tipo de aplicación presenta al siguiente forma:
 
 - En primer lugar supóngase que se conocen *n* pares ordenados *(x<sub>1</sub>,y<sub>1</sub>),(x<sub>2</sub>,y<sub>2</sub>),...,(x<sub>n</sub>,y<sub>n</sub>)* de puntos en un sistemas de coordenadas planas. En el **ámbito de aplicación**, estos puntos referirán a pares de valores de una variable explicativa *x* (e.g. distancia a un punto de referencia sobre una trayectoria, duración o permanencia) y una variable respuesta *y* (e.g. elevación, concentración de una sustancia, densidad de población), por ejemplo obtenidos mediante relevamiento por muestreo. 
@@ -440,5 +442,30 @@ $$\mathbf{Xa=y}$$
 En donde **a** es el vector de incógnitas del SEL (coeficientes del polinomio de interpolación).
 
 >  En conclusión, para la **resolución del problema** se procede a representar la matriz aumentada **[X|y]** y se la reduce mediante operaciones elementales por fila a la forma escalonada **[C|d]**, de tal forma que es posible determinar el **vector solucion** mediante la igualdad **a=d**, obteniéndose los valores de los coeficientes del polinomio de interpolación *y(x)* que enlaza los pares *(y<sub>i</sub>,y<sub>i</sub>)* con *i=1,2,...,n*. 
+
+#### Formulación de un caso típico (conceptualización)
+
+- Supóngase en una reserva natural se ha realizado un relevamiento topográfico en tres puntos a lo largo de una transecta, como muestra la Fig. 2. En abcisas, los valores *x* representan la distancia al origen de la transecta. En ordenadas, los valores *y* representan la elevación del terreno.
+
+> Luego, se sabe que la elevación para *x=1* [km] es *y=3* [metros], que *x=2* [km] es *y=4* [metros] y *x=3* [km] es *y=7* [metros]. O lo que es lo mismo, se conocen los pares *(1,3),(2,4) y (3,7)*.
+
+- Por otro lado se sabe que la densidad de una especie arbórea, al menos en esta reserva natural, depende linealmente de la elevación, de acuerdo a la relación:
+
+> $$p_(y)=-0.02y+2$$ en donde *p* es la densidad (expresada en individuos/m²) e *y* es la elevación (en metros).
+
+- Finalmente, se desea estimar la densidad de esta especie par un valor *x=1.5* km 
+
+Así, si *n=3*, se sabe que puede ajustarse un polinomio de interpolación de grado 2 (*n-1*). Para esto, primeramente se debe formular el SEL que describe tal situación (verifique)
+
+$$\begin{align}
+ \begin{matrix}
+  a_{2}1&+&a_{1}1&+&a_0&=&3 \\
+  a_{2}4&+&a_{1}2&+&a_0&=&4 \\
+  a_{2}9&+&a_{1}3&+&a_0&=&7 
+  \end{matrix}
+\end{align}$$  
+ 
+
+
 
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
