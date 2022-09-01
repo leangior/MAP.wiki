@@ -381,6 +381,6 @@ Este tipo de aplicación presenta al siguiente forma:
 
 - Y, mas aun, se desea evaluar el valor de función *p(y)* conocida, que pone en relación una magnitud *p* con la variable respuesta *y*, para el valor de *x=x<sub>p</sub>*. 
 
-Luego, la solución al problema **consiste en proponer un modelo matemático que permita aproximar** *y(x)* y luego valiéndonos de esto, **evaluar** *p(y(x<sub>p</sub>))*, *a fin de proveer una estimación* (esto último se deduce por *composición de funciones*, esto es: ya que se establece una relación explícita y(x) y se conoce *p(y)* entonces es posible obtener *p(y(x))* o *p* en función de *x*).     
+> Luego, la solución al problema **consiste en proponer un modelo matemático que permita aproximar** *y(x)* y luego valiéndonos de esto, **evaluar** *p(y(x)* para *x=x<sub>p</sub>)*, a fin de proveer una estimación. Esto último se deduce por *composición de funciones*, ya que se establece una relación explícita *y(x)* y se conoce *p(y)* entonces es posible obtener *p(y(x))* o *p* en función de *x*.     
 
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
