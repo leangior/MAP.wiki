@@ -560,11 +560,11 @@ La Fig. 3 muestra una representación típica en 2D de un campo escalar, corresp
 </p>
 
 <p align = "center">
-Fig.3 - Representación típica de un campo escalar mediante un mapa de colores (Modelo DIgital de Elevación del Terreno para Dominio de Cuenca del Plata). Valores de la escala de colores expresados en metros sobre nivel del mar
+Fig.3 - Representación típica de un campo escalar mediante un mapa de colores (Modelo Digital de Elevación del Terreno para Dominio de Cuenca del Plata). Valores de la escala de colores expresados en metros sobre nivel del mar
 
 #### Planteo del problema (visualización/identificación/conceptualización)
 
-- Supóngase que se ha medido la precipitación acumulada mensual en 6 puntos de una regiónd e interés, como se muestra en la Fig. 4. En donde los valores *x,y* corresponden a las coordenadas en el plano y el valor *z* a la precipitación observada en dicha situación geográfica.
+- Supóngase que se ha medido la precipitación acumulada mensual en 6 puntos de una región de interés, como se muestra en la Fig. 4. En donde los valores *x,y* corresponden a las coordenadas horizontales (en km) y el valor *z* a la precipitación observada en dicha situación geográfica (en mm).
 
 - A la vez, para definir el dominio de interpolación supóngase que se grafican una serie de triángulos tal cual lo muestra la Fig. 4, construyendo una red de triangular irregular.
 
@@ -666,3 +666,12 @@ Por lo que la ecuación del plano que incluye a estos 3 puntos será:
 $$\begin{align}
 -10x-20y+330=z
 \\end{align}$$
+
+Reemplazando por los valores *x=3.5* e *y=4* se obtiene la solución:
+
+$$\begin{align}
+-10*3.5-20*4+330&=z \\
+z&=215
+\\end{align}$$ 
+
+> Así, finalmente se puede adirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(3.5,4)* será igual a 215 mm.
