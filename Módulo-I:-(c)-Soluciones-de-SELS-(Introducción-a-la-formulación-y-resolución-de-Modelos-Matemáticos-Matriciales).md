@@ -562,9 +562,9 @@ La Fig. 3 muestra una representación típica en 2D de un campo escalar, corresp
 <p align = "center">
 Fig.3 - Representación típica de un campo escalar mediante un mapa de colores (Modelo DIgital de Elevación del Terreno para Dominio de Cuenca del Plata). Valores de la escala de colores expresados en metros sobre nivel del mar
 
-#### PLanteo del problema (visualización/identificación/conceptualización)
+#### Planteo del problema (visualización/identificación/conceptualización)
 
-- Supóngase que se ha medido la precipitación acumulada mensual en 6 puntos como se muestra en la Fig. 4, en donce los valores *x,y* corresponden a las coordenadas en el plano y el valor *z* a la precipitación observada en dicha situación geográfica.
+- Supóngase que se ha medido la precipitación acumulada mensual en 6 puntos de una regiónd e interés, como se muestra en la Fig. 4. En donde los valores *x,y* corresponden a las coordenadas en el plano y el valor *z* a la precipitación observada en dicha situación geográfica.
 
 - A la vez, para definir el dominio de interpolación supóngase que se grafican una serie de triángulos tal cual lo muestra la Fig. 4, construyendo una red de triangular irregular.
 
@@ -575,17 +575,19 @@ Fig.3 - Representación típica de un campo escalar mediante un mapa de colores 
 <p align = "center">
 Fig.4 - Puntos de medición (nodos) y valores obtenidos para la precipitación mensual (en mm). En azul se han trazado distintos triángulos para delimitar subdominios de interpolación
 
-- Ahora suponga que se desea estimar la temperatura para un punto cualquiera de coordenadas *x,y* que se sitúe dentro de alguno de estos triángulos, utilizando un método de interpolación lineal (de manera tal que el modelo adoptado para la interpolación sea un SEL)
+- Ahora suponga que se desea estimar la precipitación mensual para un punto cualquiera de coordenadas *x,y* que se sitúe dentro de alguno de estos triángulos, utilizando un método de interpolación lineal (de manera tal que el modelo adoptado para la interpolación sea un SEL)
 
-Pues bien, en principio se recuerda que toda ecuación de un plano tiene la forma:
+Pues bien, en principio se puede recordar que toda ecuación de un plano tiene la forma:
 
 $$\begin{align}
 a_2 x+a_1 y+a_0=z
 \end{align}$$  
 
-Así, se verá que es posible desarrollar un método de interpolación linear basado en la ecuación de un plano definido por 3 puntos: las aristas de cada triángulo (piense que en todo caso cada triángulo tendrá una inclinación igual a la del plano definido por estos 3 puntos). En efecto, este método implica hallar los coeficientes de la ecuación del plano definido por cada conjutno de 3 puntos, que definen cada triángulo. Cada triángulo será un subdominio de interpolación espacial con su ecuaciónd e plano correspondiente.  
+en consecuencia, la ecuación del plano es una ecuación lineal (i.e. combinación lineal, algo que ya se vio en la página *a* de este módulo, en esta wiki).
 
-En consecuencia, considere los tres puntos que definen cada triángulo. Así sean (x<sub>i</sub>,y<sub>i</sub>,z<sub>i</sub>), con el subíndice *i=1,2,3*, los datos que se poseen para cada punto en el espacio, esto es cada arista del triángulo con coordenadas planas *x<sub>i</sub>,y<sub>i</sub>* y con valor de precipitación *z<sub>i</sub>*. A continuación podrá visualizarse que para cada uno de estos triángulos puede formularse el siguiente SEL de 3x3:
+Así, se verá que es posible desarrollar un método de interpolación lineal basado en la ecuación de un plano definido por 3 puntos: las aristas de cada triángulo (visualice que en todo caso cada triángulo tendrá una inclinación igual a la del plano definido por estos 3 puntos, siendo esta la base de la interpolación lineal que se pretende desarrollar). En efecto, este método implica hallar los coeficientes de la ecuación del plano definido por cada conjunto de 3 puntos, que definen cada triángulo. Cada triángulo será un subdominio de interpolación espacial con su ecuaciónd e plano correspondiente.  
+
+Ahora bien, considere los tres puntos que definen cada triángulo. Asuma que (x<sub>i</sub>,y<sub>i</sub>,z<sub>i</sub>) son los datos que se poseen para cada punto en el espacio que conforma cada triángulo, con subíndice *i=1,2,3*. Esto es, para cada arista del triángulo con coordenadas planas *x<sub>i</sub>,y<sub>i</sub>* y con valor de precipitación *z<sub>i</sub>*. A continuación podrá visualizarse que para cada uno de estos triángulos puede formularse el siguiente SEL de 3x3:
 
 $$\begin{align}
  \begin{matrix}
@@ -615,15 +617,15 @@ z_{3}
 \end{bmatrix}
 \end{align}$$
 
-en notación simplificada será,
+que en notación simplificada será,
 
 $$\begin{align}
 \mathbf{Xa=z}
 \end{align}$$
 
-en donde el vector de incógnitas está constituído por los coeficientes del plano, los términos independientes por los valores *z* y la matriz *X* estará compuesta por filas con las coordenadas *x,y* y una tercera columna de valor 1 para todos sus elementos. 
+en donde el vector de incógnitas **a** está constituído por los coeficientes de la ecuación del plano que incluye a estos 3 puntos, los términos independientes serán los valores *z* de los mismos y la matriz **X** estará compuesta por filas cuyos dos primeros elementos sean las coordenadas *x,y* de cada arista y el tercero asume siempre el valor 1. 
 
-Por tanto, como ya se mostró, se procederá a formular la matriz aumentada que denominaremos **[X|z]**:
+Luego, como ya se mostró, se procederá a formular la matriz aumentada que denominaremos **[X|z]**:
 
 $$\begin{align}
 \begin{bmatrix}
@@ -658,3 +660,9 @@ $$\begin{align}
 0 & 0 & 1 &|& 330
 \end{bmatrix}
 \end{align}$$ 
+
+Por lo que la ecuación del plano que incluye a estos 3 puntos será:
+
+$$\begin{align}
+-10x-20y+330=z
+\\end{align}$$
