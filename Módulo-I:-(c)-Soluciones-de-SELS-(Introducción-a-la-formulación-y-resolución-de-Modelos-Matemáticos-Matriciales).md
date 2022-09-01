@@ -585,9 +585,9 @@ a_2 x+a_1 y+a_0=z
 
 en consecuencia, la ecuación del plano es una ecuación lineal (i.e. combinación lineal, algo que ya se vio en la página *a* de este módulo, en esta wiki).
 
-Así, se verá que es posible desarrollar un método de interpolación lineal basado en la ecuación de un plano definido por 3 puntos: las aristas de cada triángulo (visualice que en todo caso cada triángulo tendrá una inclinación igual a la del plano definido por estos 3 puntos, siendo esta la base de la interpolación lineal que se pretende desarrollar). En efecto, este método implica hallar los coeficientes de la ecuación del plano definido por cada conjunto de 3 puntos, que definen cada triángulo. Cada triángulo será un subdominio de interpolación espacial con su ecuaciónd e plano correspondiente.  
+Así, se verá que es posible **desarrollar un método de interpolación lineal basado en la ecuación de un plano definido por 3 puntos**: las aristas de cada triángulo (visualice que en todo caso cada triángulo tendrá una inclinación igual a la del plano definido por estos 3 puntos, siendo esta la base de la interpolación lineal que se pretende desarrollar). En efecto, este método implica **hallar los coeficientes de la ecuación del plano definido por cada conjunto de 3 puntos**, que definen cada triángulo. **En suma, cada triángulo será un subdominio de interpolación espacial con su ecuación de plano correspondiente y los coeficientes este último estarán definidos por un SEL de 3x3**.  
 
-Ahora bien, considere los tres puntos que definen cada triángulo. Asuma que (x<sub>i</sub>,y<sub>i</sub>,z<sub>i</sub>) son los datos que se poseen para cada punto en el espacio que conforma cada triángulo, con subíndice *i=1,2,3*. Esto es, para cada arista del triángulo con coordenadas planas *x<sub>i</sub>,y<sub>i</sub>* y con valor de precipitación *z<sub>i</sub>*. A continuación podrá visualizarse que para cada uno de estos triángulos puede formularse el siguiente SEL de 3x3:
+Esto es, considere los tres puntos que definen cada triángulo. Asuma que (x<sub>i</sub>,y<sub>i</sub>,z<sub>i</sub>) son los datos que se poseen para cada punto en el espacio que conforma cada triángulo, con subíndice *i=1,2,3*. Esto es, para cada arista del triángulo con coordenadas planas *x<sub>i</sub>,y<sub>i</sub>* y con valor de precipitación *z<sub>i</sub>*. A continuación podrá visualizarse que para cada uno de estos triángulos puede formularse el siguiente SEL de 3x3:
 
 $$\begin{align}
  \begin{matrix}
@@ -675,4 +675,4 @@ de manera tal que
 
 $$z=225$$ 
 
-> Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(3.5,4)* será igual a 225 mm.
+> Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(2.5,4)* será igual a 225 mm.
