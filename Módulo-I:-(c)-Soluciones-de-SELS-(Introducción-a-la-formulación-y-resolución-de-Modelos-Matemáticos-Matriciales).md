@@ -549,3 +549,4 @@ $$p(x)=-0.02*y(x)+2=-0.02(1.5^2-2*1.5+4)+2=-0.02*3.25+2=1.935$$
   
 #### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
 
+Se entiende por campo escalar a toda distribución espacial de una magnitud escalar (un número), asociando un valor a cada punto del espacio (esto es una aplicación de $R^2 \to R$, en donde para cada par $x,y$ definido dentro de un dominio espacial se obtiene una valor $z$ asociado). Ejemplos de campo escalar son la topografía del terreno, la temperatura y la precipitación (durante el desarrollo de un evento que cubra todo el dominio espacial considerado). 
