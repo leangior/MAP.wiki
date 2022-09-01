@@ -615,8 +615,15 @@ z_{3}
 \end{bmatrix}
 \end{align}$$
 
+en notación simplificada será,
 
-en donde el vector de incógnitas está constituído por los coeficientes del plano. Por tanto, se procederá a formular la matriz aumentada que denominaremos **[X|z]**:
+$$\begin{align}
+\mathbf{Xa=z}
+\end{align}$$
+
+en donde el vector de incógnitas está constituído por los coeficientes del plano, los términos independientes por los valores *z* y la matriz *X* estará compuesta por filas con las coordenadas *x,y* y una tercera columna de valor 1 para todos sus elementos. 
+
+Por tanto, como ya se mostró, se procederá a formular la matriz aumentada que denominaremos **[X|z]**:
 
 $$\begin{align}
 \begin{bmatrix}
@@ -627,3 +634,27 @@ x_3 & y_3 & 1 &|& z_3
 \end{align}$$ 
 
 para reducirla por operaciones elementales por fila a su forma escalonada **[C|d]**, de manera tal que el vector solución será **a=d**, tal como se vio para el caso de interpolación polinomial.
+
+#### Resolución (operación)
+
+Supóngase que se desea estimar la precipitación mensual de acuerdo a los datos de la Fig. 4 y utilizando el método propuesto para un punto situado en *(x,y)=(3.5,4)*. Pues bien, en principio se advierte que esta localización queda dentro del triángulo definido por los nodos 1,4 y 2. 
+
+Por tanto, se procede a elaborar el SEL de 3x3 con la información provista para estos nodos y se obtiene la siguiente matriz aumentada **[X|z]** (verifique):
+
+$$\begin{align}
+\begin{bmatrix}
+3 & 5 & 1 &|& 200 \\
+2 & 4 & 1 &|& 230\\
+3 & 3 & 1 &|& 240
+\end{bmatrix}
+\end{align}$$ 
+
+Operando de acuerdo a los principios previamente señalados se obtiene la forma escalonada reducida por filas **[C|d]**:
+
+$$\begin{align}
+\begin{bmatrix}
+1 & 0 & 0 &|& -10 \\
+0 & 1 & 0 &|& -20 \\
+0 & 0 & 1 &|& 330
+\end{bmatrix}
+\end{align}$$ 
