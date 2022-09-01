@@ -383,7 +383,7 @@ Este tipo de aplicación presenta al siguiente forma:
 
 - Y, mas aun, se desea evaluar el valor de función *p(y)* conocida, que pone en relación una magnitud *p* con la variable respuesta *y*, para el valor de *x=x<sub>p</sub>*. 
 
-> Luego, una **solución propuesta** para este tipo de problema **consiste en elaborar un modelo matemático que permita aproximar** *y(x)*. Así posteriormente se puede **evaluar** *p(y(x))* para *x=x<sub>p</sub>*, **a fin de proveer una estimación**. Esto último se deduce por *composición de funciones*, ya que se establece una relación explícita *y(x)* y se conoce explícitamente *p(y)*, entonces es posible obtener *p(y(x))* o *p* en función de *x*. 
+> Luego, una **solución propuesta** para este tipo de problema **consiste en elaborar un modelo matemático que permita aproximar** *y(x)*. Así posteriormente se puede **evaluar** *p(y(x))* para *x=x<sub>p</sub>*, **a fin de proveer una estimación**. Esto último se deduce por *composición de funciones*, ya que se establece una relación explícita *y(x)* y además se conoce explícitamente *p(y)*, entonces es posible obtener mediante *p(y(x))=p(x)*, *p* en función de *x*. 
 
 En efecto, *la llave* del problema es la determinación de una forma explícita *y(x)* que *ajuste* a los pares ordenados *(x<sub>1</sub>,y<sub>1</sub>),(x<sub>2</sub>,y<sub>2</sub>),...,(x<sub>n</sub>,y<sub>n</sub>)*. Para esto existen distintos métodos (estadísticos, deteminísticos). Aquí se desarrollará un método determinístico que se apoya en el hecho que dados estos *n-1* puntos **existe un y sólo un polinomio de grado n que enlaza estos n-1 puntos observados en el plano**. Como este polinomio se utilizará para interpolación lo denominaremos **polinomio de interpolación**.
 
@@ -393,7 +393,7 @@ $$y(x)=a_{n-1}x^{n_1}+a_{n-2}x^{n-2}+...+a_1x+a_0$$
 
 > En el tipo de problema que se enfrenta **se conocen los pares** *(x<sub>i</sub>,y<sub>i</sub>)* para *i=1,2,...,n*. Luego, las **incógnitas** son los **coeficientes del polinomio de interpolación** *a<sub>n-1</sub>,a<sub>n-2</sub>,...,a<sub>1</sub>,a<sub>0</sub>*.
 
-Veremos que si se conocen *n* pares ordenados *(x,y)*, es posible desarrollar el siguiente sistemas de ecuaciones (verifique):   
+En consecuencia, si se conocen *n* pares ordenados *(x,y)* es posible desarrollar el siguiente sistemas de ecuaciones (verifique):   
 
 $$\begin{align}
  \begin{matrix}
@@ -523,12 +523,15 @@ por composición de funciones, se obtiene:
 
 $$\begin{align}
 p(y)&=-0.02y(x)+2 \\
-p(y(x))&=-0.02(x^2-2x+4)+2=p(x)\\
-p(x)&=-0.02(x^2-2x+4)+2
+p(y(x))&=-0.02(x^2-2x+4)+2\\
 \end{align}
 $$
 
-En consecuencia, se evalúa *p(x)* para *x=1.5* km, obteniéndose 
+o lo que es lo mismo
+
+$$p(x)&=-0.02(x^2-2x+4)+2$$
+
+En consecuencia, se evalúa *p(x)* para *x=1.5* km, obteniéndose: 
 
 $$p(x)=-0.02*y(x)+2=-0.02(1.5^2-2*1.5+4)+2=-0.02*3.25+2=1.935$$
 
