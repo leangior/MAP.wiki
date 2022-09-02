@@ -649,35 +649,35 @@ $$\begin{align}
 \begin{bmatrix}
 3 & 5 & 1 &|& 200 \\
 2 & 4 & 1 &|& 230\\
-3 & 3 & 1 &|& 240
+3 & 3 & 1 &|& 245
 \end{bmatrix}
 \end{align}$$ 
 
-Operando de acuerdo a los principios previamente señalados se obtiene la forma escalonada reducida por filas **[C|d]**:
+Operando de acuerdo a los principios previamente señalados se obtiene la forma escalonada reducida por filas **[C|d]** (verifique):
 
 $$\begin{align}
 \begin{bmatrix}
-1 & 0 & 0 &|& -10 \\
-0 & 1 & 0 &|& -20 \\
-0 & 0 & 1 &|& 330
+1 & 0 & 0 &|& \dfrac{5}{2} \\
+0 & 1 & 0 &|& -\dfrac{25}{2}\\
+0 & 0 & 1 &|& 275
 \end{bmatrix}
 \end{align}$$ 
 
 Por lo que la ecuación del plano que incluye a estos 3 puntos será:
 
 $$\begin{align}
--10x-20y+330=z
+\dfrac{5}{2}x-\dfrac{25}{2}y+275=z
 \\end{align}$$
 
-Reemplazando por los valores *x=2.5* e *y=4*, se obtiene la solución:
+Reemplazando por los valores *x=2.5* e *y=4* en la ecuación precedente (con mínimas manipulaciones algebraicas), se obtiene la solución:
 
-$$-10 * 2.5-20 *4+330=z$$
+$$z=\dfrac{25}{4}-50+275$$
 
 de manera tal que
 
-$$z=225$$ 
+$$z=231.25$$ 
 
-> Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(2.5,4)* será igual a 225 mm.
+> Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(2.5,4)* será igual a 231.25 mm (esto de manera exacta, si bien en sentido práctico es exagerada la resolución)
 
 #### Consideraciones de implementación (aplicaciones prácticas reales)   
 
