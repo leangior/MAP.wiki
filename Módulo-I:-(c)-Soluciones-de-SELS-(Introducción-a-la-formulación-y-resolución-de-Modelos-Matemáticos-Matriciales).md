@@ -666,7 +666,7 @@ $$\begin{align}
 Por lo que la ecuación del plano que incluye a estos 3 puntos será:
 
 $$\begin{align}
-\dfrac{5}{2}x-\dfrac{25}{2}y+275=z
+-\dfrac{15}{2}x-\dfrac{45}{2}y+335=z
 \\end{align}$$
 
 Reemplazando por los valores *x=2.5* e *y=4* en la ecuación precedente (con mínimas manipulaciones algebraicas), se obtiene la solución:
@@ -677,7 +677,7 @@ de manera tal que
 
 $$z=226+\dfrac{1}{4}$$ 
 
-> Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(2.5,4)* será igual a 226 + $\frac{1}{4}$ mm (esto de manera exacta, si bien en sentido práctico es exagerada la resolución)
+> Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(2.5,4)* será igual a 226 + $\frac{1}{4}$ mm.
 
 #### Consideraciones de implementación (aplicaciones prácticas reales)   
 
