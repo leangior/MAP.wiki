@@ -95,3 +95,48 @@ Asimismo, se introduce la potenciación por 0, mediante:
 $$\mathbf{A^0=I_n}$$
 
 > La potenciación es una operación con importante aplicación para la resolución de problemas de sistemas dinámicos. En efecto, la operación de estos sistemas involucra el uso de transformaciones lineales (Kolman, cap. 1.5) mediante el producto entre matrices de transición y el valor de un vector de estados ([ver aquí](https://github.com/leangior/MAP/blob/main/docs/ResumenSistemasDinamicos.pdf)).También modelos como las **cadenas de Markov** se definen mediante esta operación.
+
+##### Forma escalonada reducida por filas
+
+Supóngase que luego de realizar operaciones elementales siguiendo reglas semejantes a las del método de eliminación, y partiendo de una matriz aumentada de un sistema lineal **[A|b]** con todos sus elementos distintos de 0, se hubiera llegado a una forma **[C|d]**:
+
+$$\begin{align*}
+    \mathbf{[c|d]}=
+        \begin{bmatrix}
+        1 & 0 & 0 & 2 &|& 4 \\
+        0 & 1 & 0 & -1 &|& -5\\
+        0 & 0 & 1 & 3 &|& 6    
+    \end{bmatrix}
+\end{align*}$$
+
+para la cual es relativamente sencillo determinar la solución, a partir de las ecuaciones correspondientes:
+
+$$\begin{matrix}
+    x_1&+&0&+&0&+&2x_4&=&4 \\
+    0&+&x_2&+&0&-&x_4&=&-5 \\
+    0&+&0&+&x_3&+&3x_4&=&6 
+\end{matrix}$$
+
+> Sol: $s=(\dfrac{2x_3}{3},-1(3+\dfrac{x_3}{3}),x_3,2-\dfrac{x_3}{3})$
+
+La simpleza de la matriz aumentada **[C|d]** se debe a que se presenta en **forma escalonada reducida por filas**- Una matriz se encuentra en esta forma si cumple con las siguientes propiedades:
+
+- Todas las filas que están compuesta por 0 ocupan la parte inferior.
+
+- La primera entrada distinta de 0, de izquierda a derecha, adquiere valor 1 y se denomina **uno principal**. 
+
+- Para toda fila que presenta valores distintos a 0, el **uno principal** se encuentra a la derecha y bajo de los unos principales de las filas precedentes. 
+
+- Toda entrada situada en la misma columna que un **uno principal** y que no sea esta, vale 0.
+
+Para **reducir** la matriz aumentada **[A|b]** a su **forma escalonada** **[C|d]** se realizarán el mismo tipo de **operaciones por fila** a las que se realizaban entre ecuaciones cuando se aplicaba el método de eliminación. En efeto, pude advertirse que *el método de eliminación sólo afecta a los coeficientes y los términos independientes, no así a las incógnitas*. Luego, la matriz aumentada y la realización de operaciones por filas constituye, sobre todo, una economía de notación y encuadra el cómputo, facilitando su sistematizadión. 
+
+Las operaciones por fila que pueden realizarse sobre un amatriz aumentada, se apoyan en los principios de proporcionalidad y aditividad y son análogas a las operaciones con ecuaciones que pueden realizarse en un SEL:
+
+- (a) Intercambiar filas.
+
+- (b) Multipicar todos los elementos de una fila por un valor real *k* distinto de cero.
+
+- (c) Sumarle a una fila el producto escalar entre otra fila y un valor real *k* distinto de 0.
+
+A continuación, se desarrollarán ejemplos de aplicación de Sistemas de Ecuaciones Lineales y Matrices para la formulación y resolución de modelos matemáticos estáticos y dinámicos. En dicha sección se esbozará el desarrollo de una metodología de reducción que facilita aun más el cómputo de la matriz aumentada **[C|d]**, a partir de la formulación de **[A|b]** y siguiendo estos principios de cálculo.
