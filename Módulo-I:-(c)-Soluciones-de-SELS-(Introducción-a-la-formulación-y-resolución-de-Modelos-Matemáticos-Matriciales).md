@@ -94,4 +94,4 @@ Asimismo, se introduce la potenciación por 0, mediante:
 
 $$\mathbf{A^0=I_n}$$
 
-> La potenciación es una operación con importante aplicación para la resolución de problemas de sistemas dinámicos. En efecto, la operación de estos sistemas involucra el uso de transformaciones lineales mediante el producto entre matrices de transición y el valor de un vector de estados ([ver aquí](https://github.com/leangior/MAP/blob/main/docs/ResumenSistemasDinamicos.pdf)).
+> La potenciación es una operación con importante aplicación para la resolución de problemas de sistemas dinámicos. En efecto, la operación de estos sistemas involucra el uso de transformaciones lineales (Kolman, cap. 1.5) mediante el producto entre matrices de transición y el valor de un vector de estados ([ver aquí](https://github.com/leangior/MAP/blob/main/docs/ResumenSistemasDinamicos.pdf)).También modelos como las **cadenas de Markov** se definen mediante esta operación.
