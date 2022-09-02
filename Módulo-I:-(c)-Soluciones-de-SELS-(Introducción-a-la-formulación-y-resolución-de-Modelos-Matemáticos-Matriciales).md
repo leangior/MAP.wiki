@@ -562,7 +562,7 @@ La Fig. 3 muestra una representación típica en 2D de un campo escalar, corresp
 <p align = "center">
 Fig.3 - Representación típica de un campo escalar mediante un mapa de colores (Modelo Digital de Elevación del Terreno para Dominio de Cuenca del Plata). Valores de la escala de colores expresados en metros sobre nivel del mar
 
-#### Planteo del problema (visualización/identificación/conceptualización)
+#### (a) Planteo del problema (visualización/identificación/conceptualización)
 
 - Supóngase que se ha medido la precipitación acumulada mensual en 6 puntos de una región de interés, como se muestra en la Fig. 4. En donde los valores *x,y* corresponden a las coordenadas horizontales (en km) y el valor *z* a la precipitación observada en dicha situación geográfica (en mm).
 
