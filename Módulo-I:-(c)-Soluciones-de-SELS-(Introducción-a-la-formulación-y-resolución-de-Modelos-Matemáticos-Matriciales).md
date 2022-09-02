@@ -690,6 +690,8 @@ Asimismo, es sabido que la precipitación mensual por lo general varía a lo lar
 
 Supongamos que para una situación específica se requieren *K* insumos de un tipo específico por cada producto elaborado. Luego si se elaboran *P* productos es casi evidente que el cómputo de total de insumos se realiza sobre la base del siguiente razonamiento:  
 
-> K Insumos / Producto elaborado x P productos elaborados = KxP Insumos utilizados 
+> K insumos / producto elaborado x P productos elaborados = KxP insumos totales (utilizados) 
 
+En relaciones de producción fabril o agropecuaria, para las cuales se conozca las cantidades de insumos necesarios por producto, está claro que la linealidad se sostiene. Por otro lado, en relaciones ecológicas este modelo lineal tiene validez en situaciones que puedan obviarse los términos de interacción entre recursos y usuarios (y sus efectos sobre la dinámica poblacional), de tal manera que pueda sostenerse la hipótesis de linealidad. 
 
+Por ejemplo, resulta evidente que si cada unidad de pizza requiere 1/2 kg de harina y 300 cc de agua y se disponen de 1 kg y 600 cc de agua, se obtendrán 2 pizzas. Así mismo, si cada individuo de 1 especie herbívora requiere de *N* kg/mes de la planta A y *M* kilogramos/mes de la planta B para subsistir durante un mes, es evidente que *K* individuos necesitarán *KN* kg/mes de la planta A y *KM* kilogramos/mes de la planta B. En estas dos situaciones se sostiene la relación de escalamiento, luego puede sostenerse la linealidad. 
