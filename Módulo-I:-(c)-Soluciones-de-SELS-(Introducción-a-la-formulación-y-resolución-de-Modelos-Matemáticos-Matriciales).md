@@ -199,7 +199,7 @@ $$\begin{align*}
 
 >Esta última propiedad de los sistemas compatibles y determinados puede explotarse mediante el uso de planillas de cálculo y lenguajes de programación de scripting, ya que la mayoría presentan bibliotecas de cómputo que incluyen la función *matriz inversa* ([ver aquí](https://support.google.com/docs/answer/3094253?hl=es-419)) y del *producto entre matrices* ([ver aquí](https://support.google.com/docs/answer/3094292?hl=es-419&ref_topic=3105706)), de modo tal que aun si el SEL es de dimensiones considerables podrá resolverse mediante 2 operaciones combinadas.
 
-### Formulación y resolución de Modelos Lineales
+### Formulación y Resolución de Modelos Lineales
 
 En esta sección veremos como aplicar principios de identificación, formulación y resolución de sistemas de ecuaciones lineales (Modelos Lineales). En primer lugar se desarrollarán ejemplos de aplicación utilizados para  caracterizar una situación específica en tiempo o espacio y a fin de estimar o interpolar alguna magnitud de interés (modelos estáticos). 
 
