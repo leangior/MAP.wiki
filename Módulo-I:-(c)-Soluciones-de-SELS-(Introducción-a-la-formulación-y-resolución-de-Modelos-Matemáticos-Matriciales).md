@@ -27,6 +27,8 @@
 
     * Ejemplos: Simular la propagación del vuelco de una sustancia contaminante entre 2 puntos situados en una red de drenaje o simular el tránsito de hidrogramas
 
+### Elementos de Álgebra de Matrices para la Resolución de SELs. Pasos procedimentales 
+
 ####  Matriz Identidad
 
 Se sabe que en el conjunto de números reales el número 1 presenta una propiedad particular: el producto entre cualquier número *k* y el número 1 será siempre *k* (o sea *k.1=k*). Esto es, la **propiedad de equivalencia**. 
