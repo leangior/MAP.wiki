@@ -797,4 +797,4 @@ a_{m1} & a_{m2} & . & . & . & a_{mn} &|& b_{m1}
 \end{bmatrix}
 \end{align}$$
 
-Constituida por la matriz de relaciones insumos/recurscos por producto/agente (por sitio/situación temporal/condición) y el *m*-vector columna en donde se especifica el stock total disponible para cada insumo/recurso. Nuevamente, la estrategia consiste en redudcir a **[A|b]** por operaciones elementales por fila a su forma escalonada **[C|d]**. Para el caso que el **sistema sea compatible y determinado**, se sabrá que **x=d**. 
+Constituida por la matriz de relaciones insumos/recursos por producto/agente (por sitio/situación temporal/condición) y el *m*-vector columna en donde se especifica el stock total disponible para cada insumo/recurso (en pocas palabras, los datos disponibles). Nuevamente, la estrategia consiste en redudcir a **[A|b]** por operaciones elementales por fila a su forma escalonada **[C|d]**. Para el caso que el **sistema sea compatible y determinado**, se sabrá que **x=d**. 
