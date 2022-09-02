@@ -685,7 +685,7 @@ En el ejemplo precedente se calculó la precipitación mensual para un punto sit
 
 Asimismo, es sabido que la precipitación mensual por lo general varía a lo largo del año, por lo que es un atributo dinámico (también concentraciones de contaminantes, la humedad del suelo, el almacenamiento subterráneo de agua, entre varios). Luego, para atributos dinámicos el proceso deberá repetirse si se desea interpolar series temporales *z(t)* para situaciones geográficas específicas *x,y*, actualizando los coeficientes conforme varíen los valores *z(t)* en los nodos considerados. Para atributos estáticos, como la elevación topográfica (si bien varía lo hace escalas temporales menos apreciables), el cómputo de los coeficientes de cada plano de interpolación para cada subdominio definido se realiza una sola vez, ya que para cada situación geográfica *x,y* (incluida en el dominio de interpolación), el valor *z* puede considerarse constante. Para esto existe software que permite fácilmente codificar y resolver los distintos SELs correspondientes a cada subdominio de interpolación, en todo caso debiendo definirse la situación geográfica de cada nodo (*x,y*) y el valor de campo escalar asociado (*z*), que constituyen la información de entrada al análisis. 
 
-#### Ejemplo de Aplicación 4. Modelos Lineales en relaciones insumos-productos
+### Ejemplo de Aplicación 4. Modelos Lineales en relaciones insumos-productos
 
 
 Supongamos que para una situación específica se requieren *K* insumos de un tipo específico por cada producto elaborado. Luego si se elaboran *P* productos es casi evidente que el cómputo de total de insumos se realiza sobre la base del siguiente razonamiento:  
