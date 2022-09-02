@@ -81,3 +81,17 @@ $$\begin{align*}
         0 & 0 & 0 & 0 & 1 
     \end{bmatrix}
 \end{align*}$$
+
+> La matriz identidad presenta una utilidad clave para la resolución de SELs compatibles y determinados, como veremos más adelante cuando se introduzca la noción de matriz aumentada de un SEL y la forma escalonada reducida por filas.
+
+####  Potenciación
+
+Suponga que **A** es una matriz cuadrada (*nxn*), luego si *p* es un entero positivo, se define a la potenciación de forma análoga a la operación para los números reales:
+
+$$\mathbf{A^p=A.A.A....A} \\; (p \\; veces)$$
+
+Asimismo, se introduce la potenciación por 0, mediante:
+
+$$\mathbf{A^0=I_n}$$
+
+> La potenciación es una operación con importante aplicación para la resolución de problemas de sistemas dinámicos. En efecto, la operación de estos sistemas involucra el uso de transformaciones lineales mediante el producto entre matrices de transición y el valor de un vector de estados ([ver aquí](https://github.com/leangior/MAP/blob/main/docs/ResumenSistemasDinamicos.pdf)).
