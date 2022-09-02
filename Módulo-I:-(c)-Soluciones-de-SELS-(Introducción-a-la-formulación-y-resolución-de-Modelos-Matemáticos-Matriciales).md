@@ -213,6 +213,19 @@ La **táctica seleccionada** consiste en presentar la formulación y resolución
 - **Operación y Resolución**
     - Consiste en **formular la represenatción matricial del SEL**, **elaborar la matriz ampliada** y proceder a **obtener la forma escalonada reducida por filas** para **hallar el conjunto solución** del SEL. 
 
-### Modelos Estáticos
+#### Modelos Estáticos (Ejemplos de Aplicación)
 
 #### Ejemplo 1. Distribución de Temperatura y Regla del Promedio
+
+#### Identificación/Visualización/Conceptualziación
+
+Supóngase que se dispone una placa, la cual se encuentra aislada por arriba y por debajo y con temperatura constante en cada uno de sus bordes, de acuerdo a como se muestra en la Fig. 1. Ahora suponga que se desea **estimar la temperatura en 4 puntos equiespaciados**, mediante el uso de un Modelo Lineal. Ahí, **la incógnita**. 
+
+Para esto, en primer lugar, se decide adoptar como la **regla del promedio** de los 4 vecinos más próximos (asignar a ) criterio de interpolación, ya que el cómputo está constituído por una ecuación lineal (i.e. combinación lineal). Ahí, **el método que impone linealidad** en la estimación.
+
+
+[[https://github.com/leangior/MAP/blob/main/imgs/placa.png]]
+
+<p align = "center">
+Fig.1 - Condiciones observadas para la formulación del Modelo Lineal. Se sabe que la placa mantiene los bordes a temperatura constante, sin intercambio de calor por debajo y por arriba y se desea estimar **T<sub>i</sub>** con **i=1,2,3,4**, utilizando la regla del promedio de los 4 vecinos más próximos
+</p>
