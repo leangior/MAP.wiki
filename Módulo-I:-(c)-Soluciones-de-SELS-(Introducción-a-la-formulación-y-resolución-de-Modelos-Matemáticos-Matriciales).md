@@ -139,4 +139,58 @@ Las operaciones por fila que pueden realizarse sobre un amatriz aumentada, se ap
 
 - (c) **Sumarle a una fila el producto escalar entre otra fila y un valor real *k* distinto de 0**.
 
-A continuación, se desarrollarán ejemplos de aplicación de Sistemas de Ecuaciones Lineales y Matrices para la formulación y resolución de modelos matemáticos estáticos y dinámicos. En dicha sección se esbozará el desarrollo de una metodología de reducción que facilita aun más el cómputo de la matriz aumentada **[C|d]**, a partir de la formulación de **[A|b]** y siguiendo estos principios de cálculo.
+Los distintos pasos para la resolución del un SEL mediante este método serán:
+
+- Formulación del SEL como producto de matrices **Ax=b**.
+
+- Formulación de la matriz aumentada **[A|b]**.
+
+- Operar por filas hasta obtener la forma escalonada reducida por filas **[C|d]**.
+
+- Reemplazar la matriz de coeficientes **A** por **C** y el vector de términos independientes **b** por **d**, re-elaborar el SEL y la solución por sustitución de incógnitas. 
+
+Más adelante, se desarrollan ejemplos de aplicación de Sistemas de Ecuaciones Lineales y Matrices para la formulación y resolución de modelos matemáticos estáticos y dinámicos. En dicha se podrá apreciar en el primer ejemplo el desarrollo de un procedimiento de reducción que facilita aun más el cómputo de la matriz aumentada **[C|d]**, a partir de la formulación de **[A|b]** y siguiendo estos principios de cálculo, la cual es conocida como reducción de Gauss-Jordan. 
+
+##### Sistemas Compatibles y Determinados
+
+Ahora suponga que **Ax=b** representa un **sistema compatible y deteminado** de dimensiones *nxn* (*n* ecueciones linealmente independientes y *n* incógnitas). En este caso puede demostrarse que en su **forma escalonada reducida** por filas **[C|d]**, la s(sub)matriz **C** cumplirá con la siguiente propiedad:
+
+$$\mathbf{C=I_n}$$
+
+además, como se sabe que ambas matrices son equivalentes por fila y **C** cumple con esta propiedad, desarrollando esto en conjunto será:
+
+$$\begin{align*}
+\mathbf{Ax}=\mathbf{b} \approx
+\mathbf{Cx}=&\mathbf{d} \\
+\mathbf{C}=&\mathbf{I_n}
+\end{align*}$$
+
+lo que conduce a:
+
+$$\begin{align*}
+\mathbf{Cx}=&\mathbf{d} \\
+\mathbf{I_nx}=&\mathbf{x} \\
+\end{align*}$$
+
+que permite finalmente establecer la igualdad:
+
+$$\begin{align*}
+    \mathbf{x}=&\mathbf{d}
+\end{align*}$$
+
+Esto es, para este caso el **vector de términos independientes** *d* (colmuna *n+1*) de la matriz aumentada **[C|d]**, **será la solución del sistema**.
+
+##### Inversa de Una Matriz y Resolución de SELs compatibles (*nxn*)
+
+Sea **A** una matriz cuadrada de dimensiones de **nxn**. Se denomina Inversa de la Matriz **A** a la matriz **A<sup>-1** que satisface la propiedad:
+
+$$\mathbf{A^{-1}A=AA^{-1}=I_n}$$
+
+Luego, puede advertirse que si **Ax=b** es un SEL de **nxn**, puede operarse aplicando el **producto de la matriz inversa a ambos términos**, obteniéndose **la solución de sistema**:
+
+$$\begin{align*}
+\mathbf{Ax}&=\mathbf{b} \\
+\mathbf{A^{-1}Ax}&=\mathbf{A^{-1}b} \\
+\mathbf{I_n x}&=\mathbf{A^{-1}b} \\
+\mathbf{x}&=\mathbf{A^{-1}b}
+\end{align*}$$
