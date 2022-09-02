@@ -443,7 +443,7 @@ En donde **a** es el vector de incógnitas del SEL (coeficientes del polinomio d
 
 >  En conclusión, para la **resolución del problema** se procede a representar la matriz aumentada **[X|y]** y se la reduce mediante operaciones elementales por fila a la forma escalonada **[C|d]**, de tal forma que es posible determinar el **vector solucion** mediante la igualdad **a=d**, obteniéndose los valores de los coeficientes del polinomio de interpolación *y(x)* que enlaza los pares *(y<sub>i</sub>,y<sub>i</sub>)* con *i=1,2,...,n*. 
 
-#### (a) Procedimiento en un caso típico (identificación/conceptualización)
+##### (a) Procedimiento en un caso típico (identificación/conceptualización)
 
 - Supóngase en una reserva natural se ha realizado un relevamiento topográfico en tres puntos a lo largo de una transecta, como muestra la Fig. 2. En abcisas, los valores *x* representan la distancia al origen de la transecta. En ordenadas, los valores *y* representan la elevación del terreno.
 
@@ -506,7 +506,7 @@ $$\begin{align}
 
 la cual debe reducirse por filas a la forma escalonada **[C|d]** a fin de obtener el vector solución para el valor de incógnitas (coeficienets del polinomio). Luego, concociendo la estructura específica de *y(x)* se reemplaza la misma se obtiene *p(y)=p((y(x)))* (reemplazando *y* por *y(x)* en la expresión *p(y)*) y se evalúa el resultado para *x=1.5* km.
 
-#### (b) Resolución (operación)
+##### (b) Resolución (operación)
 
 Puede operarse siguiendo la táctica del ejemplo anterior (eliminando los elementos por debajo y por encima de la diagonal principal de **X** por operaciones elementales por fila), de tal forma se obtiene en una serie reducida de pasos la matriz **[C|d]** (verifique):
 
@@ -549,6 +549,8 @@ $$p(x)=-0.02*y(x)+2=-0.02(1.5^2-2*1.5+4)+2=-0.02*3.25+2=1.935$$
   
 ### Ejemplo de Aplicación 3. Interpolación Lineal de un campo escalar utilizando la ecuación del plano
 
+#### Generalidades
+
 Se entiende por **campo escalar** a *toda distribución espacial de una magnitud escalar (un número), asociando un valor a cada punto del espacio*. Esto es una aplicación de $R^2 \to R$, en donde para cada par *x,y* definido dentro de un dominio espacial en el plano, se obtiene una valor *z* de *elevación* asociado. 
 
 Ejemplos de campo escalar son la topografía del terreno, la temperatura, la precipitación (específicamente durante el desarrollo de un evento que cubra todo el dominio espacial considerado si se quiere garantizar la hipótesis de continuidad) o la densidad de población. Por regla general, todo campo escalar es continuo en el dominio espacial para el cual se define. Luego, *la técnica que se desarrollará sólo es aplicable si la variable que pretende interpolarse puede definirse de manera continua en el dominio espacial que se considere*. 
@@ -562,7 +564,7 @@ La Fig. 3 muestra una representación típica en 2D de un campo escalar, corresp
 <p align = "center">
 Fig.3 - Representación típica de un campo escalar mediante un mapa de colores (Modelo Digital de Elevación del Terreno para Dominio de Cuenca del Plata). Valores de la escala de colores expresados en metros sobre nivel del mar
 
-#### (a) Planteo del problema (visualización/identificación/conceptualización)
+##### (a) Planteo del problema (visualización/identificación/conceptualización)
 
 - Supóngase que se ha medido la precipitación acumulada mensual en 6 puntos de una región de interés, como se muestra en la Fig. 4. En donde los valores *x,y* corresponden a las coordenadas horizontales (en km) y el valor *z* a la precipitación observada en dicha situación geográfica (en mm).
 
@@ -637,7 +639,7 @@ x_3 & y_3 & 1 &|& z_3
 
 para reducirla por operaciones elementales por fila a su forma escalonada **[C|d]**, de manera tal que el vector solución será **a=d**, tal como se vio para el caso de interpolación polinomial.
 
-#### Resolución (operación)
+##### (b) Resolución (operación)
 
 Supóngase que se desea estimar la precipitación mensual de acuerdo a los datos de la Fig. 4 y utilizando el método propuesto para un punto situado en *(x,y)=(2.5,4)*. Pues bien, en principio se advierte que esta localización queda dentro del triángulo definido por los nodos 1,4 y 2. 
 
@@ -687,7 +689,6 @@ Asimismo, es sabido que la precipitación mensual por lo general varía a lo lar
 
 ### Ejemplo de Aplicación 4. Modelos Lineales en relaciones Insumos(Recursos)-Productos(Agentes)
 
-
 Supongamos que para una situación específica se requieren *K* insumos de un tipo específico por cada producto elaborado. Luego si se elaboran *P* productos es casi evidente que el cómputo del total de los insumos necesarios se realiza sobre la base del siguiente razonamiento:  
 
 > **K insumos / producto elaborado x P productos elaborados = KxP insumos totales (utilizados)** 
@@ -695,15 +696,14 @@ Supongamos que para una situación específica se requieren *K* insumos de un ti
 
 sin duda alguna, **una relación lineal**.
 
-#### Planteo general
-
 En relaciones de producción fabril o agropecuaria, para las cuales se conozcan las cantidades de insumos necesarios por producto, está claro que la linealidad se sostiene ([ver ejemplo inicial](https://github.com/leangior/MAP/wiki/M%C3%B3dulo-I:-(a)-Sistemas-de-Ecuaciones-Lineales#ejemplo-2-estimaci%C3%B3n-de-stock-disponible-de-recursos-en-funci%C3%B3n-del-rendimiento-espec%C3%ADfico-y-el-stock-disponible-de-insumos-para-la-producci%C3%B3n)). Por otro lado, en relaciones ecológicas este modelo lineal tiene validez en situaciones que puedan obviarse los efectos de interacción entre recursos y agentes o bien represente una situación de régimen de equilibrio, de tal manera que pueda sostenerse la hipótesis de linealidad (situaciones para las que se acepten las propiedades de proporcionalidad y aditividad). 
 
 Por ejemplo, resulta evidente que si cada unidad de pizza requiere 1/2 kg de harina y 300 cc de agua y se disponen de 1 kg y 600 cc de agua, se obtendrán 2 pizzas. Asímismo, si cada individuo de 1 especie herbívora requiere de *N* kg/mes de la planta A y *M* kilogramos/mes de la planta B para subsistir durante un mes, es evidente que *K* individuos necesitarán *KN* kg/mes de la planta A y *KM* kilogramos/mes de la planta B. En estas dos situaciones se sostiene la relación de escalamiento, luego puede sostenerse la linealidad.
 
-Ahora, supongamos que **se conoce la relación de cantidad de insumos/producto o recursos/agente para un conjunto de sitios en el espacio, para algunas o varias situaciones en el tiempo o para distintas condiciones necesarias que se deben cumplir en un sitio específico y además se sabe cuál es la cantidad total disponible de cada insumo**. Luego, procedamos a elaborar un **modelo lineal sobre la base de este postulado y que vincule esta información con el total de productos/agentes elaborados o presentes en cada sitio/situación temporal o bajo las distintas condiciones necesarias establecidas**. En principio, **esta última información será la incógnita**.
+##### Planteo del problema y dominio de aplicación (identificación/visualización/conceptualización)
 
-#### Identificación/Visualización/Conceptualización
+
+Ahora, supongamos que **se conoce la relación de cantidad de insumos/producto o recursos/agente para un conjunto de sitios en el espacio, para algunas o varias situaciones en el tiempo o para distintas condiciones necesarias que se deben cumplir en un sitio específico y además se sabe cuál es la cantidad total disponible de cada insumo**. Luego, procedamos a elaborar un **modelo lineal sobre la base de este postulado y que vincule esta información con el total de productos/agentes elaborados o presentes en cada sitio/situación temporal o bajo las distintas condiciones necesarias establecidas**. En principio, **esta última información será la incógnita**.
 
 Por empezar, si se conoce la primer relación en distintos sitios/situaciones temporales/condiciones, esta información bien podría organizarse o resumirse en una **matriz de insumos/producto o recursos/agente** de dimensiones *mxn* (*m* tipos de insumos/productos o recursos/agente x *n* sitios/situaciones temporales/condiciones):
 
@@ -780,5 +780,3 @@ b_{m1}
 En el cual la **matriz de coeficientes** **A** es la **matriz de insumos/recursos necesarios** por producto/agente en cada sitio/situación temporal/condición y el **vector b de términos independientes** está constituido por las **cantidades totales disponibles de cada insumo o recurso**. Asimismo, **x** es el vector de incógnitas, de modo tal que **la solución del sistema estará constituida por todas las combinaciones posibles de cantidades producidas o agentes presentes en cada sitio/situación temporal/condición que puedan satisfacer las relaciones lineales del sistema, esto es que determinen un consumo total de cada insumo/recurso exactamente igual al observado**. 
 
 > Consecuentemente, en caso que *m=n* y los vectores fila sean linealmente independientes, el SEL será **compatible y determinado** con una **única solución: la cantidad de productos o agentes presentes en cada sitio/situación temporal/condición que dadas las relaciones insumos/recursos por producto/agente exhiban un consumo total de cada insumo/recurso exactamente igual al observado**. 
-
-#
