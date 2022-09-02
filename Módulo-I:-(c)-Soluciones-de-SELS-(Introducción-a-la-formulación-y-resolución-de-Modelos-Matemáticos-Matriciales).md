@@ -369,7 +369,7 @@ $$\begin{bmatrix}
 
 $$s=(T_1=65°,T_2=60°,T_3=40°,T_4=35°)$$
 
-#### Ejemplo de Aplicación 2. Interpolación Polinomial de una curva *y(x)* para estimar otra magnitud *p(y)*
+### Ejemplo de Aplicación 2. Interpolación Polinomial de una curva *y(x)* para estimar otra magnitud *p(y)*
 
 #### Planteo general 
 
@@ -547,7 +547,7 @@ $$p(x)=-0.02*y(x)+2=-0.02(1.5^2-2*1.5+4)+2=-0.02*3.25+2=1.935$$
 >**Así, finalmente puede afimarse que la densidad de la especie arbórea a una distancia de 1.5 km del inicio de la transecta se estima en 1.935 individuos/m²**.
 
   
-#### Ejemplo de Aplicación 3. Interpolación lineal de un campo escalar utilizando la ecuación del plano
+### Ejemplo de Aplicación 3. Interpolación Lineal de un campo escalar utilizando la ecuación del plano
 
 Se entiende por **campo escalar** a *toda distribución espacial de una magnitud escalar (un número), asociando un valor a cada punto del espacio*. Esto es una aplicación de $R^2 \to R$, en donde para cada par *x,y* definido dentro de un dominio espacial en el plano, se obtiene una valor *z* de *elevación* asociado. 
 
@@ -685,7 +685,7 @@ En el ejemplo precedente se calculó la precipitación mensual para un punto sit
 
 Asimismo, es sabido que la precipitación mensual por lo general varía a lo largo del año, por lo que es un atributo dinámico (también concentraciones de contaminantes, la humedad del suelo, el almacenamiento subterráneo de agua, entre varios). Luego, para atributos dinámicos el proceso deberá repetirse si se desea interpolar series temporales *z(t)* para situaciones geográficas específicas *x,y*, actualizando los coeficientes conforme varíen los valores *z(t)* en los nodos considerados (que también pueden variar! pues las redes de medición no son necesariamente permanentes...). Para atributos estáticos, como la elevación topográfica (si bien varía lo hace escalas temporales menos apreciables), el cómputo de los coeficientes de cada plano de interpolación para cada subdominio definido se realiza una sola vez, ya que para cada situación geográfica *x,y* (incluida en el dominio de interpolación), el valor *z* puede considerarse constante. Para esto existe software que permite fácilmente codificar y resolver los distintos SELs correspondientes a cada subdominio de interpolación, en todo caso debiendo definirse la situación geográfica de cada nodo (*x,y*) y el valor de campo escalar asociado (*z*), que constituyen la información de entrada al análisis. 
 
-### Ejemplo de Aplicación 4. Modelos Lineales en relaciones insumos(recursos)-productos(agentes)
+### Ejemplo de Aplicación 4. Modelos Lineales en relaciones Insumos(Recursos)-Productos(Agentes)
 
 
 Supongamos que para una situación específica se requieren *K* insumos de un tipo específico por cada producto elaborado. Luego si se elaboran *P* productos es casi evidente que el cómputo del total de los insumos necesarios se realiza sobre la base del siguiente razonamiento:  
@@ -693,7 +693,7 @@ Supongamos que para una situación específica se requieren *K* insumos de un ti
 > **K insumos / producto elaborado x P productos elaborados = KxP insumos totales (utilizados)** 
 
 
-sin duda alguna, una relación lineal.
+sin duda alguna, **una relación lineal**.
 
 #### Planteo general
 
@@ -701,4 +701,76 @@ En relaciones de producción fabril o agropecuaria, para las cuales se conozcan 
 
 Por ejemplo, resulta evidente que si cada unidad de pizza requiere 1/2 kg de harina y 300 cc de agua y se disponen de 1 kg y 600 cc de agua, se obtendrán 2 pizzas. Asímismo, si cada individuo de 1 especie herbívora requiere de *N* kg/mes de la planta A y *M* kilogramos/mes de la planta B para subsistir durante un mes, es evidente que *K* individuos necesitarán *KN* kg/mes de la planta A y *KM* kilogramos/mes de la planta B. En estas dos situaciones se sostiene la relación de escalamiento, luego puede sostenerse la linealidad.
 
-Ahora, **supongamos que se conoce la relación de cantidad de insumos/producto o recursos/agente y además se sabe cuál es la cantidad de insumos disponibles para un conjunto de sitios en el espacio o situaciones en el tiempo**.   
+Ahora, supongamos que **se conoce la relación de cantidad de insumos/producto o recursos/agente para un conjunto de sitios en el espacio, para algunas o varias situaciones en el tiempo o para distintas condiciones necesarias que se deben cumplir en un sitio específico y además se sabe cuál es la cantidad total disponible de cada insumo**. Luego, procedamos a elaborar un **modelo lineal sobre la base de este postulado y que vincule esta información con el total de productos/agentes elaborados o presentes en cada sitio/situación temporal o bajo las distintas condiciones necesarias establecidas**. En principio, **esta última información será la incógnita**.
+
+En principio, si se conoce la primer relación en distintos sitios/situaciones temporales/condiciones, esta información bien podría organizarse o resumirse en una matriz de insumos/producto o recursos/agente de dimensiones *mxn* (*m* tipos de insumos/productos o recursos/agente x *n* sitios/situaciones temporales/condiciones):
+
+$$\begin{align}
+\begin{bmatrix}
+\mathbf{A}=
+a_{11} & a_{12} & . & . & . & a_{1n} \\
+a_{21} & a_{22} & . & . & . & a_{2n} \\
+a_{31} & a_{32} & . & . & . & a_{3n} \\
+. & . & . & . & . & . \\
+. & . & . & . & . & . \\
+. & . & . & . & . & . \\
+a_{m1} & a_{m2} & . & . & . & a_{mn} 
+\end{bmatrix}
+\end{align}$$  
+
+en donde *a<sub>ij</sub>*, con *i=1,2,...,m* y *j=1,2,...,n* es la relación insumos/producto o recursos/agente para el *i*-ésimo insumo/recurso y para el *j*-ésimo sitio (situación temporal o condición necesaria). Asimismo, la información sobre los insumos/recursos disponibles bien se puede organizar en un *m*-vector:
+
+$$\begin{align}
+\mathbf{b}=
+\begin{bmatrix}
+b_{11} \\
+b_{21} \\
+. \\
+. \\
+. \\
+b_{m1} 
+\end{bmatrix}
+\end{align}$$
+
+en donde *b<sub>i1</sub>*, con *i=1,2,...,m*, se corresponde con la cantidad total disponible del i-ésimo insumo/recurso. Finalmente, si llamamos **x** al *n*-vector que contiene la cantidad total de productos elaborados/agentes presentes en cada sitio/situación temporal/condición:  
+
+$$\begin{align}
+\mathbf{x}=
+\begin{bmatrix}
+x_{11} \\
+x_{21} \\
+. \\
+. \\
+. \\
+x_{n1} 
+\end{bmatrix}
+\end{align}$$
+
+en donde *x<sub>i1</sub>*, con *i=1,2,...,n*, se corresponde con el total de productos/agentes elaborados o presentes. Dado que esta es nuestra incógnita inicial, bien puede apreciarse que combinando estos elementos se obtiene el modelo lineal:
+
+$$\begin{align}
+\begin{bmatrix}
+a_{11} & a_{12} & . & . & . & a_{1n} \\
+a_{21} & a_{22} & . & . & . & a_{2n} \\
+a_{31} & a_{32} & . & . & . & a_{3n} \\
+. & . & . & . & . & . \\
+. & . & . & . & . & . \\
+. & . & . & . & . & . \\
+a_{m1} & a_{m2} & . & . & . & a_{mn} 
+\end{bmatrix}
+\begin{bmatrix}
+x_{11} \\
+x_{21} \\
+. \\
+. \\
+. \\
+x_{n1} 
+\end{bmatrix}=\begin{bmatrix}
+b_{11} \\
+b_{21} \\
+. \\
+. \\
+. \\
+b_{m1} 
+\end{bmatrix}
+\end{align}$$
