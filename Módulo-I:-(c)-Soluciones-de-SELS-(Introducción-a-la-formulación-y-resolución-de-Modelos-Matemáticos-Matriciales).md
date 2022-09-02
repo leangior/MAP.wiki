@@ -452,7 +452,7 @@ En donde **a** es el vector de incógnitas del SEL (coeficientes del polinomio d
 </p>
 
 <p align = "center">
-Fig.2 - Pares de distancia y elevación, relevados sobre la transecta. Nótese el dominio de interpolación, definido para la variable x en el intervalo [1,3] (valores mínimos y máximos de distancia en los pares disponibles, a fines de visualización las recats perpendicualres están ligeramente corridas). Asimismo se grafica en rojo el polinomio de interpolación y(x) de grado 2 que enlaza a los 3 puntos y para el cual pretenden obtenerse los valores de los coeficientes
+Fig.2 - Pares de distancia y elevación, relevados sobre la transecta. Nótese el dominio de interpolación, definido para la variable x en el intervalo [1,3] (valores mínimos y máximos de distancia en los pares disponibles, a fines de visualización las rectas perpendiculares están ligeramente corridas). Asimismo se grafica en rojo el polinomio de interpolación y(x) de grado 2 que enlaza a los 3 puntos y para el cual pretenden obtenerse los valores de los coeficientes
 
 > Luego, se sabe que la elevación para *x=1* [km] es *y=3* [metros], que *x=2* [km] es *y=4* [metros] y *x=3* [km] es *y=7* [metros]. O lo que es lo mismo, se conocen los pares *(1,3),(2,4) y (3,7)*.
 
@@ -676,3 +676,7 @@ de manera tal que
 $$z=225$$ 
 
 > Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(2.5,4)* será igual a 225 mm.
+
+> En este ejemplo se calculó la precipitación mensual para un punto situado en un subdominio de interpolación específico (i.e. el triángulo conformado por los nodos 1,4 y 2 de la Fig. 4). Si se deseara computar el valor de precipitación para otra situación geográfica que correspondiera a otro subdominio, habría que repetir el procedimiento considerando los datos *x,y,z* observados en los nodos (aristas) que lo definen.
+
+> Asimismo, es sabido que la precipitación mensual por lo general varía a lo largo del año. Luego, para atributos dinámicos el proceso deberá repetirse si se desea interpolar series temporales *z(t)* para situaciones geográficas específicas *x,y*, actualizando los coeficientes conforme varíen los valores *z(t)* en los nodos considerados. Para atributos estáticos, como la elevación topográfica (si bien varía lo hace escalas temporales menos apreciables), el cómputo de los coeficientes de cada plano de interpolación para cada subdominio definido se realiza una sola vez, ya que para cada situación geográfica *x,y* (incluida en el dominio de interpolación), el valor *z* puede considerarse constante.  
