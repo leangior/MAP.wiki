@@ -135,8 +135,8 @@ Las operaciones por fila que pueden realizarse sobre un amatriz aumentada, se ap
 
 - (a) **Intercambiar filas** .
 
-- (b) **Multiplicar todos los elementos de una fila por un valor real *k* distinto de cero **.
+- (b) **Multiplicar todos los elementos de una fila por un valor real *k* distinto de 0**.
 
-- (c) **Sumarle a una fila el producto escalar entre otra fila y un valor real *k* distinto de 0 **.
+- (c) **Sumarle a una fila el producto escalar entre otra fila y un valor real *k* distinto de 0**.
 
 A continuación, se desarrollarán ejemplos de aplicación de Sistemas de Ecuaciones Lineales y Matrices para la formulación y resolución de modelos matemáticos estáticos y dinámicos. En dicha sección se esbozará el desarrollo de una metodología de reducción que facilita aun más el cómputo de la matriz aumentada **[C|d]**, a partir de la formulación de **[A|b]** y siguiendo estos principios de cálculo.
