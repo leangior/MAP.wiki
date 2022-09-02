@@ -657,9 +657,9 @@ Operando de acuerdo a los principios previamente señalados se obtiene la forma 
 
 $$\begin{align}
 \begin{bmatrix}
-1 & 0 & 0 &|& \dfrac{5}{2} \\
-0 & 1 & 0 &|& -\dfrac{25}{2}\\
-0 & 0 & 1 &|& 275
+1 & 0 & 0 &|& -\dfrac{15}{2} \\
+0 & 1 & 0 &|& -\dfrac{45}{2}\\
+0 & 0 & 1 &|& 335
 \end{bmatrix}
 \end{align}$$ 
 
@@ -671,13 +671,13 @@ $$\begin{align}
 
 Reemplazando por los valores *x=2.5* e *y=4* en la ecuación precedente (con mínimas manipulaciones algebraicas), se obtiene la solución:
 
-$$z=\dfrac{25}{4}-50+275$$
+$$z=-\dfrac{75}{4}-90+335$$
 
 de manera tal que
 
-$$z=231.25$$ 
+$$z=226+\dfrac{1}{4}$$ 
 
-> Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(2.5,4)* será igual a 231.25 mm (esto de manera exacta, si bien en sentido práctico es exagerada la resolución)
+> Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(2.5,4)* será igual a 226 + $\frac{1}{4}$ mm (esto de manera exacta, si bien en sentido práctico es exagerada la resolución)
 
 #### Consideraciones de implementación (aplicaciones prácticas reales)   
 
