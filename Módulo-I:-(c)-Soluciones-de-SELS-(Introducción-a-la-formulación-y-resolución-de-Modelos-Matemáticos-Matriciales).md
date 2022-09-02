@@ -596,7 +596,7 @@ Así, se verá que es posible **desarrollar un método de interpolación lineal 
 <p align = "center">
 Fig.5 - Dados 3 puntos en el espacio 3D, con coordenadas $x_i,y_i,z_i$ conocidas, es posible determinar la ecuación del único plano que los contiene a todos. Asimismo, queda claro que 3 puntos definen un triángulo sobre una superficie 2D. De ahí, que la inclinación del triángulo sea igual a la del plano que contiene a estos puntos
 
-Esto es, considere los tres puntos que definen un triángulo. Asuma que (x<sub>i</sub>,y<sub>i</sub>,z<sub>i</sub>) son los datos que se poseen para cada punto en el espacio que conforman un triángulo, con subíndice *i=1,2,3* (Fig. 5). Esto es, para cada arista de un triángulo con coordenadas planas *x<sub>i</sub>,y<sub>i</sub>* (con *i=1,2,3*) y con valor de precipitación *z<sub>i</sub>* (con *i=1,2,3*). A continuación podrá visualizarse que para cada uno de estos triángulos puede formularse el siguiente SEL de 3x3, siguiendo estos principios:
+Esto es, considere los 3 puntos que definen un triángulo. Asuma que (x<sub>i</sub>,y<sub>i</sub>,z<sub>i</sub>) son los datos que se poseen para cada punto en el espacio que conforman un triángulo, con subíndice *i=1,2,3* (Fig. 5). Esto es, para cada arista de un triángulo con coordenadas planas *x<sub>i</sub>,y<sub>i</sub>* (con *i=1,2,3*) y con valor de precipitación *z<sub>i</sub>* (con *i=1,2,3*). A continuación podrá visualizarse que para cada uno de estos triángulos puede formularse el siguiente SEL de 3x3, siguiendo estos principios:
 
 $$\begin{align}
  \begin{matrix}
