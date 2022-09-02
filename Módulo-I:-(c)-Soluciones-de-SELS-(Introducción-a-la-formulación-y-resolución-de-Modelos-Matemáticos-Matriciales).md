@@ -55,3 +55,29 @@ $$
 $$
 
 la propiedad de equivalencia. 
+
+Así, por ejemplo para *n=1,2,5* las matrices identidades respectivas serían: 
+
+$$\begin{align*}
+    \mathbf{I_2}=
+    \begin{bmatrix}
+        1 & 0 \\
+        0 & 1 
+    \end{bmatrix}
+    \\;
+    \mathbf{I_3}=
+    \begin{bmatrix}
+        1 & 0 & 0  \\
+        0 & 1 & 0  \\
+        0 & 0 & .
+    \end{bmatrix}
+    \\;
+    \mathbf{I_5}=
+    \begin{bmatrix}
+        1 & 0 & 0 & 0 & 0  \\
+        0 & 1 & 0 & 0 & 0  \\
+        0 & 0 & 1 & 0 & .  \\
+        0 & 0 & 0 & 1 & 0  \\
+        0 & 0 & 0 & 0 & 1 
+    \end{bmatrix}
+\end{align*}$$
