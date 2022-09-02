@@ -375,7 +375,7 @@ $$s=(T_1=65°,T_2=60°,T_3=40°,T_4=35°)$$
 
 Este tipo de aplicación presenta al siguiente forma:
 
-- En primer lugar supóngase que se conocen *n* pares ordenados *(x<sub>1</sub>,y<sub>1</sub>),(x<sub>2</sub>,y<sub>2</sub>),...,(x<sub>n</sub>,y<sub>n</sub>)* de puntos en un sistemas de coordenadas planas. En el **ámbito de aplicación**, estos puntos referirán a pares de valores de una variable explicativa *x* (e.g. distancia a un punto de referencia sobre una trayectoria, duración o permanencia) y una variable respuesta *y* (e.g. elevación, concentración de una sustancia, densidad de población), por ejemplo obtenidos mediante relevamiento por muestreo. 
+- En primer lugar supóngase que se conocen *n* pares ordenados *(x<sub>1</sub>,y<sub>1</sub>),(x<sub>2</sub>,y<sub>2</sub>),...,(x<sub>n</sub>,y<sub>n</sub>)* de puntos en un sistemas de coordenadas planas. En el **ámbito de aplicación**, estos puntos referirán a pares de valores de una variable explicativa *x* (e.g. distancia a un punto de referencia sobre una trayectoria, duración o permanencia) y una variable respuesta *y* (e.g. elevación del terreno, concentración de una sustancia, densidad de población), por ejemplo obtenidos mediante relevamiento por muestreo. 
 
 - No se sabe exactamente cuál es la forma explícita de la función *y(x)* (la función matemática que vincula *y* con *x*).
 
@@ -551,7 +551,7 @@ $$p(x)=-0.02*y(x)+2=-0.02(1.5^2-2*1.5+4)+2=-0.02*3.25+2=1.935$$
 
 #### Generalidades
 
-Se entiende por **campo escalar** a *toda distribución espacial de una magnitud escalar (un número), asociando un valor a cada punto del espacio*. Esto es una aplicación de $R^2 \to R$, en donde para cada par *x,y* definido dentro de un dominio espacial en el plano, se obtiene una valor *z* de *elevación* asociado. 
+Se entiende por **campo escalar** a *toda distribución espacial de una magnitud escalar (un número), asociando un valor a cada punto del espacio*. Esto es una aplicación de $R^2 \to R$, en donde para cada par *x,y* definido dentro de un dominio espacial en el plano, se obtiene una valor *z*, una *cota* asociada. 
 
 Ejemplos de campo escalar son la topografía del terreno, la temperatura, la precipitación (específicamente durante el desarrollo de un evento que cubra todo el dominio espacial considerado si se quiere garantizar la hipótesis de continuidad) o la densidad de población. Por regla general, todo campo escalar es continuo en el dominio espacial para el cual se define. Luego, *la técnica que se desarrollará sólo es aplicable si la variable que pretende interpolarse puede definirse de manera continua en el dominio espacial que se considere*. 
 
