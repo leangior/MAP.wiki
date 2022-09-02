@@ -677,7 +677,7 @@ de manera tal que
 
 $$z=226+\dfrac{1}{4}$$ 
 
-> Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(2.5,4)* será igual a 226 + $\frac{1}{4}$ mm.
+> Así, finalmente se puede afirmar que el valor estimado de precipitación mensual mediante este método para el punto con coordenadas horizontales *(2.5,4)* será igual a 226.25 mm.
 
 #### Consideraciones de implementación (aplicaciones prácticas reales)   
 
