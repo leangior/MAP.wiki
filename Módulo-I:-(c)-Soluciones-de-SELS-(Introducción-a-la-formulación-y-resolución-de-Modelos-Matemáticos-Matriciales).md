@@ -146,7 +146,7 @@ $$\begin{align}
 
 > 
 
->Sol: Es un sistema compatible e indeterminado con $\mathbf{s}=\begin{bmatrix}\dfrac{2x_3}{3},-1(3+\dfrac{x_3}{3}),x_3,2-\dfrac{x_3}{3})\end{bmatrix}$ [verifique]
+>Sol: Es un sistema compatible e indeterminado con $s=(\\dfrac{2x_3}{3},-1(3+\dfrac{x_3}{3}),x_3,2-\dfrac{x_3}{3})$ [verifique]
 
 Luego, se podría intuir que la manipulación de la matriz aumentada mediante un conjunto de reglas simples (brindadas por los principios de linealidad) podría permitirnos obtener formas simples como la precedente, de manera tal que puedan deducirse fácilmente las soluciones y más aun si el sistema es compatible y determinado. 
 
@@ -685,13 +685,20 @@ En el ejemplo precedente se calculó la precipitación mensual para un punto sit
 
 Asimismo, es sabido que la precipitación mensual por lo general varía a lo largo del año, por lo que es un atributo dinámico (también concentraciones de contaminantes, la humedad del suelo, el almacenamiento subterráneo de agua, entre varios). Luego, para atributos dinámicos el proceso deberá repetirse si se desea interpolar series temporales *z(t)* para situaciones geográficas específicas *x,y*, actualizando los coeficientes conforme varíen los valores *z(t)* en los nodos considerados (que también pueden variar! pues las redes de medición no son necesariamente permanentes...). Para atributos estáticos, como la elevación topográfica (si bien varía lo hace escalas temporales menos apreciables), el cómputo de los coeficientes de cada plano de interpolación para cada subdominio definido se realiza una sola vez, ya que para cada situación geográfica *x,y* (incluida en el dominio de interpolación), el valor *z* puede considerarse constante. Para esto existe software que permite fácilmente codificar y resolver los distintos SELs correspondientes a cada subdominio de interpolación, en todo caso debiendo definirse la situación geográfica de cada nodo (*x,y*) y el valor de campo escalar asociado (*z*), que constituyen la información de entrada al análisis. 
 
-### Ejemplo de Aplicación 4. Modelos Lineales en relaciones insumos-productos
+### Ejemplo de Aplicación 4. Modelos Lineales en relaciones insumos(recursos)-productos(agentes)
 
 
-Supongamos que para una situación específica se requieren *K* insumos de un tipo específico por cada producto elaborado. Luego si se elaboran *P* productos es casi evidente que el cómputo de total de insumos se realiza sobre la base del siguiente razonamiento:  
+Supongamos que para una situación específica se requieren *K* insumos de un tipo específico por cada producto elaborado. Luego si se elaboran *P* productos es casi evidente que el cómputo del total de los insumos necesarios se realiza sobre la base del siguiente razonamiento:  
 
-> K insumos / producto elaborado x P productos elaborados = KxP insumos totales (utilizados) 
+> **K insumos / producto elaborado x P productos elaborados = KxP insumos totales (utilizados)** 
 
-En relaciones de producción fabril o agropecuaria, para las cuales se conozca las cantidades de insumos necesarios por producto, está claro que la linealidad se sostiene. Por otro lado, en relaciones ecológicas este modelo lineal tiene validez en situaciones que puedan obviarse los términos de interacción entre recursos y usuarios (y sus efectos sobre la dinámica poblacional), de tal manera que pueda sostenerse la hipótesis de linealidad. 
 
-Por ejemplo, resulta evidente que si cada unidad de pizza requiere 1/2 kg de harina y 300 cc de agua y se disponen de 1 kg y 600 cc de agua, se obtendrán 2 pizzas. Así mismo, si cada individuo de 1 especie herbívora requiere de *N* kg/mes de la planta A y *M* kilogramos/mes de la planta B para subsistir durante un mes, es evidente que *K* individuos necesitarán *KN* kg/mes de la planta A y *KM* kilogramos/mes de la planta B. En estas dos situaciones se sostiene la relación de escalamiento, luego puede sostenerse la linealidad. 
+sin duda alguna, una relación lineal.
+
+#### Planteo general
+
+En relaciones de producción fabril o agropecuaria, para las cuales se conozcan las cantidades de insumos necesarios por producto, está claro que la linealidad se sostiene ([ver ejemplo inicial](https://github.com/leangior/MAP/wiki/M%C3%B3dulo-I:-(a)-Sistemas-de-Ecuaciones-Lineales#ejemplo-2-estimaci%C3%B3n-de-stock-disponible-de-recursos-en-funci%C3%B3n-del-rendimiento-espec%C3%ADfico-y-el-stock-disponible-de-insumos-para-la-producci%C3%B3n)). Por otro lado, en relaciones ecológicas este modelo lineal tiene validez en situaciones que puedan obviarse los efectos de interacción entre recursos y agentes o bien represente una situación de régimen de equilibrio, de tal manera que pueda sostenerse la hipótesis de linealidad (situaciones para las que se acepten las propiedades de proporcionalidad y aditividad). 
+
+Por ejemplo, resulta evidente que si cada unidad de pizza requiere 1/2 kg de harina y 300 cc de agua y se disponen de 1 kg y 600 cc de agua, se obtendrán 2 pizzas. Asímismo, si cada individuo de 1 especie herbívora requiere de *N* kg/mes de la planta A y *M* kilogramos/mes de la planta B para subsistir durante un mes, es evidente que *K* individuos necesitarán *KN* kg/mes de la planta A y *KM* kilogramos/mes de la planta B. En estas dos situaciones se sostiene la relación de escalamiento, luego puede sostenerse la linealidad.
+
+Ahora, **supongamos que se conoce la relación de cantidad de insumos/producto o recursos/agente y además se sabe cuál es la cantidad de insumos disponibles para un conjunto de sitios en el espacio o situaciones en el tiempo**.   
