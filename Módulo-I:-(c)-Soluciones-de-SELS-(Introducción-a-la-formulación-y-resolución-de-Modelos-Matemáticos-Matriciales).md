@@ -221,7 +221,7 @@ La **táctica seleccionada** consiste en presentar la formulación y resolución
 
 Supóngase que se dispone una placa, la cual se encuentra aislada por arriba y por debajo y con temperatura constante en cada uno de sus bordes, de acuerdo a como se muestra en la Fig. 1. Ahora suponga que se desea **estimar la temperatura en 4 puntos equiespaciados**, mediante el uso de un Modelo Lineal. Ahí, **la incógnita**. 
 
-Para esto, en primer lugar, se decide adoptar como la **regla del promedio** de los 4 vecinos más próximos (asignar a ) criterio de interpolación, ya que el cómputo está constituído por una ecuación lineal (i.e. combinación lineal). Ahí, **el método que impone linealidad** en la estimación.
+Para esto, en primer lugar, se decide adoptar a la **regla del promedio** de los 4 vecinos más próximos (asignar a cada uno de estos puntos la media aritmética de sus 4 vecinos más próximos) como **criterio de interpolación**, ya que el cómputo está constituído por una ecuación lineal (i.e. combinación lineal). Ahí, **el método que impone linealidad** en la estimación.
 
 <p align="center">
 [[https://github.com/leangior/MAP/blob/main/imgs/placa.png]] 
