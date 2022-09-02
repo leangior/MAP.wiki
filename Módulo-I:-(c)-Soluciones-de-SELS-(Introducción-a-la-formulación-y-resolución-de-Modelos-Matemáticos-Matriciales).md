@@ -198,3 +198,21 @@ $$\begin{align*}
 \end{align*}$$
 
 >Esta última propiedad de los sistemas compatibles y determinados puede explotarse mediante el uso de planillas de cálculo y lenguajes de programación de scripting, ya que la mayoría presentan bibliotecas de cómputo que incluyen la función *matriz inversa* ([ver aquí](https://support.google.com/docs/answer/3094253?hl=es-419)) y del *producto entre matrices* ([ver aquí](https://support.google.com/docs/answer/3094292?hl=es-419&ref_topic=3105706)), de modo tal que aun si el SEL es de dimensiones considerables podrá resolverse mediante 2 operaciones combinadas.
+
+### Formulación y resolución de Modelos Lineales
+
+En esta sección veremos como aplicar principios de identificación, formulación y resolución de sistemas de ecuaciones lineales (Modelos Lineales). En primer lugar se desarrollarán ejemplos de aplicación utilizados para  caracterizar una situación específica en tiempo o espacio y a fin de estimar o interpolar alguna magnitud de interés (modelos estáticos). 
+
+En segundo lugar, se introducirá al uso de SELs para la formulación de ecuaciones lineales que caractericen procesos dinámicos (ecuaciones dinámicas lineales), introduciendo el uso de transformaciones matriciales y las nociones de autovalor y autovector para la representación de procesos de Ecología de Poblaciones ([ver aquí](https://github.com/leangior/MAP/blob/main/docs/ResumenSistemasDinamicos.pdf)). Por último, se introducirán conceptos fundamentales de la teoría de sistemas lineales y mediante la noción de operador lineal (función de transferencia) se propondrán ejemplos de modelos lineales para la representación del tránsito de caudales o la propagación de contaminantes en un fluido.    
+
+La táctica seleccionada consiste en presentar la formulación y resolución en 2 pasos básicos:
+
+- **Identificación/Visualziación/Conceptualización**
+  - Consiste en la correcta **identificación de las incógnitas** (¿Qué es lo que queremos representar? ¿Qué es lo que debemos estimar?) y de la información sobre **coeficientes** y **términos independientes**, así como sobre los métodos que permiten representar esta información mediante la **elaboración de un SEL** adecuado.
+
+  - **Operación y Resolución**
+    - Consiste en **formular la represenatción matricial del SEL**, **elaborar la matriz ampliada** y proceder a **obtener la forma escalonada reducida por filas** para **hallar el conjunto solución** del SEL. 
+
+#### Modelos Estáticos
+
+#### Ejemplo 1. Distribución de Temperatura y Regla del Promedio
