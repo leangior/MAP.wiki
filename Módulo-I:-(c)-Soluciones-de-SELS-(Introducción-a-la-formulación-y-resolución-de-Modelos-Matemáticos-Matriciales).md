@@ -703,11 +703,11 @@ Por ejemplo, resulta evidente que si cada unidad de pizza requiere 1/2 kg de har
 
 Ahora, supongamos que **se conoce la relación de cantidad de insumos/producto o recursos/agente para un conjunto de sitios en el espacio, para algunas o varias situaciones en el tiempo o para distintas condiciones necesarias que se deben cumplir en un sitio específico y además se sabe cuál es la cantidad total disponible de cada insumo**. Luego, procedamos a elaborar un **modelo lineal sobre la base de este postulado y que vincule esta información con el total de productos/agentes elaborados o presentes en cada sitio/situación temporal o bajo las distintas condiciones necesarias establecidas**. En principio, **esta última información será la incógnita**.
 
-En principio, si se conoce la primer relación en distintos sitios/situaciones temporales/condiciones, esta información bien podría organizarse o resumirse en una matriz de insumos/producto o recursos/agente de dimensiones *mxn* (*m* tipos de insumos/productos o recursos/agente x *n* sitios/situaciones temporales/condiciones):
+Por empezar, si se conoce la primer relación en distintos sitios/situaciones temporales/condiciones, esta información bien podría organizarse o resumirse en una **matriz de insumos/producto o recursos/agente** de dimensiones *mxn* (*m* tipos de insumos/productos o recursos/agente x *n* sitios/situaciones temporales/condiciones):
 
 $$\begin{align}
-\begin{bmatrix}
 \mathbf{A}=
+\begin{bmatrix}
 a_{11} & a_{12} & . & . & . & a_{1n} \\
 a_{21} & a_{22} & . & . & . & a_{2n} \\
 a_{31} & a_{32} & . & . & . & a_{3n} \\
@@ -718,7 +718,7 @@ a_{m1} & a_{m2} & . & . & . & a_{mn}
 \end{bmatrix}
 \end{align}$$  
 
-en donde *a<sub>ij</sub>*, con *i=1,2,...,m* y *j=1,2,...,n* es la relación insumos/producto o recursos/agente para el *i*-ésimo insumo/recurso y para el *j*-ésimo sitio (situación temporal o condición necesaria). Asimismo, la información sobre los insumos/recursos disponibles bien se puede organizar en un *m*-vector:
+en donde *a<sub>ij</sub>*, con *i=1,2,...,m* y *j=1,2,...,n* es la relación insumos/producto o recursos/agente para el *i*-ésimo insumo/recurso y para el *j*-ésimo sitio (situación temporal o condición necesaria). Asimismo, la **información sobre los insumos/recursos totales disponibles** bien se puede organizar en un *m*-vector:
 
 $$\begin{align}
 \mathbf{b}=
@@ -732,7 +732,7 @@ b_{m1}
 \end{bmatrix}
 \end{align}$$
 
-en donde *b<sub>i1</sub>*, con *i=1,2,...,m*, se corresponde con la cantidad total disponible del i-ésimo insumo/recurso. Finalmente, si llamamos **x** al *n*-vector que contiene la cantidad total de productos elaborados/agentes presentes en cada sitio/situación temporal/condición:  
+en donde *b<sub>i1</sub>*, con *i=1,2,...,m*, se corresponde con la cantidad total disponible del i-ésimo insumo/recurso. Finalmente, si llamamos **x** al *n*-vector que contiene la **cantidad total de productos elaborados/agentes presentes en cada sitio/situación temporal/condición**:  
 
 $$\begin{align}
 \mathbf{x}=
@@ -746,7 +746,7 @@ x_{n1}
 \end{bmatrix}
 \end{align}$$
 
-en donde *x<sub>i1</sub>*, con *i=1,2,...,n*, se corresponde con el total de productos/agentes elaborados o presentes. Dado que esta es nuestra incógnita inicial, bien puede apreciarse que combinando estos elementos se obtiene el modelo lineal:
+en donde *x<sub>i1</sub>*, con *i=1,2,...,n*, se corresponde con el total de productos/agentes elaborados o presentes. Dado que esta es nuestra incógnita inicial, bien puede apreciarse que combinando estos elementos se obtiene el siguiente modelo lineal:
 
 $$\begin{align}
 \begin{bmatrix}
@@ -774,3 +774,7 @@ b_{21} \\
 b_{m1} 
 \end{bmatrix}
 \end{align}$$
+
+En el cual la **matriz de coeficientes** **A** es la **matriz de insumos/recursos necesarios** por producto/agente en cada sitio/situación temporal/condición y el **vector b de términos independientes** está constituido por las **cantidades totales disponibles de cada insumo o recurso**, siendo el *x* el vector de incógnitas de modo tal que la solución del sistema estará constituida por todas las combinaciones posibles de cantidades producidas o agentes presentes en cada sitio/situación temporal/condición que puedan satisfacer las relaciones lineales del sistema. 
+
+> Consecuentemente, en caso que *m=n* y los vectores fila sean linealmente independientes, el SEL será **compatible y determinado** con una **única solución: la cantidad de productos o agentes presentes en cada sitio/situación temporal/condición que dadas las relaciones insumos/recursos por producto/agente exhiban un consumo total de cada insumo/recurso exactamente igual al observado**. 
