@@ -205,9 +205,9 @@ En esta sección veremos como aplicar principios de identificación, formulació
 
 En segundo lugar, se introducirá al uso de SELs para la formulación de ecuaciones lineales que caractericen procesos dinámicos (ecuaciones dinámicas lineales), introduciendo el uso de transformaciones matriciales y las nociones de autovalor y autovector para la representación de procesos de Ecología de Poblaciones ([ver aquí](https://github.com/leangior/MAP/blob/main/docs/ResumenSistemasDinamicos.pdf)). Por último, se introducirán conceptos fundamentales de la teoría de sistemas lineales y mediante la noción de operador lineal (función de transferencia) se propondrán ejemplos de modelos lineales para la representación del tránsito de caudales o la propagación de contaminantes en un fluido.    
 
-La táctica seleccionada consiste en presentar la formulación y resolución en 2 pasos básicos:
+La **táctica seleccionada** consiste en presentar la formulación y resolución en **2 pasos básicos**:
 
-- **Identificación/Visualziación/Conceptualización**
+- **Identificación/Visualización/Conceptualización**
   - Consiste en la correcta **identificación de las incógnitas** (¿Qué es lo que queremos representar? ¿Qué es lo que debemos estimar?) y de la información sobre **coeficientes** y **términos independientes**, así como sobre los métodos que permiten representar esta información mediante la **elaboración de un SEL** adecuado.
 
 - **Operación y Resolución**
