@@ -228,3 +228,140 @@ Para esto, en primer lugar, se decide adoptar a la **regla del promedio** de los
 
 Fig.1 - Condiciones observadas para la formulación del Modelo Lineal. Se sabe que la placa mantiene los bordes a temperatura constante, sin intercambio de calor por debajo y por arriba y se desea estimar **T<sub>i</sub>** con **i=1,2,3,4**, utilizando la regla del promedio de los 4 vecinos más próximos
 </p>
+
+Si denotamos a la temperatura de cada uno de estos puntos como **T<sub>i</sub>** con **i=1,2,3,4**, de acuerdo a las **condiciones observadas** (Fig. 1) y aplicando la **regla del promedio**, se obtiene un **SEL de dimensiones 4x4**:
+
+$$\begin{align*}
+T_1&=\dfrac{T_2+T_3+60+100}{4} \\
+T_2&=\dfrac{T_1+T_4+40+100}{4} \\
+T_3&=\dfrac{T_1+T_4+60+0}{4} \\
+T_4&=\dfrac{T_2+T_3+40+0}{4} 
+\end{align*}$$
+
+ó:
+
+$$\begin{matrix}
+4T_1&-&T_2&-&T_3&+&0&=160 \\
+-T_1&+&4T_2&-&0&-&T_4&=140 \\
+-T_1&+&0&+&4T_3&-&T_4&=60 \\
+0&-&T_2&-&T_3&+&4T_4&=40
+\end{matrix}$$
+
+que es el **Modelo Lineal** que se utilizará para la estimación de **T<sub>i</sub>** (con **i=1,2,3,4**). COmo el sistema es determinado y compatible, tendrá **solución única**. Para hallar la solución se procede a la formulación del SEL como producto de matrices, y la posterior representación de la matriz aumentada y su reducción a la forma escalonada por filas.
+
+#### Operación y Resolución
+
+Sea **At=b** la formulación del SEL de 4x4 como producto matricial, la matriz aumentada **[A|b]** queda dada por (verifique):
+
+$$\begin{align*}
+    \mathbf{[A|b]}=
+        \begin{bmatrix}
+        4 & -1 & -1 & 0 &|& 160 \\
+        -1 & 4 & 0 & -1 &|& 140\\
+        -1 & 0 & 4 & -1 &|& 60 \\
+        0 & -1 & -1 & 4 &|& 40    
+    \end{bmatrix}
+\end{align*}$$
+
+Un aspecto que resalta es la **diagonal principal** constituída con **todos sus elementos con valor 4**. En efecto, si se multiplicaran todas las filas por 1/4, la diagonal estaría compuesta enteramente por el número 1. Debido a que resulta más sencilla la suma y el producto entre valores enteros, se dejará esa acción para después, pero ya se intuye que quizás nos ea tan difícil obtener **unos principales**.
+
+A fin de **sistematizar nuestro cómputo para la reducción**, propondremos la siguiente **metodología**:
+
+- Primeramente iremos eliminando los elementos de la (sub)matriz de coeficientes **A** que se encuentren por debajo de cada elemento de la *diagonal principal* de **A** (todos los *a<sub>ij</sub>* con *i=j*) en **[A|b]**. 
+- Una vez eliminados estos coeficientes, procederemos en sentido contrario, eliminando todos los coeficientes que se encuentren por encima de esta *diagonal principal*.
+- Deben realizarse toda la cantidad de operaciones válidas necesarias para que los elementos de esta *diagonal principal* valgan 1.
+
+Una vez obtenida la forma escalonada reducida por filas **[C|d]**, como debe cumplir con **C=I_4**, se deduce que la solución única será **x=d**.
+
+> **Paso 1**. Se procede a eliminar todos los coeficientes que están por debajo de la *diagonal principal* de la (sub)matriz de coeficientes
+ >- Se multiplica por 4 la fila 2 y se le suma la fila 1, eliminando la entrada (2,1).
+ >- Se multiplica por 4 la fila 3 y se le suma la fila 1, eliminando la entrada (3,1).
+ > - La matriz **[A|b]** se reduce a la forma equivalente (verifique):
+
+$$\begin{align*}
+         \begin{bmatrix}
+        4 & -1 & -1 & 0 &|& 160 \\
+        0 & 15 & -1 & -4 &|& 720\\
+        0 & -1 & 15 & -4 &|& 400 \\
+        0 & -1 & -1 & 4 &|& 40    
+    \end{bmatrix}
+\end{align*}$$
+
+> **Paso 2**. 
+ >- Se multiplica por 15 la fila 3 y se le suma la fila 2, eliminando la entrada (3,2). 
+ >- Se multiplica por 15 la fila 4 y se le suma la fila 2, eliminando la entrada (4,2).
+ > - La matriz se reduce a la forma equivalente (verifique):
+
+ $$\begin{align*}
+         \begin{bmatrix}
+        4 & -1 & -1 & 0 &|& 160 \\
+        0 & 15 & -1 & -4 &|& 720\\
+        0 & 0 & 224 & -64 &|& 6720 \\
+        0 & 0 & -16 & 56 &|& 1320    
+    \end{bmatrix}
+\end{align*}$$
+
+> **Paso 3**. 
+ >- Se multiplica por 14 la fila 4 y se le suma la fila 3, eliminando la entrada (4,3). El resultado se multiplica por $\frac{1}{720}$, para obtener un valor 1 para la entrada (4,4). 
+ 
+ > - La matriz se reduce a la forma equivalente (verifique):
+
+ $$\begin{align*}
+         \begin{bmatrix}
+        4 & -1 & -1 & 0 &|& 160 \\
+        0 & 15 & -1 & -4 &|& 720\\
+        0 & 0 & 224 & -64 &|& 6720 \\
+        0 & 0 & 0 & 1 &|& 35    
+    \end{bmatrix}
+\end{align*}$$
+
+> **Paso 4**. 
+> Una vez reducidos a 0 todos los elementos que están por debajo de la diagonal principal de la (sub)matriz de coeficientes, se procede en sentido contrario.
+ >- A la fila 2 y se le suma 4 veces la fila 4 (4xfila 4) , eliminando la entrada (2,4). 
+ >- A la fila 3 se le suma 64 veces la fila 4 (64xfila 4), eliminando la entrada (3,4). 
+ > - La matriz se reduce a la forma equivalente (verifique):
+
+ $$\begin{align*}
+         \begin{bmatrix}
+        4 & -1 & -1 & 0 &|& 160 \\
+        0 & 15 & -1 & 0 &|& 860\\
+        0 & 0 & 1 & 0 &|& 40 \\
+        0 & 0 & 0 & 1 &|& 35    
+    \end{bmatrix}
+\end{align*}$$
+
+> **Paso 5**. 
+ >- A la fila 1 se le suma la fila 3 , eliminando la entrada (1,3). 
+ >- A la fila 2 se le suma la fila 3, eliminando la entrada (2,3). El resultado se multiplica por $\frac{1}{15}$ para que la entrada (2,2) adquiera el valor 1. 
+ > - La matriz se reduce a la forma equivalente (verifique):
+
+ $$\begin{align*}
+         \begin{bmatrix}
+        4 & -1 & 0 & 0 &|& 200 \\
+        0 & 1 &  0 & 0 &|& 60\\
+        0 & 0 & 1 & 0 &|& 40 \\
+        0 & 0 & 0 & 1 &|& 35    
+    \end{bmatrix}
+\end{align*}$$
+
+> **Paso 5**. 
+ >- Finalmente, a la fila 1 se le suma la fila 2 , eliminando la entrada (1,2). El resultado se multiplica por $\frac{1}{4}$ para que la entrada (1,1) adquiera valor 1. 
+  adquiera el valor 1. 
+ > - La matriz se reduce a la forma equivalente (verifique):
+
+ $$\begin{align*}
+         \begin{bmatrix}
+        1 & 0 & 0 & 0 &|& 65 \\
+        0 & 1 &  0 & 0 &|& 60\\
+        0 & 0 & 1 & 0 &|& 40 \\
+        0 & 0 & 0 & 1 &|& 35    
+    \end{bmatrix}
+\end{align*}$$
+
+Que es la forma escalonada reducida por filas **[C|d]** equivalente a **[A|b]** y en donde **C=I_4** y, por tanto **x=d**. Así, la solución del SEL es:
+
+$$s=(65{°},60^{°},40^{°},35{°})$$
+
+ó, puesto de manera más clara:
+
+$T_1=65{°}\;T_2=60{°}\;T_3=40{°}\;T_4=35{°}$
