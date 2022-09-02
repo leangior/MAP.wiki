@@ -703,6 +703,8 @@ Por ejemplo, resulta evidente que si cada unidad de pizza requiere 1/2 kg de har
 
 Ahora, supongamos que **se conoce la relación de cantidad de insumos/producto o recursos/agente para un conjunto de sitios en el espacio, para algunas o varias situaciones en el tiempo o para distintas condiciones necesarias que se deben cumplir en un sitio específico y además se sabe cuál es la cantidad total disponible de cada insumo**. Luego, procedamos a elaborar un **modelo lineal sobre la base de este postulado y que vincule esta información con el total de productos/agentes elaborados o presentes en cada sitio/situación temporal o bajo las distintas condiciones necesarias establecidas**. En principio, **esta última información será la incógnita**.
 
+#### Identificación/Visualización/Conceptualización
+
 Por empezar, si se conoce la primer relación en distintos sitios/situaciones temporales/condiciones, esta información bien podría organizarse o resumirse en una **matriz de insumos/producto o recursos/agente** de dimensiones *mxn* (*m* tipos de insumos/productos o recursos/agente x *n* sitios/situaciones temporales/condiciones):
 
 $$\begin{align}
@@ -775,6 +777,8 @@ b_{m1}
 \end{bmatrix}
 \end{align}$$
 
-En el cual la **matriz de coeficientes** **A** es la **matriz de insumos/recursos necesarios** por producto/agente en cada sitio/situación temporal/condición y el **vector b de términos independientes** está constituido por las **cantidades totales disponibles de cada insumo o recurso**, siendo el *x* el vector de incógnitas de modo tal que la solución del sistema estará constituida por todas las combinaciones posibles de cantidades producidas o agentes presentes en cada sitio/situación temporal/condición que puedan satisfacer las relaciones lineales del sistema. 
+En el cual la **matriz de coeficientes** **A** es la **matriz de insumos/recursos necesarios** por producto/agente en cada sitio/situación temporal/condición y el **vector b de términos independientes** está constituido por las **cantidades totales disponibles de cada insumo o recurso**. Asimismo, **x** es el vector de incógnitas, de modo tal que **la solución del sistema estará constituida por todas las combinaciones posibles de cantidades producidas o agentes presentes en cada sitio/situación temporal/condición que puedan satisfacer las relaciones lineales del sistema, esto es que determinen un consumo total de cada insumo/recurso exactamente igual al observado**. 
 
 > Consecuentemente, en caso que *m=n* y los vectores fila sean linealmente independientes, el SEL será **compatible y determinado** con una **única solución: la cantidad de productos o agentes presentes en cada sitio/situación temporal/condición que dadas las relaciones insumos/recursos por producto/agente exhiban un consumo total de cada insumo/recurso exactamente igual al observado**. 
+
+#
