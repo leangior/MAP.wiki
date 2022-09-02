@@ -210,7 +210,7 @@ La táctica seleccionada consiste en presentar la formulación y resolución en 
 - **Identificación/Visualziación/Conceptualización**
   - Consiste en la correcta **identificación de las incógnitas** (¿Qué es lo que queremos representar? ¿Qué es lo que debemos estimar?) y de la información sobre **coeficientes** y **términos independientes**, así como sobre los métodos que permiten representar esta información mediante la **elaboración de un SEL** adecuado.
 
-  - **Operación y Resolución**
+- **Operación y Resolución**
     - Consiste en **formular la represenatción matricial del SEL**, **elaborar la matriz ampliada** y proceder a **obtener la forma escalonada reducida por filas** para **hallar el conjunto solución** del SEL. 
 
 #### Modelos Estáticos
