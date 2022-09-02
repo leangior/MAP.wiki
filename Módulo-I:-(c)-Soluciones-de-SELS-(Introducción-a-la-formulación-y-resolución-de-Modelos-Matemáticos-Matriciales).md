@@ -700,7 +700,7 @@ En relaciones de producción fabril o agropecuaria, para las cuales se conozcan 
 
 Por ejemplo, resulta evidente que si cada unidad de pizza requiere 1/2 kg de harina y 300 cc de agua y se disponen de 1 kg y 600 cc de agua, se obtendrán 2 pizzas. Asímismo, si cada individuo de 1 especie herbívora requiere de *N* kg/mes de la planta A y *M* kilogramos/mes de la planta B para subsistir durante un mes, es evidente que *K* individuos necesitarán *KN* kg/mes de la planta A y *KM* kilogramos/mes de la planta B. En estas dos situaciones se sostiene la relación de escalamiento, luego puede sostenerse la linealidad.
 
-##### Planteo del problema y dominio de aplicación (identificación/visualización/conceptualización)
+##### (a) Planteo del problema y dominio de aplicación (identificación/visualización/conceptualización)
 
 
 Ahora, supongamos que **se conoce la relación de cantidad de insumos/producto o recursos/agente para un conjunto de sitios en el espacio, para algunas o varias situaciones en el tiempo o para distintas condiciones necesarias que se deben cumplir en un sitio específico y además se sabe cuál es la cantidad total disponible de cada insumo**. Luego, procedamos a elaborar un **modelo lineal sobre la base de este postulado y que vincule esta información con el total de productos/agentes elaborados o presentes en cada sitio/situación temporal o bajo las distintas condiciones necesarias establecidas**. En principio, **esta última información será la incógnita**.
@@ -777,6 +777,23 @@ b_{m1}
 \end{bmatrix}
 \end{align}$$
 
-En el cual la **matriz de coeficientes** **A** es la **matriz de insumos/recursos necesarios** por producto/agente en cada sitio/situación temporal/condición y el **vector b de términos independientes** está constituido por las **cantidades totales disponibles de cada insumo o recurso**. Asimismo, **x** es el vector de incógnitas, de modo tal que **la solución del sistema estará constituida por todas las combinaciones posibles de cantidades producidas o agentes presentes en cada sitio/situación temporal/condición que puedan satisfacer las relaciones lineales del sistema, esto es que determinen un consumo total de cada insumo/recurso exactamente igual al observado**. 
+En el cual la **matriz de coeficientes** **A** es la **matriz de insumos/recursos necesarios** por producto/agente en cada sitio/situación temporal/condición y el **vector b de términos independientes** está constituido por las **cantidades totales disponibles de cada insumo o recurso**. Asimismo, **x** es el vector de incógnitas, de modo tal que **la solución del sistema estará constituida por todas las combinaciones posibles de cantidades producidas o agentes presentes en cada sitio/situación temporal/condición que puedan satisfacer las relaciones lineales del sistema, esto es que determinen un consumo total de cada insumo/recurso exactamente igual al stock disponible (observado)**. 
 
-> Consecuentemente, en caso que *m=n* y los vectores fila sean linealmente independientes, el SEL será **compatible y determinado** con una **única solución: la cantidad de productos o agentes presentes en cada sitio/situación temporal/condición que dadas las relaciones insumos/recursos por producto/agente exhiban un consumo total de cada insumo/recurso exactamente igual al observado**. 
+> Consecuentemente, en caso que *m=n* y los vectores fila sean linealmente independientes, el SEL será **compatible y determinado** con una **única solución: la cantidad de productos o agentes presentes en cada sitio/situación temporal/condición que dadas las relaciones insumos/recursos por producto/agente exhiban un consumo total de cada insumo/recurso exactamente igual al stock disponible (observado)**. 
+
+##### (b) Resolución (operación)
+
+Ciertamente, como en todos los casos evaluados hasta ahora, para proceder a una resolución manual del SEL, en primer lugarse  debe representarse la matriz aumentada **[A|b]**:
+
+$$\begin{align}
+\begin{bmatrix}
+a_{11} & a_{12} & . & . & . & a_{1n} &|& b_{11}\\
+a_{21} & a_{22} & . & . & . & a_{2n} &|& b_{21} \\
+a_{31} & a_{32} & . & . & . & a_{3n} &|& .\\
+. & . & . & . & . & . &|& .\\
+. & . & . & . & . & . &|& .\\
+. & . & . & . & . & . &|& .\\
+a_{m1} & a_{m2} & . & . & . & a_{mn} &|& b_{m1}
+\end{bmatrix}
+
+Constituida por la matriz de relaciones insumos/recurscos por producto/agente (por sitio/situación temporal/condición) y el *m*-vector columna en donde se especifica el stock total disponible para cada insumo/recurso. Nuevamente, la estrategia consiste en redudcir a **[A|b]** por operaciones elementales por fila a su forma escalonada **[C|d]**. Para el caso que el sistema sea compatible y determinado, se sabrá que **x=d**. 
