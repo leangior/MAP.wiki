@@ -551,7 +551,7 @@ $$p(x)=-0.02*y(x)+2=-0.02(1.5^2-2*1.5+4)+2=-0.02*3.25+2=1.935$$
 
 #### Generalidades
 
-Se entiende por **campo escalar** a *toda distribución espacial de una magnitud escalar (un número), asociando un valor con coordenada *z* a cada punto de un espacio 2-Dimensional (2D) con coordenadas x,y*. Esto es una aplicación de $R^2 \to R$, en donde para cada par *x,y* definido dentro de un dominio espacial de una proyección plana, se obtiene una valor *z*, la *cota* asociada. 
+Se entiende por **campo escalar** a *toda distribución espacial de una magnitud escalar (un número), asociando un valor con coordenada *z* a cada punto de un espacio 2-Dimensional (2D) con coordenadas x,y*. Esto es una aplicación de $R^2 \to R$, en donde para cada par *x,y* definido dentro de un dominio espacial de una proyección plana, se obtiene una valor *z*, la *cota* asociada del *campo escalar*. 
 
 Ejemplos de campo escalar son la topografía del terreno, la temperatura, la precipitación (específicamente durante el desarrollo de un evento que cubra todo el dominio espacial considerado si se quiere garantizar la hipótesis de continuidad) o magnitudes tales como algunas densidades. Por regla general, todo campo escalar es continuo en el dominio espacial para el cual se define. Luego, *la técnica que se desarrollará sólo es aplicable si la variable cuyo valor se ha de interpolar puede definirse de manera continua en el dominio espacial que se ha considerado*. 
 
