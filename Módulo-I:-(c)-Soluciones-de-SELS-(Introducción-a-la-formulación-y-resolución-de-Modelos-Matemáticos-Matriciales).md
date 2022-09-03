@@ -226,7 +226,7 @@ Para esto, en primer lugar, se decide adoptar a la **regla del promedio** de los
 <p align="center">
 [[https://github.com/leangior/MAP/blob/main/imgs/placa.png]] 
 
-Fig.1 - Condiciones observadas para la formulación del Modelo Lineal. Se sabe que la placa mantiene los bordes a temperatura constante, sin intercambio de calor por debajo y por arriba y se desea estimar **T<sub>i</sub>** con **i=1,2,3,4**, utilizando la regla del promedio de los 4 vecinos más próximos
+Fig.1 - Condiciones observadas para la formulación del Modelo Lineal. Se sabe que la placa mantiene los bordes a temperatura constante, sin intercambio de calor por debajo y por arriba y se desea estimar **T<sub>i</sub>** con *i=1,2,3,4*, utilizando la regla del promedio de los 4 vecinos más próximos
 </p>
 
 Si denotamos a la temperatura de cada uno de estos puntos como **T<sub>i</sub>** con **i=1,2,3,4**, de acuerdo a las **condiciones observadas** (Fig. 1) y aplicando la **regla del promedio**, se obtiene un **SEL de dimensiones 4x4**:
