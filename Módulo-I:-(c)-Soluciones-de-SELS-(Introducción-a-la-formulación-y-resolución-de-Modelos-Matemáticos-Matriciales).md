@@ -358,7 +358,7 @@ $$\begin{align*}
     \end{bmatrix}
 \end{align*}$$
 
-Que es la forma escalonada reducida por filas **[C|d]** equivalente a **[A|b]** y en donde **C=I_4** y, por tanto **x=d**. Así, la solución del SEL es:
+Que es la forma escalonada reducida por filas **[C|d]** equivalente a **[A|b]** y en donde **C=I<sub>4</sub>** y, por tanto **x=d**. Así, la solución del SEL es:
 
 $$s=(65{°},60^{°},40^{°},35{°})$$
 
