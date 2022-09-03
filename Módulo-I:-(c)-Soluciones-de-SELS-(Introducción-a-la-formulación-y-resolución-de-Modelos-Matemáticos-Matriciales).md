@@ -213,7 +213,7 @@ La **táctica seleccionada** consiste en presentar la formulación y resolución
 - **Operación y Resolución**
     - Consiste en **formular la represenatción matricial del SEL**, **elaborar la matriz ampliada** y proceder a **obtener la forma escalonada reducida por filas** para **hallar el conjunto solución** del SEL. 
 
-#### Modelos Estáticos (Ejemplos de Aplicación)
+### Modelos Estáticos (Ejemplos de Aplicación)
 
 #### Ejemplo 1. Distribución de Temperatura y Regla del Promedio
 
