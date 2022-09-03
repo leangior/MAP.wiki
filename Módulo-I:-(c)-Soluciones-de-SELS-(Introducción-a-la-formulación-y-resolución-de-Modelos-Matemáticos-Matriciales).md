@@ -385,9 +385,9 @@ Este tipo de aplicación presenta al siguiente forma:
 
 > Luego, una **solución propuesta** para este tipo de problema **consiste en elaborar un modelo matemático que permita aproximar** *y(x)*. Así posteriormente se puede **evaluar** *p(y(x))* para *x=x<sub>p</sub>*, **a fin de proveer una estimación**. Esto último se deduce por *composición de funciones*, ya que se establece una relación explícita *y(x)* y además se conoce explícitamente *p(y)*, entonces es posible obtener mediante *p(y(x))=p(x)*, *p* en función de *x*. 
 
-En efecto, *la llave* del problema es la determinación de una forma explícita *y(x)* que *ajuste* a los pares ordenados *(x<sub>1</sub>,y<sub>1</sub>),(x<sub>2</sub>,y<sub>2</sub>),...,(x<sub>n</sub>,y<sub>n</sub>)*. Para esto existen distintos métodos (estadísticos, deteminísticos). Aquí se desarrollará un método determinístico que se apoya en el hecho que dados estos *n-1* puntos **existe un y sólo un polinomio de grado n que enlaza estos n-1 puntos observados en el plano**. Como este polinomio se utilizará para interpolación lo denominaremos **polinomio de interpolación**.
+En efecto, *la llave* del problema es la determinación de una forma explícita *y(x)* que *ajuste* a los pares ordenados *(x<sub>1</sub>,y<sub>1</sub>),(x<sub>2</sub>,y<sub>2</sub>),...,(x<sub>n</sub>,y<sub>n</sub>)*. Para esto existen distintos métodos (estadísticos, deteminísticos). Aquí se desarrollará un **método determinístico** que se apoya en la propiedad que establece que dados *n* puntos definidos en el plano con coordenadas *x,y* **existe uno y sólo un polinomio *y(x)* de grado *n-1* cuya trayectoria incluye a todos estos puntos**. Este polinomio será utilizado para interpolar valores de *y* a partir de situaciones en *x*. Por tanto se lo denomina **polinomio de interpolación**.
 
-Veamos todo polinomio *y(x)* de grado *n-1* estará definido por la ecuación:
+Todo polinomio *y(x)* de grado *n-1* está definido por la ecuación:
 
 $$y(x)=a_{n-1}x^{n_1}+a_{n-2}x^{n-2}+...+a_1x+a_0$$ 
 
