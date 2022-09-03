@@ -364,4 +364,4 @@ $$s=(65{°},60^{°},40^{°},35{°})$$
 
 ó, puesto de manera más clara:
 
-> Las temperaturas estimadas de acuerdo a la regla del promedio y según las condiciones observadas son $T_1=65{°}\;T_2=60{°}\;T_3=40{°}\;T_4=35{°}$
+> Las temperaturas estimadas de acuerdo a la regla del promedio y según las condiciones observadas son $T_1=65{°}\\;T_2=60{°}\\;T_3=40{°}\\;T_4=35{°}$
