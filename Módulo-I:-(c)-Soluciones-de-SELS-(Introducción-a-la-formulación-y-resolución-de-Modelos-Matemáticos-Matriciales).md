@@ -824,6 +824,8 @@ En Ecología y Cs. Ambientales este tipo de modelos se utilizan para la represen
 
 ##### Ejemplo 1. Modelo Dinámico Lineal Unidimensional en Tiempo Discreto
 
+> A fin de complementar esta descripción teórica puede consultarse este [artículo](https://github.com/leangior/MAP/blob/main/docs/ResumenSistemasDinamicos.pdf), el cual forma parte de las fichas y apuntes de esta Comisión e incluye material de evaluación.
+
 Supongamos ***el crecimiento en el tiempo de una población de bacterias**, en un caldo de cultivo (aislado y sin intercambio con la frontera exterior). Asumiendo que los recursos son ilimitados, podría sostenerse la hipótesis que establece que esta población presentará una **tasa de reproducción con valor constante** $r$ (en individuos/individuo) y una **tasa de mortalidad con valor constante** $m$ (proporción de individuos que sobreviven durante el intervalo de cálculo, computada sobre la base de la población a inicios de este). 
 
 Luego, se sabe que el **crecimiento de la población** será igual a la **diferencia entre la cantidad nueva de individuos**, por reproducción de las bacterias, y la **cantidad de muertes**. En lenguaje matemático y reagrupando las tasas (coeficientes), se obtiene la siguiente expresión:
