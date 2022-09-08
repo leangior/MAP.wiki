@@ -917,3 +917,51 @@ Por otro lado, para poder formalizar nuestro análisis:
 - En principio, denotaremos como $r_i$ a la tasa de reproducción del $i$-ésimo estrato, esto es la cantidad de individuos por individuo que aporta la $i$-ésima componente o estrato al primer estrato o componente.
 
 - En principio, denotaremos como $(1-m_i)$ a la tasa de supervivencia del tránsito de los individuos situados en el $i$-ésimo estrato (hacia el estrato posterior), durante el $k$-ésimo paso de cálculo o intervalo temporal, siendo $m_i$ la tasa de mortalidad del $i$-ésimo estrato o componente.  
+
+A partir de la información provista en la Fig. 6 y bajo los principios asumidos en el Modelo de Leslie, se puede **formalizar la expresión matemática que caracteriza la dinámica en cada componente o estrato**. Por ejemplo, se sabe que la variación de la población del primer estrato dependerá del aporte realizado por las cohortes que están transitando el segundo y tercer estrato (tasas $r_1$ y $r_2$), ya que en el primer estrato la población no se reproduce. Luego, resulta evidente que para este sistema:
+
+$$\begin{align*}
+0x_{1}(k)+r_2x_{2}(k)+r_3x_{3}(k)=x_{1}(k+1)
+\end{align*}$$
+
+Asimismo, se puede continuar y formular la ecuación que caracteriza la dinámica del segundo estrato. Este estrato recibirá a la población superviviente del primer estrato, por tránsito de cohortes. Esto es:
+
+$$\begin{align*}
+(1-m_{1})x_{1}(k)+0x_{2}(k)+0x_{3}(k)=x_{2}(k+1)
+\end{align*}$$
+
+Finalmente, ídem razonamiento podemos utilizar para describir la dinámica del tercer estrato:
+
+$$\begin{align*}
+0x_{1}(k)+(1-m_{2})x_{2}(k)+0x_{3}(k)=x_{3}(k+1)
+\end{align*}$$
+
+Estas son **ecuaciones lineales**. Por lo que se obtiene un SEL de 3x3:
+
+$$\begin{align*}
+\begin{matrix}
+    0x_{1}(k)&+&r_2x_{2}(k)&+&r_3x_{3}(k)&=&x_{1}(k+1) \\
+    (1-m_{1})x_{1}(k)&+&0x_{2}(k)&+&0x_{3}(k)&=&x_{2}(k+1) \\
+    0x_{1}(k)&+&(1-m_{2})x_{2}(k)&+&0x_{3}(k)&=&x_{3}(k+1) 
+\end{matrix}
+\end{align*}$$
+
+Cuya expresión como **producto matricial** es:
+
+$$\begin{align*}
+\begin{bmatrix}
+    0 & r_2 & r_3  \\
+    (1-m_{1}) & 0 & 0 \\
+    0 & (1-m_{2}) & 0 
+\end{bmatrix}
+\begin{bmatrix}
+    x_1(k) \\
+    x_2(k) \\
+    x_3(k)  
+\end{bmatrix}=
+\begin{bmatrix}
+    x_1(k+1) \\
+    x_2(k+1) \\
+    x_3(k+1)  
+\end{bmatrix}
+\end{align*}$$
