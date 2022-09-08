@@ -864,7 +864,7 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 </p>
 
 <p align="center">
-    Fig.5 Ejemplos de sistemas dinámicos lineales en tiempo discreto, para distintos valores del coeficiente de crecimiento a, representando crecimiento exponencial, estabilidad y extinción/recesión exponencial (a=1.1,1 y 0.8, respectivamente)
+    Fig.6 Ejemplos de sistemas dinámicos lineales en tiempo discreto, para distintos valores del coeficiente de crecimiento a, representando crecimiento exponencial, estabilidad y extinción/recesión exponencial (a=1.1,1 y 0.8, respectivamente)
 
 </p>
 
@@ -895,7 +895,7 @@ Este tipo de modelo lineal $N$-dimensional de la dinámica poblaciones, con esta
 ##### Ejemplo 2. Modelo de Leslie para una población compuesta por 3 estratos etarios
 
 
-Para mostrar cómo formular este tipo de modelos, postulemos un ejemplo generalizable para un sistema relativamente simple, compuesto por 3 estratos etarios, como se muestra en la Fig. 6. 
+Para mostrar cómo formular este tipo de modelos, postulemos un ejemplo generalizable para un sistema relativamente simple, compuesto por 3 estratos etarios, como se muestra en la Fig. 7. 
 
 
 <p align="center">
@@ -904,6 +904,6 @@ Para mostrar cómo formular este tipo de modelos, postulemos un ejemplo generali
 </p>
 
 <p align="center">
-    Fig.6  Diagrama de flujo de un modelo de Leslie para un sistema poblacional de 3 estratos. Eneste caso $m_i$ representa la tasa de mortalidad de los individuos presentes en el estrato $x_i$ entre los pasos de cálculo $k$ y $k + 1$. Luego, en cada caso transitará una proporción $(1 − m_i)$ de la población del estrato $x_i$ al estrato $x_{i+1}$, entre el paso $k$ y el paso $k + 1$. Por otro lado, $r_i$ representa la tasa de reproducción de la población del estrato $x_i$ entre $k$ y $k + 1$, dando lugar al inicio del tránsito de una nueva cohorte
+    Fig.7  Diagrama de flujo de un modelo de Leslie para un sistema poblacional de 3 estratos. Eneste caso $m_i$ representa la tasa de mortalidad de los individuos presentes en el estrato $x_i$ entre los pasos de cálculo $k$ y $k + 1$. Luego, en cada caso transitará una proporción $(1 − m_i)$ de la población del estrato $x_i$ al estrato $x_{i+1}$, entre el paso $k$ y el paso $k + 1$. Por otro lado, $r_i$ representa la tasa de reproducción de la población del estrato $x_i$ entre $k$ y $k + 1$, dando lugar al inicio del tránsito de una nueva cohorte
 
 </p>
