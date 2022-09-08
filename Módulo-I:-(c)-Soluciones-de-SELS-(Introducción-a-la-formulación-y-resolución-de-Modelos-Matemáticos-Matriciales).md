@@ -868,7 +868,7 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 
 </p>
 
-#### 1.B Caso $N$-dimensional
+#### 1.B Caso N-dimensional
 
 * Supongamos que **una población que puede dividirse en $N$-distintos intervalos etarios o estadios ontogenéticos** (evolutivos)
 
