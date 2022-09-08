@@ -858,7 +858,7 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 * Finalmente, si $0 < a < 1$ la población *decrecerá exponencialmente con asíntota horizontal 0* (extinción)
 
 <p align="center">
-    [[https://github.com/leangior/MAP/blob/main/imgs/DinamicaLineal_N1.png]]{:height="36px" width="36px"}.
+    [[https://github.com/leangior/MAP/blob/main/imgs/DinamicaLineal_N1.png]
 </p>
 
 <p align="center">
@@ -876,7 +876,7 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 
 * Además, supongamos que el **objetivo perseguido consista en simular la dinámica demográfica o el tránsito de cohortes** (e.g obtener un modelo dinámico de pirámides de población)
 
-    * Una cohorte se define como conjunto de individuos que comparten un mismo suceso dentro de un cierto período temporal (e.g. las *generaciones*)
+    > Una **cohorte** se define como **conjunto de individuos** que **comparten un mismo suceso** dentro de un cierto **período temporal** (e.g. las *generaciones*)
 
 * En principio, supondremos que:
 
