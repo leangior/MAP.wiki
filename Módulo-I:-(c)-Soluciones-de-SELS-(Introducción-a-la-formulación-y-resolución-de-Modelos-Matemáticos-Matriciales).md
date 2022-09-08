@@ -591,10 +591,11 @@ Así, se verá que es posible **desarrollar un método de interpolación lineal 
 
 <p align="center">
     [[https://github.com/leangior/MAP/blob/main/imgs/Plano.png]]
+
+Fig.5 - Dados 3 puntos en el espacio 3D, con coordenadas $x_i,y_i,z_i$ conocidas, es posible determinar la ecuación del único plano que los contiene a todos. Asimismo, queda claro que 3 puntos definen un triángulo sobre una superficie 2D. De ahí, que la inclinación del triángulo sea igual a la del plano que contiene a estos puntos
+
 </p>
 
-<p align = "center">
-Fig.5 - Dados 3 puntos en el espacio 3D, con coordenadas $x_i,y_i,z_i$ conocidas, es posible determinar la ecuación del único plano que los contiene a todos. Asimismo, queda claro que 3 puntos definen un triángulo sobre una superficie 2D. De ahí, que la inclinación del triángulo sea igual a la del plano que contiene a estos puntos
 
 Inicialmente considere los 3 puntos que definen un triángulo. Asuma que (x<sub>i</sub>,y<sub>i</sub>,z<sub>i</sub>) son los datos que se poseen para cada punto en el espacio que conforman un triángulo, con subíndice *i=1,2,3* (Fig. 5). Esto es, para cada arista de un triángulo con coordenadas planas *x<sub>i</sub>,y<sub>i</sub>* (con *i=1,2,3*) y con valor de precipitación *z<sub>i</sub>* (con *i=1,2,3*). A continuación podrá visualizarse que para cada uno de estos triángulos puede formularse el siguiente SEL de 3x3, siguiendo estos principios:
 
@@ -821,7 +822,7 @@ En Ecología y Cs. Ambientales este tipo de modelos se utilizan para la represen
  
 #### 1.A Caso Unidimensional
 
-> Ejemplo 1. Modelo Dinámico Lineal Unidimensional en Tiempo Discreto
+##### Ejemplo 1. Modelo Dinámico Lineal Unidimensional en Tiempo Discreto
 
 Supongamos ***el crecimiento en el tiempo de una población de bacterias**, en un caldo de cultivo (aislado y sin intercambio con la frontera exterior). Asumiendo que los recursos son ilimitados, podría sostenerse la hipótesis que establece que esta población presentará una **tasa de reproducción con valor constante** $r$ (en individuos/individuo) y una **tasa de mortalidad con valor constante** $m$ (proporción de individuos que sobreviven durante el intervalo de cálculo, computada sobre la base de la población a inicios de este). 
 
@@ -854,7 +855,7 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 
 * Si el valor $a=1$, la cantidad de individuos de la población *permanecerá estable* (valor constante, la cantidad de nuevos individuos es exactamente la misma cantidad de muertes)
 
-* Finalmente, si $0<a<1$ la población *decrecerá exponencialmente con asíntota horizontal 0* (extinción)
+* Finalmente, si $0\<a\<1$ la población *decrecerá exponencialmente con asíntota horizontal 0* (extinción)
 
 > Así por esto, en primer lugar, **el valor del coeficiente $a$ brinda la información necesaria para estimar qué tipo de evolución presentará el sistema** (superpoblación, estabilidad o extinción).
 
@@ -890,7 +891,7 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 
 Este tipo de modelo lineal $N$-dimensional de la dinámica poblaciones, con estas restricciones, se denomina **Modelo de Leslie** ([ver aquí](http://matematicaseducativas.blogspot.com/2019/08/modelo-de-poblacion-de-leslie.html)), en memoria de quien lo formulara por primera vez. Asimismo, dado que en las poblaciones sexuadas la cantidad de hembras es semejante a la de los machos y debido a que las hembras son en efecto quienes brindan nuevos individuos, el modelo suele formularse incialmente para la población de hembras.  
 
-> Ejemplo 2. Modelo de Leslie para una población compuesta por 3 estratos etarios
+##### Ejemplo 2. Modelo de Leslie para una población compuesta por 3 estratos etarios
 
 
 Para mostrar cómo formular este tipo de modelos, postulemos un ejemplo generalizable para un sistema relativamente simple, compuesto por 3 estratos etarios, como se muestra en la Fig. 6. 
