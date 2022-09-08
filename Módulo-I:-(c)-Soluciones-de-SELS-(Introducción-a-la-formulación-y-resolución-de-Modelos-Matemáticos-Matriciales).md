@@ -805,3 +805,99 @@ a_{m1} & a_{m2} & . & . & . & a_{mn} &|& b_{m1}
 \end{align}$$
 
 Constituida por la matriz de relaciones insumos/recursos por producto/agente (por sitio/situación temporal/condición) y el *m*-vector columna en donde se especifica el stock total disponible para cada insumo/recurso (en pocas palabras, los datos disponibles). Nuevamente, la estrategia consiste en redudcir a **[A|b]** por operaciones elementales por fila a su forma escalonada **[C|d]**. Para el caso que el **sistema sea compatible y determinado**, se sabrá que **x=d**. 
+
+### Modelos Dinámicos
+
+Todo **modelo de sistema dinámico** representa la evolución de una variable o un conjunto de variables en el tiempo. Si esta evolución depende linealmente de la misma variable o de una combinación lineal del resto de las variables, diremos que la dinámica es lineal
+
+* Si la **dinámica** se describe a **intervalos regulares** (equidistantes en el tiempo), a los cuales se los denomina **paso de cálculo**, diremos que es un **modelo de sistema dinámico en tiempo discreto**
+
+* En consecuencia, la forma más sencilla estaría caracterizada por un sistema de ecuaciones lineales compuesto por una única ecuación:
+        $$ax(k)=x(k+1)$$
+
+en donde $x(k)$ es el valor de la **variable de estado** $x$ a inicios del $k$-ésimo intervalo de cálculo (o en el instante $k\Delta t$. $\Delta t$ es la duración del *paso*) y $x(k+1)$ es el valor a inicios del $(k+1)$-ésimo paso de cálculo.
+
+En Ecología y Cs. Ambientales este tipo de modelos se utilizan para la representación de la dinámica de poblaciones. 
+ 
+#### 1.A Caso Unidimensional
+
+> Ejemplo 1. Modelo Dinámico Lineal Unidimensional en Tiempo Discreto
+
+Supongamos ***el crecimiento en el tiempo de una población de bacterias**, en un caldo de cultivo (aislado y sin intercambio con la frontera exterior). Asumiendo que los recursos son ilimitados, podría sostenerse la hipótesis que establece que esta población presentará una **tasa de reproducción con valor constante** $r$ (en individuos/individuo) y una **tasa de mortalidad con valor constante** $m$ (proporción de individuos que sobreviven durante el intervalo de cálculo, computada sobre la base de la población a inicios de este). 
+
+Luego, se sabe que el **crecimiento de la población** será igual a la **diferencia entre la cantidad nueva de individuos**, por reproducción de las bacterias, y la **cantidad de muertes**. En lenguaje matemático y reagrupando las tasas (coeficientes), se obtiene la siguiente expresión:
+
+$$\begin{align*}
+rx(k)-mx(k)&=x(k+1) \\
+(r-m)x(k)&=x(k+1)
+\end{align*}$$
+
+análoga a:
+
+$$\begin{align*}
+ax(k)&=x(k+1)
+\end{align*}$$
+
+con:
+
+$$\begin{align*}
+a&=(r-m)
+\end{align*}$$
+
+Esto es, $a$ representa la **tasa de crecimiento efectivo**. Por esto mismo, puede deducirse que dado valor inicial $x(k=0)$, también expresado como $x(0)$ y conocidos los coeficientes  $r$ y $m$, consecuentemente, para el n-ésimo paso de cálculo, la población de bacterias será:
+
+$$a^nx(0)=x(n)$$
+
+En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos lineales en tiempo discreto**. Asimismo, se podrá observar:
+
+* Si el valor $a>1$, luego la *población crece continuamente siguiendo una ley exponencial* (superpoblación)
+
+* Si el valor $a=1$, la cantidad de individuos de la población *permanecerá estable* (valor constante, la cantidad de nuevos individuos es exactamente la misma cantidad de muertes)
+
+* Finalmente, si $0<a<1$ la población *decrecerá exponencialmente con asíntota horizontal 0* (extinción)
+
+> Así por esto, en primer lugar, **el valor del coeficiente $a$ brinda la información necesaria para estimar qué tipo de evolución presentará el sistema** (superpoblación, estabilidad o extinción).
+
+<p align="center">
+
+    [[https://github.com/leangior/MAP/blob/main/imgs/DinamicaLineal_N1.png]]
+
+    Fig.5 - Ejemplos de sistemas dinámicos lineales en tiempo discreto, para distintos valores del coeficiente de crecimiento a, representando crecimiento exponencial, estabilidad y extinción/recesión exponencial (a=1.1,1 y 0.8, respectivamente)
+
+</p>
+
+#### 1.B Caso $N$-dimensional
+
+* Supongamos que **una población que puede dividirse en $N$-distintos intervalos etarios o estadios ontogenéticos** (evolutivos)
+
+* Supongamos que los **recursos disponibles** para la población, en principio son **ilimitados o no poseen efecto variable sobre la dinámica de población***.
+
+* Además, supongamos que el **objetivo perseguido consista en simular la dinámica demográfica o el tránsito de cohortes** (e.g obtener un modelo dinámico de pirámides de población)
+
+    * Una cohorte se define como conjunto de individuos que comparten un mismo suceso dentro de un cierto período temporal (e.g. las *generaciones*)
+
+* En principio, supondremos que:
+
+    * Entre **los pasos $k$ y $k+1$**, o lo que es lo mismo entre los instantes $k\Delta t$ y $(k+1)\Delta t$, **los individuos sólo pueden**:
+        
+        * Moverse al estrato o estadio posterior
+        * Reproducirse
+        * Perecer
+
+    * Asimismo, cada **cohorte no puede reproducirse durante su estancia en el primer estrato** etario o **estadio** ontogenéticos
+
+    * Finalmente, cuando una **cohorte alcanza el último estrato** o estadios ontogenéticos **perece en su totalidad durante la duración del paso de cálculo**.
+
+Este tipo de modelo lineal $N$-dimensional de la dinámica poblaciones, con estas restricciones, se denomina **Modelo de Leslie** ([ver aquí](http://matematicaseducativas.blogspot.com/2019/08/modelo-de-poblacion-de-leslie.html)), en memoria de quien lo formulara por primera vez. Asimismo, dado que en las poblaciones sexuadas la cantidad de hembras es semejante a la de los machos y debido a que las hembras son en efecto quienes brindan nuevos individuos, el modelo suele formularse incialmente para la población de hembras.  
+
+> Ejemplo 2. Modelo de Leslie para una población compuesta por 3 estratos etarios
+
+Para mostrar cómo formular este tipo de modelos, postulemos un ejemplo generalizable para un sistema relativamente simple, compuesto por 3 estratos etarios, como se muestra en la Fig. 6. 
+
+<p align="center">
+
+    [[https://github.com/leangior/MAP/blob/main/imgs/Modelo3x3Leslie.png]]
+
+    Fig.6 - Diagrama de flujo de un modelo de Leslie para un sistema poblacional de 3 estratos. Eneste caso $m_i$ representa la tasa de mortalidad de los individuos presentes en el estrato $x_i$ entre los pasos de cálculo $k$ y $k + 1$. Luego, en cada caso transitará una proporción $(1 − m_i)$ de la población del estrato x_i al estrato x_{i+1}, entre el paso $k$ y el paso $k + 1$. Por otro lado, $r_i$ representa la tasa de reproducción de la población del estrato $x_i$ entre $k$ y $k + 1$, dando lugar al inicio del tránsito de una nueva cohorte
+
+</p>
