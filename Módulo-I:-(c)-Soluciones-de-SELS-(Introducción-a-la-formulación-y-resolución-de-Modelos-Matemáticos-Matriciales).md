@@ -1034,3 +1034,66 @@ En 1965, L.P Lefkovich en su artículo *The study of population growth in organi
     Fig.8  Diagrama de flujo de un modelo de Lefkovich para un sistema poblacional de 3 estadios ontológicos. En este caso, se permite que parte de la cohorte permaneza durante todo el intervalo de cálculo dentro del estrato en que se encontraba a inicios del mismo, indicándose mediante las tasas $a_{ij}$, con $j=i$ (la diagonal principal). En otras palabras, se admite un prorateo entre permanencia y movilidad para los supervivientes de la cohorte durante el intervalo de cálculo, dando lugar a considerar que no todos los individuos de la cohorte más anciana perezacan en el mismo. Asimismo, se admite la posibilidad o interpretación que los individuos de la cohorte más joven puedan reproducirse.
 
 </p>
+
+Procediendo de **forma semejante al caso anterior**, se obtendría el siguiente **SEL de 3x3**:
+
+$$\begin{align*}
+\begin{matrix}
+    a_{11}x_{1}(k)&+&a_{12}x_{2}(k)&+&a_{13}x_{3}(k)&=&x_{1}(k+1) \\
+    a_{21}x_{1}(k)&+&a_{22}x_{2}(k)&+&0x_{3}(k)&=&x_{2}(k+1) \\
+    0x_{1}(k)&+&a_{32}x_{2}(k)&+&a_{33}x_{3}(k)&=&x_{3}(k+1) 
+\end{matrix}
+\end{align*}$$
+
+> Los valores 0, en las componentes o estadios 2,...,$N$ se corresponden con el hecho que el tránsito siempre es hacia el estadio posterior. 
+
+Luego, la expresión del SEL como **producto matricial** es  (verifique):
+
+$$\begin{align*}
+\begin{bmatrix}
+    a_{11} & a_{12} & a_{13}  \\
+    a_{21} & a_{22} & 0 \\
+    0 & a_{32} & a_{33}  
+\end{bmatrix}
+\begin{bmatrix}
+    x_1(k) \\
+    x_2(k) \\
+    x_3(k)  
+\end{bmatrix}=
+\begin{bmatrix}
+    x_1(k+1) \\
+    x_2(k+1) \\
+    x_3(k+1)  
+\end{bmatrix}
+\end{align*}$$
+
+Pudiéndose generalizar para $N$ estadios ontológicos mediante (verifique):
+
+$$\begin{align*}
+\begin{bmatrix}
+    a_{11} & a_{12} & . & . &. & a_{1n}  \\
+    a_{21} & a_{22} & . &. & . & 0  \\ 
+    0 & . & . &. & . & 0\\
+    0 & . & . &. & . & 0\\
+    0 & . & . &. & . & 0\\
+    0 & 0 & . &. & a_{n(n-1)} & a_{nn}  \\
+\end{bmatrix}
+\begin{bmatrix}
+    x_1(k) \\
+    x_2(k) \\
+    . \\
+    . \\
+    . \\
+    x_n(k)  
+\end{bmatrix}=
+\begin{bmatrix}
+    x_1(k+1) \\
+    x_2(k+1) \\
+    . \\
+    . \\
+    . \\
+    x_n(k+1) \\  
+\end{bmatrix}
+\end{align*}$$
+
+En donde la **diagonal principal** agrupa a todos los **coeficientes de permanencia**.
