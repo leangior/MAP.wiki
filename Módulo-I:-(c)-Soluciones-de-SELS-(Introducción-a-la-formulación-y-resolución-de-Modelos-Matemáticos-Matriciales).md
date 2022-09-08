@@ -1013,3 +1013,24 @@ $$\begin{align*}
 
 
 > La operación de este tipo de modelos constituye en la aplciación de una **transformación matricial lineal** $f(\mathbf{x}(k))$ de $R^n\to R^n$ (ver sección 1.5 *Transformaciones Matriciales*, en Álgebra Lineal de B. Kolman y D. Hill, para mayor información). Específicamente, la **matriz de transformación** está constituída por la **matriz de transición** **A** y dado un **vector de estados** $\mathbf{x}(k)$, para el $k$-ésimo intervalo, se puede detrminar el valor del vector de estados $\mathbf{x}(k+1)$, mediante el producto matricial entre **A** y $\mathbf{x}(k)$. En síntesis, la operación del sistema describe la evolución dinámica del vector de estados $\mathbf{x}(k)$,  a partir de un vector inicial $\mathbf{x}(0)$, en un sistema de referencias rectanglar (espacio) $N$-dimensional (considerando los $N$ estratos como los ejes).
+
+#### Modelo de Lefkovich para una población compuesta por N estratos etarios (ejemplo con N=3)
+
+El Modelo de Leslie, hemos visto, se formuló inicialmente para poblaciones con estructura de edades (esto es, cada componente está constituída por un intervalo etario, si bien a fin de generalizar se introdujo el concepto de estadio ontológico como componente). Sin embargo, la variable edad no necesariamente es la más importante si el objetivo perseguido es estudiar la evolución de muhcos organismos. Por ejemplo, en el caso de los insectos los individuos pasan por distintas etapas o estadios ontogenéticos:
+
+* Huevo
+* Larva
+* Crisálida / Pupa
+* Adulto
+
+Así, por ejemplo, **la tasa de supervivencia** puede estar **más influenciada por el estadio ontogenético que por la edad en sí misma**, lo mismo que la **tasa de reproducción** (cada etapa está caracterizada por una tasa de supervivencia y de reproducción particulares). Por ejemplo, la supervivencia de un escarabajo no depende de que tenga 3 o 6 meses, sino de que sea una larva o que se encuentre en la etapa adulta. 
+
+En 1965, L.P Lefkovich en su artículo *The study of population growth in organisms grouped by stages* propone un modelo que generaliza la matriz de Leslie, para poblaciones con estructura de tamaño, de estadios, etapas o mixtas. Así, el modelo de Lefkovich admite *permanencias* en un estadio entre pasos de cálculo o intervalos de tiempo (e.g. la residencia de una cohorte en un estadio puede ser mayor a la duración del $\Delta t$ del $k$-ésimo paso o intervalo de tiempo, los individuos de la primer componentes pueden reproducirse). Luego considerando una estructura de una población compuesta por 3 estadios ontológicos (e.g. como se hizo con los estratos etarios para el caso de Leslie), el esquema de este sistema más generalizable queda dado por el diagrama de flujo que se muestra en la Fig. 8.
+
+<p align="center">
+    <img src="Modelo3x3Lefkovich.png">
+
+<p align="center">
+    Fig.8  Diagrama de flujo de un modelo de Leftkovich para un sistema poblacional de 3 estadios ontológicos. En este caso, se permite que parte de la cohorte permaneza durante todo el intervalo de cálculo dentro del estrato en que se encontraba a inicios del mismo, indicándose mediante las tasas a_{ij}, con $j=i$ (la diagonal principal). En otras palabras, se admite un prorateo entre permanencia y movilidad para los supervivientes de la cohorte durante el intervalo de cálculo, dando lugar a considerar que no todos los individuos de la cohorte más anciana perezacan en el mismo. Asimismo, se admite la posibilidad o interpretación que los individuos de la cohorte más joven puedan reproducirse.
+
+</p>
