@@ -892,7 +892,7 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 
 Este tipo de modelo lineal $N$-dimensional de la dinámica poblaciones, con estas restricciones, se denomina **Modelo de Leslie** ([ver aquí](http://matematicaseducativas.blogspot.com/2019/08/modelo-de-poblacion-de-leslie.html)), en memoria de quien lo formulara por primera vez. Asimismo, dado que en las poblaciones sexuadas la cantidad de hembras es semejante a la de los machos y debido a que las hembras son en efecto quienes brindan nuevos individuos, el modelo suele formularse incialmente para la población de hembras.  
 
-#### Modelo de Leslie para una población compuesta por 3 estratos etarios
+#### Modelo de Leslie para una población compuesta por N estratos etarios (ejemplo con N=3)
 
 
 Para mostrar cómo formular una implementación del Modelo de Leslie, postulemos un ejemplo generalizable para un sistema relativamente simple, compuesto por 3 estratos etarios. De acuerdo a los principios establecidos precedentemente, la estructura del sistema quedaría dada como se muestra en la Fig. 7. 
