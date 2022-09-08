@@ -861,7 +861,9 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 
 <p align="center">
     [[https://github.com/leangior/MAP/blob/main/imgs/DinamicaLineal_N1.png]]{:height="36px" width="36px"}.
+</p>
 
+<p align="center">
     Fig.5 Ejemplos de sistemas dinámicos lineales en tiempo discreto, para distintos valores del coeficiente de crecimiento a, representando crecimiento exponencial, estabilidad y extinción/recesión exponencial (a=1.1,1 y 0.8, respectivamente)
 
 </p>
