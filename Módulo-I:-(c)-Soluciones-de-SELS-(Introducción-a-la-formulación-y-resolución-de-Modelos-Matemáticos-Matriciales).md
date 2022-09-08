@@ -860,10 +860,9 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 > Así por esto, en primer lugar, **el valor del coeficiente $a$ brinda la información necesaria para estimar qué tipo de evolución presentará el sistema** (superpoblación, estabilidad o extinción).
 
 <p align="center">
-
     [[https://github.com/leangior/MAP/blob/main/imgs/DinamicaLineal_N1.png]]
 
-    Fig.5 - Ejemplos de sistemas dinámicos lineales en tiempo discreto, para distintos valores del coeficiente de crecimiento a, representando crecimiento exponencial, estabilidad y extinción/recesión exponencial (a=1.1,1 y 0.8, respectivamente)
+    Fig.5 Ejemplos de sistemas dinámicos lineales en tiempo discreto, para distintos valores del coeficiente de crecimiento a, representando crecimiento exponencial, estabilidad y extinción/recesión exponencial (a=1.1,1 y 0.8, respectivamente)
 
 </p>
 
@@ -900,6 +899,6 @@ Para mostrar cómo formular este tipo de modelos, postulemos un ejemplo generali
 <p align="center">
     [[https://github.com/leangior/MAP/blob/main/imgs/Modelo3x3Leslie.png]]
 
-    Fig.6 - Diagrama de flujo de un modelo de Leslie para un sistema poblacional de 3 estratos. Eneste caso $m_i$ representa la tasa de mortalidad de los individuos presentes en el estrato $x_i$ entre los pasos de cálculo $k$ y $k + 1$. Luego, en cada caso transitará una proporción $(1 − m_i)$ de la población del estrato x_i al estrato x_{i+1}, entre el paso $k$ y el paso $k + 1$. Por otro lado, $r_i$ representa la tasa de reproducción de la población del estrato $x_i$ entre $k$ y $k + 1$, dando lugar al inicio del tránsito de una nueva cohorte
+    Fig.6  Diagrama de flujo de un modelo de Leslie para un sistema poblacional de 3 estratos. Eneste caso $m_i$ representa la tasa de mortalidad de los individuos presentes en el estrato $x_i$ entre los pasos de cálculo $k$ y $k + 1$. Luego, en cada caso transitará una proporción $(1 − m_i)$ de la población del estrato x_i al estrato x_{i+1}, entre el paso $k$ y el paso $k + 1$. Por otro lado, $r_i$ representa la tasa de reproducción de la población del estrato $x_i$ entre $k$ y $k + 1$, dando lugar al inicio del tránsito de una nueva cohorte
 
 </p>
