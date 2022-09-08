@@ -895,7 +895,7 @@ Este tipo de modelo lineal $N$-dimensional de la dinámica poblaciones, con esta
 ##### Ejemplo 2. Modelo de Leslie para una población compuesta por 3 estratos etarios
 
 
-Para mostrar cómo formular este tipo de modelos, postulemos un ejemplo generalizable para un sistema relativamente simple, compuesto por 3 estratos etarios, como se muestra en la Fig. 7. 
+Para mostrar cómo formular una implementación del Modelo de Leslie, postulemos un ejemplo generalizable para un sistema relativamente simple, compuesto por 3 estratos etarios. De acuerdo a los principios establecidos precedentemente, la estructura del sistema quedaría dada como se muestra en la Fig. 7. 
 
 
 <p align="center">
@@ -907,3 +907,11 @@ Para mostrar cómo formular este tipo de modelos, postulemos un ejemplo generali
     Fig.7  Diagrama de flujo de un modelo de Leslie para un sistema poblacional de 3 estratos. Eneste caso $m_i$ representa la tasa de mortalidad de los individuos presentes en el estrato $x_i$ entre los pasos de cálculo $k$ y $k + 1$. Luego, en cada caso transitará una proporción $(1 − m_i)$ de la población del estrato $x_i$ al estrato $x_{i+1}$, entre el paso $k$ y el paso $k + 1$. Por otro lado, $r_i$ representa la tasa de reproducción de la población del estrato $x_i$ entre $k$ y $k + 1$, dando lugar al inicio del tránsito de una nueva cohorte
 
 </p>
+
+Como se sabe, desde la óptica de **Teoría de Sistemas** y sus aplicaciones en Ecología y Cs Ambientales, entenderemos a todo sistema como un conjunto de **componentes** (en este caso los estratos etarios), caracterizadas cada una por **variables de estado** (en este caso, la población situada en cada componente a inicios del $k$-ésimo paso de cálculo), las cuales pueden variar de acuerdo a los **flujos de materia/energía entre las componentes** (en este caso el tránsito de cohortes, caracterizado por tasas de reproducción y mortalidad). 
+
+Por otro lado, para poder formalizar nuestro análisis:
+
+- Denotaremos como $x_{i}(k)$ a la población del $i$-ésimo estrato a inicios del $k$-ésimo paso de cálculo o intervalo temporal.
+
+- Denotaremos como $r_i$ a la tasa de reproducción de la $i$-ésimo estrato, esto es la cantidad de individuos por individuo que aporta la $i$-ésima componente o estrato a la  
