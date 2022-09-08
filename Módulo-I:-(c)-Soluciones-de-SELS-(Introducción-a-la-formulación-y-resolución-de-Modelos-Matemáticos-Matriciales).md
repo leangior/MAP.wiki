@@ -916,4 +916,4 @@ Por otro lado, para poder formalizar nuestro análisis:
 
 - En principio, denotaremos como $r_i$ a la tasa de reproducción del $i$-ésimo estrato, esto es la cantidad de individuos por individuo que aporta la $i$-ésima componente o estrato al primer estrato o componente.
 
-- En principio, denotaremos como $(1-m_i)$ a la tasa de supervivencia en tránsito de los individuos situados en el $i$-ésimo estrato al estrato posterior, durante el $k$-ésimo paso de cálculo o intervalo temporal, siendo $m_i$ la tasa de mortalidad del $i$-ésimo estrato o componente.  
+- En principio, denotaremos como $(1-m_i)$ a la tasa de supervivencia del tránsito de los individuos situados en el $i$-ésimo estrato (hacia el estrato posterior), durante el $k$-ésimo paso de cálculo o intervalo temporal, siendo $m_i$ la tasa de mortalidad del $i$-ésimo estrato o componente.  
