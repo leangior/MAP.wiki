@@ -966,7 +966,28 @@ $$\begin{align*}
 \end{bmatrix}
 \end{align*}$$
 
-Particularmente, en esta implemenatción el tipo de matriz de transición obtenida recibe el nombre de *Matriz de Leslie*.
+para simplificar la notación y poder extenderla a casos maś generales, se postula la siguiente igualdad:
+
+$$\begin{align*}
+\begin{bmatrix}
+    0 & r_2 & r_3  \\
+    (1-m_{1}) & 0 & 0 \\
+    0 & (1-m_{2}) & 0 
+\end{bmatrix}=
+\begin{bmatrix}
+    0 & a_{12} & a_{13}  \\
+    a_{21} & 0 & 0 \\
+    0 & a_{32} & 0 
+\end{bmatrix}
+\end{align*}$$
+
+La Matriz de la derecha se denotará como **A**. Luego, sus coeficientes $a_{ij}$ indicarán el aporte de individuos desde el $j$-ésimo estrato o estadio (columna) que contibuye a la población del i-ésimo estrato o estadio (fila), en cada paso de cálculo o intervalo temporal. Luego, la matriz **A** es una **matriz de transición** pues indica la dinámica del tránsito de individuos desde un estrato a otro, representados por las respectivas filas y columnas. 
+
+Luego, sea $\mathbf{x}(k)$ el vector columna compuesto por la cantidad de individuos en cada estrato o estadio en el $k$-ésimo intervalo (n-vector de estados del $k$-ésimo intervalo, considerando la población en cada uno de los $n$-estratos o estadios) y sea $\mathbf{x}(k+1)$ el vector de estados para el $(k+1)$-intervalo, **este tipo de sistema dinámico** queda descrito, en notación simplificada, mediante el **producto matricial**:
+
+$$\mathbf{Ax}(k)=\mathbf{x}(k+1)$$
+
+Particularmente, en esta implementación el tipo de matriz de transición obtenida recibe el nombre de *Matriz de Leslie*.
 
 A partir de este modelo $N$-dimenisonal y en comparación con el modelo Unidimensional, puede observarse:
 
