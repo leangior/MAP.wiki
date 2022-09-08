@@ -892,7 +892,9 @@ Este tipo de modelo lineal $N$-dimensional de la dinámica poblaciones, con esta
 
 > Ejemplo 2. Modelo de Leslie para una población compuesta por 3 estratos etarios
 
+
 Para mostrar cómo formular este tipo de modelos, postulemos un ejemplo generalizable para un sistema relativamente simple, compuesto por 3 estratos etarios, como se muestra en la Fig. 6. 
+
 
 <p align="center">
 
