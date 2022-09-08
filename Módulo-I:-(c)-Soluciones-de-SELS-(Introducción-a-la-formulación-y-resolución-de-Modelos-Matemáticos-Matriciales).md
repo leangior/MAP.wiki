@@ -857,8 +857,6 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 
 * Finalmente, si $0 < a < 1$ la población *decrecerá exponencialmente con asíntota horizontal 0* (extinción)
 
-> Así por esto, en primer lugar, **el valor del coeficiente $a$ brinda la información necesaria para estimar qué tipo de evolución presentará el sistema** (superpoblación, estabilidad o extinción).
-
 <p align="center">
     [[https://github.com/leangior/MAP/blob/main/imgs/DinamicaLineal_N1.png]]{:height="36px" width="36px"}.
 </p>
@@ -867,6 +865,8 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
     Fig.6 Ejemplos de sistemas dinámicos lineales en tiempo discreto, para distintos valores del coeficiente de crecimiento a, representando crecimiento exponencial, estabilidad y extinción/recesión exponencial (a=1.1,1 y 0.8, respectivamente)
 
 </p>
+
+> **Corolario**: **el valor del coeficiente $a$ brinda la información necesaria para estimar qué tipo de evolución presentará el sistema** (superpoblación, estabilidad o extinción).
 
 #### 1.B Caso N-dimensional
 
@@ -914,4 +914,6 @@ Por otro lado, para poder formalizar nuestro análisis:
 
 - Denotaremos como $x_{i}(k)$ a la población del $i$-ésimo estrato a inicios del $k$-ésimo paso de cálculo o intervalo temporal.
 
-- Denotaremos como $r_i$ a la tasa de reproducción de la $i$-ésimo estrato, esto es la cantidad de individuos por individuo que aporta la $i$-ésima componente o estrato a la  
+- En principio, denotaremos como $r_i$ a la tasa de reproducción del $i$-ésimo estrato, esto es la cantidad de individuos por individuo que aporta la $i$-ésima componente o estrato al primer estrato o componente.
+
+- En principio, denotaremos como $(1-m_i)$ a la tasa de supervivencia en tránsito de los individuos situados en el $i$-ésimo estrato al estrato posterior, durante el $k$-ésimo paso de cálculo o intervalo temporal, siendo $m_i$ la tasa de mortalidad del $i$-ésimo estrato o componente.  
