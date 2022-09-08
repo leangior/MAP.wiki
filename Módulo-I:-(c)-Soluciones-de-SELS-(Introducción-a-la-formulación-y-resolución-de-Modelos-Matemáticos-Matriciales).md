@@ -1028,7 +1028,7 @@ Así, por ejemplo, **la tasa de supervivencia** puede estar **más influenciada 
 En 1965, L.P Lefkovich en su artículo *The study of population growth in organisms grouped by stages* propone un modelo que generaliza la matriz de Leslie, para poblaciones con estructura de tamaño, de estadios, etapas o mixtas. Así, el modelo de Lefkovich admite *permanencias* en un estadio entre pasos de cálculo o intervalos de tiempo (e.g. la residencia de una cohorte en un estadio puede ser mayor a la duración del $\Delta t$ del $k$-ésimo paso o intervalo de tiempo, los individuos de la primer componentes pueden reproducirse). Luego considerando una estructura de una población compuesta por 3 estadios ontológicos (e.g. como se hizo con los estratos etarios para el caso de Leslie), el esquema de este sistema más generalizable queda dado por el diagrama de flujo que se muestra en la Fig. 8.
 
 <p align="center">
-    <img src="Modelo3x3Lefkovich.png">
+    [[https://github.com/leangior/MAP/blob/main/imgs/Modelo3x3Leslie.png]]
 
 <p align="center">
     Fig.8  Diagrama de flujo de un modelo de Leftkovich para un sistema poblacional de 3 estadios ontológicos. En este caso, se permite que parte de la cohorte permaneza durante todo el intervalo de cálculo dentro del estrato en que se encontraba a inicios del mismo, indicándose mediante las tasas a_{ij}, con $j=i$ (la diagonal principal). En otras palabras, se admite un prorateo entre permanencia y movilidad para los supervivientes de la cohorte durante el intervalo de cálculo, dando lugar a considerar que no todos los individuos de la cohorte más anciana perezacan en el mismo. Asimismo, se admite la posibilidad o interpretación que los individuos de la cohorte más joven puedan reproducirse.
