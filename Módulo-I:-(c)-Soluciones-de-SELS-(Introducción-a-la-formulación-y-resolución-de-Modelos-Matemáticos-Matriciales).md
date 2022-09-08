@@ -981,3 +981,35 @@ A partir de este modelo $N$-dimenisonal y en comparación con el modelo Unidimen
 $$\mathbf{A}^{n} \mathbf{x}(0)=\mathbf{x}(n)$$
 
 ya que los coeficientes tienen valor constante.
+
+Finalmente, extendiendo la generalización para cualquier **Modelo de Leslie** para una población compuesta con $n$ estratos o estadios, tendrá la siguiente estructura:
+
+$$\begin{align*}
+\begin{bmatrix}
+    0 & a_{12} & . & . &. & a_{1n}  \\
+    a_{21} & 0 & . &. & . & 0  \\ 
+    0 & . & . &. & . & 0\\
+    0 & . & . &. & . & 0\\
+    0 & . & . &. & . & 0\\
+    0 & 0 & . &. & a_{n(n-1)} & 0  \\
+\end{bmatrix}
+\begin{bmatrix}
+    x_1(k) \\
+    x_2(k) \\
+    . \\
+    . \\
+    . \\
+    x_n(k)  
+\end{bmatrix}=
+\begin{bmatrix}
+    x_1(k+1) \\
+    x_2(k+1) \\
+    . \\
+    . \\
+    . \\
+    x_n(k+1) \\  
+\end{bmatrix}
+\end{align*}$$
+
+
+> Este tipo de modelos constituye una transformación matricial lineal $f(\mathbf{x}(k))$ de $R^n\to R^n$. Esto es, la matriz de transformación está constituída por la matriz de transición **A** y dado un vector de estados $\mathbf{x}(k)$, apra el $k$-ésimo intervalo, se puede detrmianr el valor del vector de estados $\mathbf{x}(k+1)$, mediante el producto matricial entre **A** y $\mathbf{x}(k)$.
