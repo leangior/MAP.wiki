@@ -253,7 +253,7 @@ Para poder estimar las temperaturas, veremos que bien **podría formularse un si
 
 En esto último, de acuerdo a la *definición de media aritmética* (i.e. cociente entre la suma de valores y el número de elementos considerados), puede advertirse que **la interpolación de cualquiera de los valores** *T<sub>i</sub>* (con *i=1,2,3,4*) procediendo con la **media aritmética como criterio es en efecto una combinación lineal** de los valores de los 4 vecinos más próximos y, de ahí, **un método de interpolación lineal**. Además, al utilizar los 4 vecinos más próximos y tener que desarrollar 4 ecuaciones para la interpolación de cada uno de los valores *T<sub>i</sub>* (con *i=1,2,3,4*), queda claro que esto da lugar a un SEL de 4x4. 
 
-Por ejemplo, en principio se postulan las ecuaciones que definen la estimación en cada punto, en términos del valor medio de los 4 puntos maś próximos. Así, de acuerdo a la información disponible (métodos y datos) podemos establecer que las estimaciones serán:
+Por ejemplo, en principio se postulan las ecuaciones que definen la estimación en cada punto, en términos del valor medio de los 4 puntos más próximos. Así, de acuerdo a la información disponible (métodos y datos) podemos establecer que las estimaciones serán:
 
 $$\begin{align}
  T_1&=\dfrac{600+100+T_2+T_3}{4} \\
@@ -826,7 +826,7 @@ En Ecología y Cs. Ambientales este tipo de modelos se utilizan para la represen
 
 > A fin de complementar esta descripción teórica puede consultarse este [artículo](https://github.com/leangior/MAP/blob/main/docs/ResumenSistemasDinamicos.pdf), el cual forma parte de las fichas y apuntes de esta Comisión e incluye material de evaluación.
 
-Supongamos ***el crecimiento en el tiempo de una población de bacterias**, en un caldo de cultivo (aislado y sin intercambio con la frontera exterior). Asumiendo que los recursos son ilimitados, podría sostenerse la hipótesis que establece que esta población presentará una **tasa de reproducción con valor constante** $r$ (en individuos/individuo) y una **tasa de mortalidad con valor constante** $m$ (proporción de individuos que sobreviven durante el intervalo de cálculo, computada sobre la base de la población a inicios de este). 
+Supongamos **el crecimiento en el tiempo de una población de bacterias**, en un caldo de cultivo (aislado y sin intercambio con la frontera exterior). Asumiendo que los recursos son ilimitados, podría sostenerse la hipótesis que establece que esta población presentará una **tasa de reproducción con valor constante** $r$ (en individuos/individuo) y una **tasa de mortalidad con valor constante** $m$ (proporción de individuos que sobreviven durante el intervalo de cálculo, computada sobre la base de la población a inicios de este). 
 
 Luego, se sabe que el **crecimiento de la población** será igual a la **diferencia entre la cantidad nueva de individuos**, por reproducción de las bacterias, y la **cantidad de muertes**. En lenguaje matemático y reagrupando las tasas (coeficientes), se obtiene la siguiente expresión:
 
@@ -993,7 +993,7 @@ Particularmente, en esta implementación el tipo de matriz de transición obteni
 
 A partir de este modelo $N$-dimenisonal y en comparación con el modelo Unidimensional, puede observarse:
 
-* **La ecuación matricial es semejante a la expresióne escalar para el caso unidimensional**. En todo caso, **A** no es una magnitud escalar y no podremos realizar una inferencia direacta como se puede realizar a partir de la tasa *a*. 
+* **La ecuación matricial es semejante a la expresión escalar para el caso unidimensional**. En todo caso, **A** no es una magnitud escalar y no podremos realizar una inferencia direacta como se puede realizar a partir de la tasa *a*. 
 
 * Si la **matriz posee $n$ filas** (y por tanto, $n$ columnas), **el modelo consta de $n$ estratos o estadios ontogenéticos**.
 
