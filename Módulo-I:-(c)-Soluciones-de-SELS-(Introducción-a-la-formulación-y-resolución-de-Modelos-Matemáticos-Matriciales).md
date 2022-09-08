@@ -965,3 +965,19 @@ $$\begin{align*}
     x_3(k+1)  
 \end{bmatrix}
 \end{align*}$$
+
+Particularmente, en esta implemenatción el tipo de matriz de transición obtenida recibe el nombre de *Matriz de Leslie*.
+
+A partir de este modelo $N$-dimenisonal y en comparación con el modelo Unidimensional, puede observarse:
+
+* **La ecuación matricial es semejante a la expresióne escalar para el caso unidimensional**. En todo caso, **A** no es una magnitud escalar y no podremos realizar una inferencia direacta como se puede realizar a partir de la tasa *a*. 
+
+* Si la **matriz posee $n$ filas** (y por tanto, $n$ columnas), **el modelo consta de $n$ estratos o estadios ontogenéticos**.
+
+* En la **primera fila** se resumen las **tasas de reproducción**. Si se consideran las filas 2 en adelante, se observa el **desarrollo de una diagonal** (aquellas entradas con subíndices con $i+1=j$), la cual **resume las tasas de supervivencia en el tránsito de una cohorte en el sistema**.
+
+* Finalmente, es posible demostrar que dado un vector inicial de población $\mathbf{x}(0)$, debe cumplirse:
+
+$$\mathbf{A^nx}(0)=\mathbf{x}(n)$$
+
+ya que los coeficientes tienen valor constante.
