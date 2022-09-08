@@ -978,6 +978,6 @@ A partir de este modelo $N$-dimenisonal y en comparación con el modelo Unidimen
 
 * Finalmente, es posible demostrar que dado un vector inicial de población $\mathbf{x}(0)$, debe cumplirse:
 
-$$\mathbf{A^nx}(0)=\mathbf{x}(n)$$
+$$\mathbf{A^n x}(0)=\mathbf{x}(n)$$
 
 ya que los coeficientes tienen valor constante.
