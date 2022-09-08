@@ -1012,4 +1012,4 @@ $$\begin{align*}
 \end{align*}$$
 
 
-> Este tipo de modelos constituye una transformación matricial lineal $f(\mathbf{x}(k))$ de $R^n\to R^n$ (ver 1.5 *Transformacione Matriciales*, en Álgebra Lineal de B. Kolman y D. Hill). Esto es, la matriz de transformación está constituída por la matriz de transición **A** y dado un vector de estados $\mathbf{x}(k)$, apra el $k$-ésimo intervalo, se puede detrmianr el valor del vector de estados $\mathbf{x}(k+1)$, mediante el producto matricial entre **A** y $\mathbf{x}(k)$.
+> La operación de este tipo de modelos constituye en la aplciación de una **transformación matricial lineal** $f(\mathbf{x}(k))$ de $R^n\to R^n$ (ver sección 1.5 *Transformaciones Matriciales*, en Álgebra Lineal de B. Kolman y D. Hill, para mayor información). Específicamente, la **matriz de transformación** está constituída por la **matriz de transición** **A** y dado un **vector de estados** $\mathbf{x}(k)$, para el $k$-ésimo intervalo, se puede detrminar el valor del vector de estados $\mathbf{x}(k+1)$, mediante el producto matricial entre **A** y $\mathbf{x}(k)$.
