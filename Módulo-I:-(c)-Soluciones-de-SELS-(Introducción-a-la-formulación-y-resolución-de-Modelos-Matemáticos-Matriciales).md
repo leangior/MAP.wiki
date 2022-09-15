@@ -847,9 +847,9 @@ $$\begin{align*}
 a&=(r-m)
 \end{align*}$$
 
-Esto es, $a$ representa la **tasa de crecimiento efectivo**. Por esto mismo, puede deducirse que dado valor inicial $x(k=0)$, también expresado como $x(0)$ y conocidos los coeficientes  $r$ y $m$, consecuentemente, para el n-ésimo paso de cálculo, la población de bacterias será:
+Esto es, $a$ representa la **tasa de crecimiento efectivo**. Por esto mismo, puede deducirse que dado valor inicial $x(k=0)$, también expresado como $x(0)$ y conocidos los coeficientes  $r$ y $m$, consecuentemente, para el p-ésimo paso de cálculo, la población de bacterias será:
 
-$$a^nx(0)=x(n)$$
+$$a^px(0)=x(p)$$
 
 En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos lineales en tiempo discreto**. Asimismo, se podrá observar:
 
@@ -1134,3 +1134,7 @@ En donde:
 - $\mathbf{x(k)}$ es el $n$-vector (columna) de (distribución de) población, correspondiente al inicio del $k$-ésimo intervalo.
 
 - $\mathbf{x(k+1)}$ es el $n$-vector (columna) de (distribución de) población, correspondiente al inicio del $k+1$-ésimo intervalo.
+
+Luego, debido a que las tasas son constantes es fácil demostrar (por inducción) que:
+
+$$A^p x(0) = x(p) $$
