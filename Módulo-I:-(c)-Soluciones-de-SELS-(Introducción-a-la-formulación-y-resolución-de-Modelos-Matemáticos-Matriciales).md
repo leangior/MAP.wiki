@@ -1266,4 +1266,6 @@ $$\mathbf{\lambda}=(-2,0,4)$$
 
 el **autovalor dominante**, para este caso, es $\lambda_3=4$. 
 
-El **autovalor dominante** será el que brinde la información sobre la tendencia del sistema poblacional.
+> El **autovalor dominante** será el que brinde la **información sobre la tendencia del sistema poblacional**.
+
+Si el autovalor dominante $\lambda$>$1$ luego el sistema crecerá de forma exponencial. Si el autovalor dominante $\lambda$=$1$, el sistema tiende a estabilziarse en un vector de población constante. Finalmente si $0<$ $\lambda\<1$, el sistema se extingue exponencialmente.  
