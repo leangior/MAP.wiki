@@ -1223,6 +1223,47 @@ Brevemente, por definición un **sistema homogéneo** es todo aquel para el cual
 
 - Esta solución se denomina **solución trivial**, *puesto que es evidente*.
 
-Aun así, *un vector de población con todos sus elementos iguales a 0 no tiene significado alguno en la dinámica de poblaciones*, al menos que aun se sostenga el principio de generación espontánea, ya refutado en 1861 por el experimento de Pasteur. 
+Aun así, *un vector de población con todos sus elementos iguales a 0 no tiene significado alguno en la dinámica de poblaciones*, al menos que aun se sostenga el principio de generación espontánea, ya refutado en 1861 por el experimento de Pasteur (y ciertamente esta generacióne spontánea no tendría mucho de lineal!). 
 
-Por otro lado, se sabe que un sistema **compatible** puede ser **determinado o indeterminado**. Evidentemente, los **sistemas homogéneos son compatibles**. Esto último significa que el sistema puede tener más de una solución, ser indeterminado. Y, además, se sabe que el **cómputo del determinante** de la **matriz de coeficientes del sistema** permite inferir esto. En pocas palabras, **se sabe que si el valor del determinante es distinto de 0, el sistema es determinado**. Por otro lado, **si el valor es igual a 0**, el **sistema es indeterminado**.  
+Por otro lado, se sabe que un sistema **compatible** puede ser **determinado o indeterminado**. Evidentemente, los **sistemas homogéneos son compatibles**. Esto último significa que el sistema puede tener más de una solución, ser indeterminado. Y, además, se sabe que el **cómputo del determinante** de la **matriz de coeficientes del sistema** permite inferir esto. En pocas palabras, **se sabe que si el valor del determinante es distinto de 0, el sistema es determinado**. Por otro lado, **si el valor es igual a 0**, el **sistema es indeterminado**. 
+
+**En caso que el sistema sea indeterminado**, no tendrá una solución única, si no un conjunto de vectores solución en $R^n$. Todos los vectores que constituyen esta solución son los denominados **autovectores**. Luego, este es el caso de interés para nuestra aplicación científica. Así, se postula:
+
+$$det(\mathbf{B})=0$$
+
+Lo cual equivale a:
+
+$$det(\mathbf{A}-\mathbf{I_n}\lambda)=0$$
+
+Expandiendo la notación, esto es:
+
+$$
+\left|
+\begin{array}{cccccc}
+
+ a_{11} - \lambda & a_{12} & . & . & . &  a_{1n} \\
+ a_{21}  & a_{22} - \lambda & . & . & . &  a_{2n} \\
+ .  & . & . & . & . &  . \\
+.  & . & . & . & . &  . \\
+.  & . & . & . & . &  . \\
+a_{n1}  & a_{n2} & . & . & . &  a_{nn} - \lambda \\
+
+\end{array}
+\right|=0
+$$
+
+En donde $|\mathbf{A-I_n\lambda}|$ **representa la operación de cómputo del determinante** sobre la matriz $\mathbf{B}=\mathbf{A}-\mathbf{I_n}\lambda$. Además se puede notar que la diagonal principal está compuesta por la sustracción de $a_{ii}-\lambda$. Luego, para los modelos más simples que no admiten **coeficientes de permanencia**  (e.g. Modelo de Leslie), esta diagonal quedaría compuesta sólo por elementos con valor $-\lambda$.
+
+Aplicando las propiedades del cómputo de determinantes **puede verificarse que el desarrollo del cómputo del determinante en el miembro izquierdo de la ecuación conduce a un polinomio de grado n para $\lambda$, denominado polinomio característico**. Finalmente, como el miembro derecho es igual a 0, la labor consiste en hallar las *raíces* del polinomio característico. En consecuencia, el conjunto solución estará conformado por el vector de valores:
+
+$$\mathbf{\lambda}=(\lambda_1,\lambda_2,...,\lambda_n)$$
+
+Puesto que un polinomio de grado $n$ tiene a lo sumo $n$ soluciones reales.
+
+Además, se define como **autovalor dominante**, al elemento $\lambda_i$ de mayor valor absoluto. Así si, n=3 y:
+
+$$\mathbf{\lambda}=(-2,0,4)$$
+
+el **autovalor dominante**, para este caso, es $\lambda_3=4$. 
+
+El **autovalor dominante** será el que brinde la información sobre la tendencia del sistema poblacional.
