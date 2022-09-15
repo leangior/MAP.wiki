@@ -1141,6 +1141,6 @@ $$A^p x(0) = x(p) $$
 
 > Así, en primer lugar, podríamos observar que conocidos $\mathbf{A}$ y $x(0)$ es posible _operar_ el sistema incrementando el valor de $p$ y evaluar si la tendencia de $x(p)$ es de crecimiento (exponencial), estabilización hacia un valor constante en cada componente, o decrecimiento (exponencial).
 
-Asimismo, se ha visto que para el caso del sistema lineal más simple (unidimensional), $\mathbf{A}$ se reduce a un valor escalar $a$, el cual es la tasa de crecimiento. Luego, evaluando si $a$>$1$, si $a=1$ o si $0<a<1$, podía determinarse de forma analítica y robusta la tendencia del sistema. 
+Asimismo, se ha visto que para el caso del sistema lineal más simple (unidimensional), $\mathbf{A}$ se reduce a un valor escalar $a$, el cual es la tasa de crecimiento. Luego, evaluando si $a\>$1$, si $a=1$ o si $0<a<1$, podía determinarse de forma analítica y robusta la tendencia del sistema. 
 
 En consecuencia, podría advertirse primeramente que esto debiera poder deducirse de **la información presente en la matriz $\mathbf{A}$**
