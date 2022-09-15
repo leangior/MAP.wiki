@@ -872,7 +872,7 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 
 #### 1.B Caso N-dimensional
 
-* Supongamos que **una población que puede dividirse en $N$-distintos intervalos etarios o estadios ontogenéticos** (evolutivos)
+* Supongamos que **una población que puede dividirse en $n$-distintos intervalos etarios o estadios ontogenéticos** (evolutivos)
 
 * Supongamos que los **recursos disponibles** para la población, en principio son **ilimitados o no poseen efecto variable sobre la dinámica de población***.
 
@@ -892,7 +892,7 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 
     * Finalmente, cuando una **cohorte alcanza el último estrato** o estadios ontogenéticos **perece en su totalidad durante la duración del paso de cálculo**.
 
-Este tipo de modelo lineal $N$-dimensional de la dinámica poblaciones, con estas restricciones, se denomina **Modelo de Leslie** ([ver aquí](http://matematicaseducativas.blogspot.com/2019/08/modelo-de-poblacion-de-leslie.html)), en memoria de quien lo formulara por primera vez. Asimismo, dado que en las poblaciones sexuadas la cantidad de hembras es semejante a la de los machos y debido a que las hembras son en efecto quienes brindan nuevos individuos, el modelo suele formularse incialmente para la población de hembras.  
+Este tipo de modelo lineal $n$-dimensional de la dinámica poblaciones, con estas restricciones, se denomina **Modelo de Leslie** ([ver aquí](http://matematicaseducativas.blogspot.com/2019/08/modelo-de-poblacion-de-leslie.html)), en memoria de quien lo formulara por primera vez. Asimismo, dado que en las poblaciones sexuadas la cantidad de hembras es semejante a la de los machos y debido a que las hembras son en efecto quienes brindan nuevos individuos, el modelo suele formularse incialmente para la población de hembras.  
 
 #### Modelo de Leslie para una población compuesta por N estratos etarios (ejemplo con N=3)
 
@@ -991,7 +991,7 @@ $$\mathbf{Ax}(k)=\mathbf{x}(k+1)$$
 
 Particularmente, en esta implementación el tipo de matriz de transición obtenida recibe el nombre de *Matriz de Leslie*.
 
-A partir de este modelo $N$-dimenisonal y en comparación con el modelo Unidimensional, puede observarse:
+A partir de este modelo $n$-dimenisonal y en comparación con el modelo Unidimensional, puede observarse:
 
 * **La ecuación matricial es semejante a la expresión escalar para el caso unidimensional**. En todo caso, **A** no es una magnitud escalar y no podremos realizar una inferencia direacta como se puede realizar a partir de la tasa *a*. 
 
@@ -1035,11 +1035,11 @@ $$\begin{align*}
 \end{align*}$$
 
 
-> La operación de este tipo de modelos constituye en la aplicación de una **transformación matricial lineal** $f(\mathbf{x}(k))$ de $R^n\to R^n$ (ver sección 1.5 *Transformaciones Matriciales*, en Álgebra Lineal de B. Kolman y D. Hill, para mayor información). Específicamente, la **matriz de transformación** está constituída por la **matriz de transición** **A** y dado un **vector de estados** $\mathbf{x}(k)$, para el $k$-ésimo intervalo, se puede detrminar el valor del vector de estados $\mathbf{x}(k+1)$, mediante el producto matricial entre **A** y $\mathbf{x}(k)$. En síntesis, la operación del sistema describe la evolución dinámica del vector de estados $\mathbf{x}(k)$,  a partir de un vector inicial $\mathbf{x}(0)$, en un sistema de referencias rectanglar (espacio) $N$-dimensional (considerando los $N$ estratos como los ejes).
+> La operación de este tipo de modelos constituye en la aplicación de una **transformación matricial lineal** $f(\mathbf{x}(k))$ de $R^n\to R^n$ (ver sección 1.5 *Transformaciones Matriciales*, en Álgebra Lineal de B. Kolman y D. Hill, para mayor información). Específicamente, la **matriz de transformación** está constituída por la **matriz de transición** **A** y dado un **vector de estados** $\mathbf{x}(k)$, para el $k$-ésimo intervalo, se puede detrminar el valor del vector de estados $\mathbf{x}(k+1)$, mediante el producto matricial entre **A** y $\mathbf{x}(k)$. En síntesis, la operación del sistema describe la evolución dinámica del vector de estados $\mathbf{x}(k)$,  a partir de un vector inicial $\mathbf{x}(0)$, en un sistema de referencias rectanglar (espacio) $n$-dimensional (considerando los $n$ estratos como los ejes).
 
 #### Modelo de Lekovich para una población compuesta por N estratos etarios (ejemplo con N=3)
 
-El Modelo de Leslie, hemos visto, se formuló inicialmente para poblaciones con estructura de edades (esto es, cada componente está constituída por un intervalo etario, si bien a fin de generalizar se introdujo el concepto de estadio ontológico como componente). Sin embargo, la variable edad no necesariamente es la más importante si el objetivo perseguido es estudiar la evolución de muhcos organismos. Por ejemplo, en el caso de los insectos los individuos pasan por distintas etapas o estadios ontogenéticos:
+El Modelo de Leslie, hemos visto, se formuló inicialmente para poblaciones con estructura de edades (esto es, cada componente está constituída por un intervalo etario, si bien a fin de generalizar se introdujo el concepto de estadio ontológico como componente). Sin embargo, la variable edad no necesariamente es la más importante si el objetivo perseguido es estudiar la evolución de muchos organismos. Por ejemplo, en el caso de los insectos los individuos pasan por distintas etapas o estadios ontogenéticos:
 
 * Huevo
 * Larva
@@ -1068,7 +1068,7 @@ $$\begin{align*}
 \end{matrix}
 \end{align*}$$
 
-> Los valores 0, en las componentes o estadios 2,...,$N$ se corresponden con el hecho que el tránsito siempre es hacia el estadio posterior. 
+> Los valores 0, en las componentes o estadios 2,...,$n$ se corresponden con el hecho que el tránsito siempre es hacia el estadio posterior. 
 
 Luego, la expresión del SEL como **producto matricial** es  (verifique):
 
@@ -1090,7 +1090,7 @@ $$\begin{align*}
 \end{bmatrix}
 \end{align*}$$
 
-Pudiéndose generalizar para $N$ estadios ontológicos mediante (verifique):
+Pudiéndose generalizar para $n$ estadios ontológicos mediante (verifique):
 
 $$\begin{align*}
 \begin{bmatrix}
@@ -1123,6 +1123,7 @@ En donde la **diagonal principal** agrupa a todos los **coeficientes de permanen
 
 #### Análisis de la dinámica de sistemas lineales (Ecología de poblaciones)
 
-Hemos visto que si para una población (*sistema*), dividida en $N$-estratos/clases/estadios, las tasas de reproducción y mortalidad son constantes (*coeficientes*), y además se suponen nulos o sin efectos los fenómenos de frontera (i.e. migraciones), mediante la representación gráfica del sistema (**identificación/visualización**), dando cuenta del fenómeno de tránsito de una cohorte (tasas de supervivencia entre clases/componentes) o de la reproducción de estas (e iniciando nuevos tránsitos), es posible obtener un **SEL de NXN**, el cual puede representarse mediante el producto matricial:
+Hemos visto que si para una población (*sistema*), dividida en $n$-estratos/clases/estadios, las tasas de reproducción y mortalidad son constantes (*coeficientes*), y además se suponen nulos o sin efectos los fenómenos de frontera (i.e. migraciones), mediante la representación gráfica del sistema (**identificación/visualización**), dando cuenta del fenómeno de tránsito de una cohorte (tasas de supervivencia entre clases/componentes) o de la reproducción de estas (e iniciando nuevos tránsitos), es posible obtener un **SEL de nxn**, el cual puede representarse mediante el producto matricial:
 
 $$\mathbf{Ax(k)}=\mathbf{x(k+1)}$$
+
