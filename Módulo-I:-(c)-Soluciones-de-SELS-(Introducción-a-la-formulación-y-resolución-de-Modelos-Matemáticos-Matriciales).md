@@ -1170,8 +1170,8 @@ $$\sum_{i=1}^n{x_i(k)}=x_t (k)$$
 
 > De ahí que **cada elemento del vector representa a la fracción de la población total que le corresponde a cada clase/estrato/estadio** en dicho intervalo (i.e. *la distribución de población en dicho intervalo*). 
 
-Aquí, surge otro posible interrogante de interés en Ecología:
+Surge otro posible interrogante de interés en Ecología:
 
-- ¿A partir de algún $p$ intervalo temporal es posible que $\mathbf{\rho(p)}$ se estabilice, si bien $\mathbf{x(k)}$ puede continuar creciendo, estable o disminuyendo?
+- ¿A partir de algún valor $k$ de intervalo temporal es posible observar que $\mathbf{\rho(k)}$ se estabilice, si bien $\mathbf{x(k)}$ puede continuar creciendo, estable o disminuyendo?
 
 para responder a la primer pregunta, debe introducirse el concepto de **autovalor** $\lambda$ y su técnica de cómputo. Para responder el último interrogante debe introducirse el concepto de **autovector**.  
