@@ -1264,4 +1264,44 @@ el **autovalor dominante**, para este caso, es $\lambda_3=4$.
 
 > El **autovalor dominante** será el que brinde la **información sobre la tendencia del sistema poblacional**.
 
-Si el autovalor dominante $\lambda\>1$ luego el sistema crecerá de forma exponencial. Si el autovalor dominante $\lambda=1$, el sistema tiende a estabilziarse en un vector de población constante. Finalmente si $0<$ $\lambda\<1$, el sistema se extingue exponencialmente.  
+**COROLARIO**
+
+> Si el autovalor dominante $\lambda\>1$ luego el sistema crecerá de forma exponencial. Si el autovalor dominante $\lambda=1$, el sistema tiende a estabilziarse en un vector de población constante. Finalmente si $0<$ $\lambda\<1$, el sistema se extingue exponencialmente.
+
+#### Ejemplos Teóricos
+
+Consideremos un sistema población que se ajusta al modelo de Leslie y está compuesto por 3 clases. En su forma matricial, puede expresarse mediante:
+
+$$\begin{bmatrix}
+0 & a_{12} & a_{13} \\
+a_{21} & 0 & 0 \\
+0 & a_{32} & 0 \\
+\end{bmatrix}
+\begin{bmatrix}
+x_{1}(k) \\
+x_{2}(k) \\
+x_{3}(k) \\
+\end{bmatrix}=
+\begin{bmatrix}
+x_{1}(k+1) \\
+x_{2}(k+1) \\
+x_{3}(k+1) \\
+\end{bmatrix}$$
+
+Luego, se desarrolla la ecuación $det(\mathbf{A}-\mathbf{I_n}\lambda)=0$, expandiendo esto es:
+ 
+ $$\left|
+\begin{array}{ccc}
+ -\lambda & a_{12} & a_{13} \\
+ a_{21} &  - \lambda & 0 \\
+0  & a_{32} & -\lambda  \\
+\end{array}
+\right|=0$$
+
+Aplicando las propiedades del cómputo de determinantes se obtiene el polinomio característico para este tipo de sistema (Leslie, 3x3, verifique):
+
+$$− \lambda^3 + \lambda a_{12} a_{21} + a_{13} a_{21} a_{32} = 0 $$
+
+Asimismo, para el caso de un sistema poblacional de 3 estadios ontogenéticos que se ajuste al modelo de Lefkovich puede observarse que el polinomio característico queda dado por:
+
+$$ − \lambda^3 + ( a_{11} + a_{22} + a_{33} ) \lambda^2 + ( a_{12} a_{21} − a_{11} a_{22} − a_{11} a_{33} − a_{22} a_{33} ) \lambda + a_{13} a_{21} a_{32} + a_{11} a_{22} a_{33} − a_{12} a_{21} a_{33} = 0 $$  
