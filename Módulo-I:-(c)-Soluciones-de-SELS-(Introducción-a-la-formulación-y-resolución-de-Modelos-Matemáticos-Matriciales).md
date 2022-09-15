@@ -1229,7 +1229,7 @@ Por otro lado, se sabe que un sistema **compatible** puede ser **determinado o i
 
 **En caso que el sistema sea indeterminado**, no tendrá una solución única, si no un conjunto de vectores solución en $R^n$. Todos los vectores que constituyen esta solución son los denominados **autovectores**. Luego, este es el caso de interés para nuestra aplicación científica. Así, se postula:
 
-$$det(\mathbf{B})=0$$
+$$det(\mathbf{B})=\mathbf{0}$$
 
 Lo cual equivale a:
 
@@ -1310,6 +1310,6 @@ Finalmente, se procede hallando las raíces o conjunto solución del polinomio c
 
 > Consecuentemente, los pasos a seguir consisten en:
   > - **Identificar la estructura** del Sistema Poblacional (tipo Leslie, Tipo Lefkovich)
- > - **Formular el sistema dinámico** $$\mathbf{Ax(k)}=\mathbf{Ax(k+1)}$$
+ > - **Formular el sistema dinámico** $$\mathbf{Ax(k)}=\mathbf{x(k+1)}$$
  > - Obtener el **polinomio característico mediante el desarrollo del determinante** en la ecuación $$det(\mathbf{A}-\mathbf{I_n}\lambda)=0$$
  > - Hallar el **conjunto solución del polinomio característico** y **evaluar** el valor del **autovalor dominante**.
