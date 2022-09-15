@@ -1145,9 +1145,8 @@ Asimismo, se ha visto que para el caso del sistema lineal más simple (unidimens
 
 En consecuencia, podría advertirse primeramente que esto también debiera poder deducirse de **la información presente en la matriz $\mathbf{A}$** de dimensiones $nxn$
 
-#### Concepto de autovalor (autovector)
 
-A continuación, podríamos formular los siguientes interrogantes a partir de aquello que se viene observando:
+Consecuentemente, podríamos formular los siguientes interrogantes a partir de aquello que se viene observando:
 
 - ¿Existirá alguna magnitud escalar $\lambda$, que pueda computarse a partir de los datos e información presentes en la matriz $\mathbf{A}$ y que permita establecer cuál es la tendencia de crecimiento para un sistema en particular?
 
@@ -1175,3 +1174,38 @@ Surge otro posible interrogante de interés en Ecología:
 - ¿A partir de algún valor $k$ de intervalo temporal es posible observar que $\mathbf{\rho(k)}$ se estabilice, si bien $\mathbf{x(k)}$ puede continuar creciendo, estable o disminuyendo?
 
 para responder a la primer pregunta, debe introducirse el concepto de **autovalor** $\lambda$ y su técnica de cómputo. Para responder el último interrogante debe introducirse el concepto de **autovector**.  
+
+#### Concepto de autovalor (autovector)
+
+Sea $$\mathbf{Ax(k)}=\mathbf{x(k+1)}$$
+
+Un modelo matricial que describe la dinámica poblacional para un sistema de $n$ estratos o clases (etarias u ontogenéticas), con tasas de reproducción y supervivencia constantes, así como eventualmente de permanencia. Si este sistema tiende al crecimiento o decrecimiento monótono o a la estabilidad, luego para un valor arbitrario $k$, relativamente elevado, se podría observar que:
+
+$$\mathbf{Ax(k)}=\lambda \mathbf{x(k)}$$
+
+Igualando ambas expresiones se obtiene:
+
+$$\lambda \mathbf{x(k)}=\mathbf{x(k+1)}$$
+
+> Concluyendo que el valor $\lambda$ cumplirá exactamente la misma función que el valor $a$ del caso más simple. Esto es, $\lambda$ representa la **tasa constante de crecimiento que el sistema alcanzará a partir de algún momento $\Delta t k$**, al respecto del inicio de la operación, **aspecto propio la linealidad**.  
+
+La magnitud $\lambda$ se denomina **autovalor dominante** del sistema dinámico lineal. Para su cálculo se debe recurrir a principios básicos del Álgebra de Matrices. En primer lugar, se sabe que:
+
+$$\mathbf{Ax(k)}=\lambda \mathbf{x(k)}$$
+
+Luego, realizando las operaciones pertinentes, la igualdad es equivalente a:
+
+$$\mathbf{Ax(k)}-\lambda \mathbf{x(k)}=0$$
+
+Aplicando propiedades fundamentales del Álgebra de Matrices, considerando $\mathbf{x(k)}$ como factor común, se puede postular (verifique):
+
+$$\begin{align*}
+\mathbf{Ax(k)}-\lambda \mathbf{x(k)}&=\mathbf{I_n}[\mathbf{Ax(k)}-\lambda \mathbf{x(k)}] \\ \\
+\mathbf{I_n}[\mathbf{Ax(k)}-\lambda \mathbf{x(k)}]&=\mathbf{I_n}\mathbf{Ax(k)}-\mathbf{I_n}\lambda \mathbf{x(k)} \\ \\
+\mathbf{I_n}\mathbf{Ax(k)}-\mathbf{I_n}\lambda \mathbf{x(k)}&=\mathbf{Ax(k)}-\mathbf{I_n}\lambda \mathbf{x(k)}
+\end{align*}$$
+
+Finalmente, reagrupando e igualando con la expresión precedente, puede demostrarse que:
+
+$$[\mathbf{Ax}-\mathbf{I_n}\lambda]\mathbf{x(k)}=0$$
+
