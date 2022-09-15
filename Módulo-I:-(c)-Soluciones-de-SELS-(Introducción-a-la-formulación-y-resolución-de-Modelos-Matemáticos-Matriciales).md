@@ -1135,6 +1135,12 @@ En donde:
 
 - $\mathbf{x(k+1)}$ es el $n$-vector (columna) de (distribución de) población, correspondiente al inicio del $k+1$-ésimo intervalo.
 
-Luego, debido a que las tasas son constantes es fácil demostrar (por inducción) que:
+Luego, debido a que las tasas son constantes es fácil demostrar (por inducción) que si se conocen los valores de los elementos de $\mathbf{A}$ y un vector inicial de población $\mathbf{x(0)}$, el vector de población correspondiente al p-ésimo paso queda dado mediante:
 
 $$A^p x(0) = x(p) $$
+
+> Así, en primer lugar, podríamos observar que conocidos $\mathbf{A}$ y $x(0)$ es posible _operar_ el sistema incrementando el valor de $p$ y evaluar si la tendencia de $x(p)$ es de crecimiento (exponencial), estabilización hacia un valor constante en cada componente, o decrecimiento (exponencial).
+
+Asimismo, se ha visto que para el caso del sistema lineal más simple (unidimensional), $\mathbf{A}$ se reduce a un valor escalar $a$, el cual es la tasa de crecimiento. Luego, evaluando si $a$>$1$, si $a=1$ o si $0<a<1$, podía determinarse de forma analítica y robusta la tendencia del sistema. 
+
+En consecuencia, podría advertirse primeramente que esto debiera poder deducirse de **la información presente en la matriz $\mathbf{A}$**
