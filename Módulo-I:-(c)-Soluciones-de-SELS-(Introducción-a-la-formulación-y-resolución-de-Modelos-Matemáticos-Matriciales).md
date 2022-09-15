@@ -1127,3 +1127,10 @@ Hemos visto que si para una población (*sistema*), dividida en $n$-estratos/cla
 
 $$\mathbf{Ax(k)}=\mathbf{x(k+1)}$$
 
+En donde:
+
+- $\mathbf{A}$ es la matriz de transición, aquella que informa la proporción de individuos que la j-ésima clase aportará a la i-ésima clase (entradas [$a_{ij}$]), entre los intervalos temporales $k$ y $k+1$. Ya sea mediante la reproducción y generación de una nueva cohorte o por el tránsito de una cohorte.
+
+- $\mathbf{x(k)}$ es el $n$-vector (columna) de (distribución de) población, correspondiente al inicio del $k$-ésimo intervalo.
+
+- $\mathbf{x(k+1)}$ es el $n$-vector (columna) de (distribución de) población, correspondiente al inicio del $k+1$-ésimo intervalo.
