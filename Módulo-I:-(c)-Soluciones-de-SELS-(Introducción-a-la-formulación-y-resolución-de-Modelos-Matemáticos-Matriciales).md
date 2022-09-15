@@ -1200,11 +1200,13 @@ $$\mathbf{Ax(k)}-\lambda \mathbf{x(k)}=0$$
 Aplicando propiedades fundamentales del Álgebra de Matrices, considerando $\mathbf{x(k)}$ como factor común, se puede postular (verifique):
 
 $$\begin{align*}
-\mathbf{Ax(k)}-\lambda \mathbf{x(k)}&=\mathbf{I_n}[\mathbf{Ax(k)}-\lambda \mathbf{x(k)}] \\ \\
+\mathbf{Ax(k)}-\lambda \mathbf{x(k)}&=\mathbf{I_n}[\mathbf{Ax(k)}-\lambda \mathbf{x(k)}] 
 \end{align*}$$
+
 $$\begin{align*}
-\mathbf{I_n}[\mathbf{Ax(k)}-\lambda \mathbf{x(k)}]&=\mathbf{I_n}\mathbf{Ax(k)}-\mathbf{I_n}\lambda \mathbf{x(k)} \\ \\
+\mathbf{I_n}[\mathbf{Ax(k)}-\lambda \mathbf{x(k)}]&=\mathbf{I_n}\mathbf{Ax(k)}-\mathbf{I_n}\lambda \mathbf{x(k)} 
 \end{align*}$$
+
 $$\begin{align*}
 \mathbf{I_n}\mathbf{Ax(k)}-\mathbf{I_n}\lambda \mathbf{x(k)}&=\mathbf{Ax(k)}-\mathbf{I_n}\lambda \mathbf{x(k)}
 \end{align*}$$
@@ -1213,3 +1215,14 @@ Finalmente, reagrupando e igualando con la expresión precedente, puede demostra
 
 $$[\mathbf{Ax}-\mathbf{I_n}\lambda]\mathbf{x(k)}=0$$
 
+Esto constituye un **sistema homogéneo** $\mathbf{Bx}=\mathbf{0}$, con matriz de coeficientes $\mathbf{B}=[\mathbf{Ax}-\mathbf{I_n}\lambda]$. 
+
+Brevemente, por definición un **sistema homogéneo** es todo aquel para el cual todos los elementos del vector de términos independientes adquieren valor 0. Asimismo, los **sistemas homogéneos** presentan la siguiente propiedad:
+
+- Siempre tienen al menos una solución, puesto que si $\mathbf{x(k)}=(0,0,...,0)=\mathbf{0}$ (todos sus elementos valen 0), se satisface la condición establecida en el sistema (verifique!). 
+
+- Esta solución se denomina **solución trivial**, *puesto que es evidente*.
+
+Aun así, *un vector de población con todos sus elementos iguales a 0 no tiene significado alguno en la dinámica de poblaciones*, al menos que aun se sostenga el principio de generación espontánea, ya refutado en 1861 por el experimento de Pasteur. 
+
+Por otro lado, se sabe que un sistema **compatible** puede ser **determinado o indeterminado**. Evidentemente, los **sistemas homogéneos son compatibles**. Esto último significa que el sistema puede tener más de una solución, ser indeterminado. Y, además, se sabe que el **cómputo del determinante** de la **matriz de coeficientes del sistema** permite inferir esto. En pocas palabras, **se sabe que si el valor del determinante es distinto de 0, el sistema es determinado**. Por otro lado, **si el valor es igual a 0**, el **sistema es indeterminado**.  
