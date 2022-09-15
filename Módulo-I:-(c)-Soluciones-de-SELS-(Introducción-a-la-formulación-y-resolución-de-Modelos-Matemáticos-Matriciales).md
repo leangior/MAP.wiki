@@ -1311,5 +1311,5 @@ Finalmente, se procede hallando las raíces o conjunto solución del polinomio c
 > Consecuentemente, los pasos a seguir consisten en:
   > - Identificar la estructura del Sistema Poblacional (tipo Leslie, Tipo Lefkovich)
  > - Formular el sistema dinámico $\mathbf{Ax(k)}=\mathbf{Ax(k+1)}
- > - Obtener el polinomio característico mediante el desarrollo del determinante en la ecuación $det(\mathbf{A}-\mathbf{I_n}\lambda)=0$
+ > - Obtener el polinomio característico mediante el desarrollo del determinante en la ecuación $$det(\mathbf{A}-\mathbf{I_n}\lambda)=0$$
  > - Hallar el **conjunto solución del polinomio característico** y **evaluar** el valor del **autovalor dominante**.
