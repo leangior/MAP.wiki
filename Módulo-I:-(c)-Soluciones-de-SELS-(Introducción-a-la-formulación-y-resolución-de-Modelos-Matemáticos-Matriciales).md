@@ -1121,7 +1121,7 @@ $$\begin{align*}
 
 En donde la **diagonal principal** agrupa a todos los **coeficientes de permanencia**.
 
-#### Análisis de la dinámica de sistemas lineales (Ecología de poblaciones)
+### Análisis de la dinámica de sistemas lineales (Ecología de poblaciones)
 
 Hemos visto que si para una población (*sistema*), dividida en $n$-estratos/clases/estadios, las tasas de reproducción y mortalidad son constantes (*coeficientes*), y además se suponen nulos o sin efectos los fenómenos de frontera (i.e. migraciones), mediante la representación gráfica del sistema (**identificación/visualización**), dando cuenta del fenómeno de tránsito de una cohorte (tasas de supervivencia entre clases/componentes) o de la reproducción de estas (e iniciando nuevos tránsitos), es posible obtener un **SEL de nxn**, el cual puede representarse mediante el producto matricial:
 
@@ -1131,9 +1131,9 @@ En donde:
 
 - $\mathbf{A}$ es la matriz de transición, aquella que informa la proporción de individuos que la j-ésima clase aportará a la i-ésima clase (entradas [$a_{ij}$]), entre los intervalos temporales $k$ y $k+1$. Ya sea mediante la reproducción y generación de una nueva cohorte o por el tránsito de una cohorte.
 
-- $\mathbf{x(k)}$ es el $n$-vector (columna) de (distribución de) población, correspondiente al inicio del $k$-ésimo intervalo.
+- $\mathbf{x(k)}$ es el $n$-vector (columna) de población, correspondiente al inicio del $k$-ésimo intervalo.
 
-- $\mathbf{x(k+1)}$ es el $n$-vector (columna) de (distribución de) población, correspondiente al inicio del $k+1$-ésimo intervalo.
+- $\mathbf{x(k+1)}$ es el $n$-vector (columna) de población, correspondiente al inicio del $k+1$-ésimo intervalo.
 
 Luego, debido a que las tasas son constantes es fácil demostrar (por inducción) que si se conocen los valores de los elementos de $\mathbf{A}$ y un vector inicial de población $\mathbf{x(0)}$, el vector de población correspondiente al p-ésimo paso queda dado mediante:
 
@@ -1141,6 +1141,31 @@ $$A^p x(0) = x(p) $$
 
 > Así, en primer lugar, podríamos observar que conocidos $\mathbf{A}$ y $x(0)$ es posible _operar_ el sistema incrementando el valor de $p$ y evaluar si la tendencia de $x(p)$ es de crecimiento (exponencial), estabilización hacia un valor constante en cada componente, o decrecimiento (exponencial).
 
-Asimismo, se ha visto que para el caso del sistema lineal más simple (unidimensional), $\mathbf{A}$ se reduce a un valor escalar $a$, el cual es la tasa de crecimiento. Luego, evaluando si $a\>$1$, si $a=1$ o si $0<a\<1$, podía determinarse de forma analítica y robusta la tendencia del sistema. 
+Asimismo, se ha visto que para el caso del sistema lineal más simple (unidimensional), $\mathbf{A}$ se reduce a un valor escalar $a$, el cual es la tasa de crecimiento. Luego, evaluando si $a\>$1$, si $a=1$ o si $0\<$ $a\<1$, puede determinarse de forma analítica y robusta la tendencia del sistema. 
 
-En consecuencia, podría advertirse primeramente que esto debiera poder deducirse de **la información presente en la matriz $\mathbf{A}$**
+En consecuencia, podría advertirse primeramente que esto también debiera poder deducirse de **la información presente en la matriz $\mathbf{A}$** de dimensiones $nxn$
+
+#### Concepto de autovalor (autovector)
+
+A continuación, podríamos formular los siguientes interrogantes a partir de aquello que se viene observando:
+
+- ¿Existirá alguna magnitud escalar $\lambda$, que pueda computarse a partir de los datos e información presentes en la matriz $\mathbf{A}$ y que permita establecer cuál es la tendencia de crecimiento para un sistema en particular?
+
+- Además, si se representa a la distribución de población en el k-ésimo intervalo mediante el $n$-vector:
+
+$$\mathbf{\rho(k)}=
+\begin{bmatrix}
+\dfrac{x_1(k)}{x_t(k)} \\ \\
+\dfrac{x_2(k)}{x_t(k)} \\ \\
+. \\ 
+. \\ 
+. \\ 
+\dfrac{x_n(k)}{x_t(k)} \\ \\
+\end{bmatrix}
+$$
+
+en donde $x_t(k)$ es la población total del sistema para el k-ésimo intervalo definida mediante la operación:
+
+$$\sum_{i=1}^n{x_i(k)}=x_t (k)$$
+
+y de ahí que **cada elemento del vector representa a la fracción de la población total que le corresponde a cada clase/estrato/estadio** en dicho intervalo (i.e. *la distribución de población en dicho intervalo*). 
