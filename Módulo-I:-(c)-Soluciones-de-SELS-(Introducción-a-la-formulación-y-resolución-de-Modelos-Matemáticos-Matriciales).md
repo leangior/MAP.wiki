@@ -1120,3 +1120,9 @@ $$\begin{align*}
 \end{align*}$$
 
 En donde la **diagonal principal** agrupa a todos los **coeficientes de permanencia**.
+
+#### Análisis de la dinámica de sistemas lineales (Ecología de poblaciones)
+
+Hemos visto que si para una población (*sistema*), dividida en $N$-estratos/clases/estadios, las tasas de reproducción y mortalidad son constantes (*coeficientes*), y además se suponen nulos o sin efectos los fenómenos de frontera (i.e. migraciones), mediante la representación gráfica del sistema (**identificación/visualización**), dando cuenta del fenómeno de tránsito de una cohorte (tasas de supervivencia entre clases/componentes) o de la reproducción de estas (e iniciando nuevos tránsitos), es posible obtener un **SEL de NXN**, el cual puede representarse mediante el producto matricial:
+
+$$\mathbf{Ax(k)}=\mathbf{x(k+1)}$$
