@@ -1213,9 +1213,9 @@ $$\begin{align*}
 
 Finalmente, reagrupando e igualando con la expresión precedente, puede demostrarse que:
 
-$$[\mathbf{Ax}-\mathbf{I_n}\lambda]\mathbf{x(k)}=0$$
+$$(\mathbf{A}-\mathbf{I_n}\lambda)\mathbf{x(k)}=0$$
 
-Esto constituye un **sistema homogéneo** $\mathbf{Bx}=\mathbf{0}$, con matriz de coeficientes $\mathbf{B}=[\mathbf{Ax}-\mathbf{I_n}\lambda]$. 
+Esto constituye un **sistema homogéneo** $\mathbf{Bx}=\mathbf{0}$, con matriz de coeficientes $\mathbf{B}=(\mathbf{A}-\mathbf{I_n}\lambda)$. 
 
 Brevemente, por definición un **sistema homogéneo** es todo aquel para el cual todos los elementos del vector de términos independientes adquieren valor 0. Asimismo, los **sistemas homogéneos** presentan la siguiente propiedad:
 
