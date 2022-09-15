@@ -1201,7 +1201,11 @@ Aplicando propiedades fundamentales del Álgebra de Matrices, considerando $\mat
 
 $$\begin{align*}
 \mathbf{Ax(k)}-\lambda \mathbf{x(k)}&=\mathbf{I_n}[\mathbf{Ax(k)}-\lambda \mathbf{x(k)}] \\ \\
+\end{align*}$$
+$$\begin{align*}
 \mathbf{I_n}[\mathbf{Ax(k)}-\lambda \mathbf{x(k)}]&=\mathbf{I_n}\mathbf{Ax(k)}-\mathbf{I_n}\lambda \mathbf{x(k)} \\ \\
+\end{align*}$$
+$$\begin{align*}
 \mathbf{I_n}\mathbf{Ax(k)}-\mathbf{I_n}\lambda \mathbf{x(k)}&=\mathbf{Ax(k)}-\mathbf{I_n}\lambda \mathbf{x(k)}
 \end{align*}$$
 
