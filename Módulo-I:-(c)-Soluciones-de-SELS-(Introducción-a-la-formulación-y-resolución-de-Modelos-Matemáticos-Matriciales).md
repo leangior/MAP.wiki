@@ -1309,7 +1309,7 @@ $$ − \lambda^3 + ( a_{11} + a_{22} + a_{33} ) \lambda^2 + ( a_{12} a_{21} − 
 Finalmente, se procede hallando las raíces o conjunto solución del polinomio característico de grado $n$. El autovalor dominante será el que permitirá establecer si la tendencia es de crecimiento exponencial, estabilización o extinción exponencial. En pocas palabras, el **autovalor dominante** $\lambda$ es la tasa de crecimiento del sistema evaluado.
 
 > Consecuentemente, los pasos a seguir consisten en:
-  > - Identificar la estructura del Sistema Poblacional (tipo Leslie, Tipo Lefkovich)
- > - Formular el sistema dinámico $\mathbf{Ax(k)}=\mathbf{Ax(k+1)}
- > - Obtener el polinomio característico mediante el desarrollo del determinante en la ecuación $$det(\mathbf{A}-\mathbf{I_n}\lambda)=0$$
+  > - **Identificar la estructura** del Sistema Poblacional (tipo Leslie, Tipo Lefkovich)
+ > - **Formular el sistema dinámico** $$\mathbf{Ax(k)}=\mathbf{Ax(k+1)}$$
+ > - Obtener el **polinomio característico mediante el desarrollo del determinante** en la ecuación $$det(\mathbf{A}-\mathbf{I_n}\lambda)=0$$
  > - Hallar el **conjunto solución del polinomio característico** y **evaluar** el valor del **autovalor dominante**.
