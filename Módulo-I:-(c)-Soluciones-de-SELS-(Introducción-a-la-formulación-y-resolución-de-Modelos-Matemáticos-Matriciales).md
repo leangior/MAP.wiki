@@ -1237,20 +1237,16 @@ $$det(\mathbf{A}-\mathbf{I_n}\lambda)=0$$
 
 Expandiendo la notación, esto es:
 
-$$
-\left|
+$$\left|
 \begin{array}{cccccc}
-
- a_{11} - \lambda & a_{12} & . & . & . &  a_{1n} \\
- a_{21}  & a_{22} - \lambda & . & . & . &  a_{2n} \\
- .  & . & . & . & . &  . \\
+a_{11} - \lambda & a_{12} & . & . & . &  a_{1n} \\
+a_{21}  & a_{22} - \lambda & . & . & . &  a_{2n} \\
+.  & . & . & . & . &  . \\
 .  & . & . & . & . &  . \\
 .  & . & . & . & . &  . \\
 a_{n1}  & a_{n2} & . & . & . &  a_{nn} - \lambda \\
-
 \end{array}
-\right|=0
-$$
+\right|=0$$
 
 En donde $|\mathbf{A-I_n\lambda}|$ **representa la operación de cómputo del determinante** sobre la matriz $\mathbf{B}=\mathbf{A}-\mathbf{I_n}\lambda$. Además se puede notar que la diagonal principal está compuesta por la sustracción de $a_{ii}-\lambda$. Luego, para los modelos más simples que no admiten **coeficientes de permanencia**  (e.g. Modelo de Leslie), esta diagonal quedaría compuesta sólo por elementos con valor $-\lambda$.
 
