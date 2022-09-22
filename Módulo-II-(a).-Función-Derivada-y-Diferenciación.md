@@ -88,4 +88,4 @@ $$\begin{align}
 f(x)'=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{x}}
 \end{align}$$
 
-> La interpretación geométrica es la siguiente: si $\Delta x \to 0$, luego también $f(x) \to 0$. En el límite, la **recta secante** de la Fig. 1 se transformará en una **recta tangente**, aquella que *pasa* solamente por el punto con coordenadas $x_1$ y $f(x_1)$. Luego, **el límite del cociente de estos incrementos finitos representa la tasa de cambio local o instantánea** de $f(x)$ en $x_1$, **cuyo valor será igual a la pendiente de esta recta tangente a ** $f(x)$ en $x_1,f(x_1)$.    
+> La interpretación geométrica es la siguiente: si $\Delta x \to 0$, luego también $f(x) \to 0$. En el límite, la **recta secante** de la Fig. 1 se transformará en una **recta tangente**, aquella que *pasa* solamente por el punto con coordenadas $x_1$ y $f(x_1)$. Luego, **el límite del cociente de estos incrementos finitos representa la tasa de cambio local o instantánea** de $f(x)$ en $x_1$, **cuyo valor será igual a la pendiente de esta recta tangente** a $f(x)$ en $x_1,f(x_1)$.    
