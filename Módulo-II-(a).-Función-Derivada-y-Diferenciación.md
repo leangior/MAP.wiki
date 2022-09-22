@@ -57,8 +57,11 @@ La Fig.1 muestra
 </p>
 
 $$\begin{align*}
-    \Delta x &= x_2 - x_1 &= x + h - x = h \\
-    \Delta f(x) &= f(x_2 ) - f(x_1 ) &= f(x + h) - f(x)
+    \Delta x &= x_2 - x_1 = x + h - x = h \\
+\end{align*}$$ 
+
+$$\begin{align*}
+    \Delta f(x) &= f(x_2 ) - f(x_1 ) = f(x + h) - f(x) \\
 \end{align*}$$ 
 
 $$\begin{align*}
