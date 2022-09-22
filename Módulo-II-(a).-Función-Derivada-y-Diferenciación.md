@@ -48,7 +48,7 @@ Por lo general, una función $f(x)$ puede presentarse de 3 formas:
 
 - (c) Como expresión análitica o su **forma explícita**. Por ejemplo, la función lineal $f(x)=a_1 x+a_0$
 
-Cualquiera de estas **3 representaciones** es una función matemática, siempre y cuando se satisfaga el principio básico que establece que *a cada elemento del **conjunto dominio*** $\mathbf{X}$ le corresponda **uno y sólo un elemento** del **conjunto imagen** * $\mathbf{Y}$. En este módulo se aplicarán propiedades del **Cálculo de una Variable** y, de ahí, **se trabajará con la forma explícita**. Asimismo, se utilizará la **representación gráfica** de las formas explícitas a fin de facilitar la **interpretación de conceptos y operaciones**.  
+Cualquiera de estas **3 representaciones** es una función matemática, siempre y cuando se satisfaga el principio básico que establece que a cada elemento del **conjunto dominio*** $\mathbf{X}$ le corresponda **uno y sólo un elemento** del **conjunto imagen**  $\mathbf{Y}$. En este módulo se aplicarán propiedades del **Cálculo de una Variable** y, de ahí, **se trabajará con la forma explícita**. Asimismo, se utilizará la **representación gráfica** de las formas explícitas a fin de facilitar la **interpretación de conceptos y operaciones**.  
 
 La Fig.1 muestra 
 
