@@ -78,4 +78,12 @@ $$\begin{align*}
     \dfrac{\Delta f(x)}{\Delta x} &= \dfrac{f(x + h) - f(x)}{h}
 \end{align*}$$ 
 
-es la **pendiente de la recta secante** que une los puntos $(x_1,x_2)$ y $(f(x_1),f(x_2))$. Esto es, **la tasa de incremento medio de $f(x)$ en el intervalo con límites $x_1$ y $x_2$ **.
+es la **pendiente de la recta secante** que une los puntos $(x_1,x_2)$ y $(f(x_1),f(x_2))$. 
+
+> Esto es, **la tasa de incremento medio de** $f(x)$ en el **intervalo con límites** $x_1$ y $x_2$. 
+
+Luego, se introduce el **concepto de función derivada** $f(x)'$ de la función $f(x)$, como el límite de este conciente cuando $\Delta x \to 0$ (o loq ue es lo mismo, $h \to 0$):
+
+$$\begin{align}
+f(x)'=\lim{\Delta x \to 0}{\dfrac{\Delta f(x)}{x}}
+\end{align}$$
