@@ -90,8 +90,14 @@ f(x)'=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{x}}
 
 > La interpretación geométrica es la siguiente: si $\Delta x \to 0$, luego también $f(x) \to 0$. En el límite, la **recta secante** de la Fig. 1 se transformará en una **recta tangente**, aquella que *pasa* solamente por el punto con coordenadas $x_1$ y $f(x_1)$. Luego, **el límite del cociente de estos incrementos finitos representa la tasa de cambio local o instantánea** de $f(x)$ en $x_1$, **cuyo valor será igual a la pendiente de esta recta tangente** a $f(x)$ en $x_1,f(x_1)$.    
 
-Asimsimo, se introduce la **noción de diferencial de una variable** $x$, como el límite cuando $\Delta x \to 0$:
+### Noción de diferencial. Derivada como cociente de diferenciales
+
+Asimismo, se introduce la **noción de diferencial de una variable** $x$, como el límite cuando $\Delta x \to 0$:
 
 $$dx=\lim{\Delta x \to 0}$$
 
-En otras palabras, el **diferencial de una variable** es una **diferencia infinitesimal**. Coloquialmente, 'tan pequeña como podamos imaginar y aun más, hasta dejar de imaginarlo'. Estrictamente, una diferencia infinitamente pequeña.
+En otras palabras, el **diferencial de una variable** es una **diferencia infinitesimal**. Coloquialmente, 'tan pequeña como podamos imaginar y aun más, hasta dejar de imaginarlo'. Estrictamente, **una diferencia infinitamente pequeña**.
+
+Del mismo modo se introduce la **noción de diferencial de una función $f(x)$ como:
+
+$$df(x)=\lim_{\Delta x \to 0} f(x)$$
