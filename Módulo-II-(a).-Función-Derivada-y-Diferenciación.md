@@ -24,7 +24,7 @@
 
 ## Función derivada y Concepto de Diferencial 
 
-> En el desarrollo de esta sección se asumirá que el lector está familiarizado con los conceptos básicos de función $f(x):R \to R$ de una variable real $x$ (e.g. definición, univocacidad/biyectividad, teorema de continuidad de Bolzano, funciones polinómicas y funciones trascendentales - exponenciales, logarítmicas, trigonométricas -, funciones invertibles y composición de funciones), propios del desarrollo de una Introducción a las Matemáticas Superiores o de las Matemáticas Generales. En todo caso, se recomienda realizar un breve repaso por los ítems mencionados. 
+> En el desarrollo de esta sección se asumirá que el lector está familiarizado con los conceptos básicos de función $f(x):R \to R$ de una variable real $x$ (e.g. definición, univocacidad/biyectividad, teorema de continuidad de Bolzano, funciones polinómicas y funciones trascendentales - exponenciales, logarítmicas, trigonométricas -, límites de una función, funciones invertibles y composición de funciones), propios del desarrollo de una Introducción a las Matemáticas Superiores o de las Matemáticas Generales. En todo caso, se recomienda realizar un breve repaso por los ítems mencionados. 
 
 Es sabido que **muchos procesos ecológicos varían continuamente en el espacio o en el tiempo, alterando las magnitudes de los factores involucrados**. Por ejemplo, se sabe que la cantidad de biomasa en un organismo irá variando de acuerdo a su estado ontogenético, el cual depende del tiempo. Luego, si el proceso puede describirse a partir de una relación, al menos unívoca, entre el tiempo y la biomasa, y si llamamos $M$ a esta magnitud y $t$ al tiempo, $M(t):R \to R$ será la función que permite asignarle a cada valor real de $t$, un valor real $M$.
 
@@ -50,7 +50,7 @@ Por lo general, una función $f(x)$ puede presentarse de 3 formas:
 
 Cualquiera de estas **3 representaciones** es una función matemática, siempre y cuando se satisfaga el principio básico que establece que a cada elemento del **conjunto dominio** $\mathbf{X}$ le corresponda **uno y sólo un elemento** del **conjunto imagen**  $\mathbf{Y}$. En este módulo se aplicarán propiedades del **Cálculo de una Variable** y, de ahí, **se trabajará con la forma explícita**. Asimismo, se utilizará la **representación gráfica** de las formas explícitas a fin de facilitar la **interpretación de conceptos y operaciones**.  
 
-La Fig.1 muestra la representación en un sistema de coordenadas rectangulares de una función $f(x)$. A la vez, se señala un subdominio o intervalo de $x$, definido para un valor $x_1$ y un valor $x_2=x_1+h$ (siendo $h$ un número real). En efecto, debido a las propiedades de las funciones (continuidad, univocidad/biyectividad), es posible afimar que este intervalo finito se encuentra asociado al intervalo finito de f(x), definido entre $f(x_1)$ y $f(x_2)$. 
+La Fig.1 muestra la representación en un sistema de coordenadas rectangulares de una función $f(x)$. A la vez, se señala un subdominio o intervalo de $x$, definido para un valor $x_1$ y un valor $x_2=x_1+h$ (siendo $h$ un número real). En efecto, debido a las propiedades de las funciones (continuidad, univocidad/biyectividad), es posible afimar que este intervalo finito se encuentra asociado a un intervalo finito de f(x), definido entre $f(x_1)$ y $f(x_2)$. Ciertamente, esto puede demostrarse y sostenerse para cualquier intervalo finito de $x$.
 
 <p align = "center">
 [[https://github.com/leangior/MAP/blob/main/imgs/derivada.png]]
@@ -72,4 +72,22 @@ $$\begin{align*}
 Fig.1 - Representación gráfica de una función f(x) en un sistemas de coordenadas rectangular. Puede notarse que un incremento finito de la variable x se asocia a un incremento finito de la función f(x). El cociente de estos incrementos representa la tasa de cambio de la función f(x) entre los dos valores x considerados. 
 </p>
 
+En principio, introduzcamos la noción de *incremento o diferencia finita* de la variable $x$. Esto es, dados dos puntos $x_1$ y $x_2$, considerando la información del ejemplo de la Fig. 1:
 
+$$\begin{align*}
+    \Delta x &= x_2 - x_1 = x + h - x = h \\
+\end{align*}$$ 
+
+A la vez, introduxcamos el concepto de *incremento o diferencia finita* de la función $f(x)$:
+
+$$\begin{align*}
+    \Delta f(x) &= f(x_2 ) - f(x_1 ) = f(x + h) - f(x) \\
+\end{align*}$$ 
+
+Resulta evidente que **el cociente de estos incrementos finitos**, definido mediante:
+
+$$\begin{align*}
+    \dfrac{\Delta f(x)}{\Delta x} &= \dfrac{f(x + h) - f(x)}{h}
+\end{align*}$$ 
+
+es la **pendiente de la recta secante** que une los puntos $(x_1,x_2)$ y $f(x_1),f(x_2)$.
