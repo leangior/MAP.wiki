@@ -94,7 +94,7 @@ f(x)'=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}}
 
 ### Noción de diferencial. Derivada como cociente de diferenciales
 
-Asimismo, se introduce la **noción de diferencial de una variable** $x$, como el límite cuando $\Delta x \to 0$:
+Asimismo, se introduce la **noción de diferencial de una variable** $x$, como el límite de $\Delta x$ cuando $h \to 0$:
 
 $$dx=\lim_{h \to 0} \Delta x$$
 
