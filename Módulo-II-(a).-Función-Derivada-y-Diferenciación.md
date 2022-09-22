@@ -52,3 +52,5 @@ Cualquiera de estas **3 representaciones** es una función matemática, siempre 
 
 La Fig.1 muestra 
 
+![]()
+
