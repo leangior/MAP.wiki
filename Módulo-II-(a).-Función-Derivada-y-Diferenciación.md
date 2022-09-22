@@ -50,7 +50,7 @@ Por lo general, una función $f(x)$ puede presentarse de 3 formas:
 
 Cualquiera de estas **3 representaciones** es una función matemática, siempre y cuando se satisfaga el principio básico que establece que a cada elemento del **conjunto dominio** $\mathbf{X}$ le corresponda **uno y sólo un elemento** del **conjunto imagen**  $\mathbf{Y}$. En este módulo se aplicarán propiedades del **Cálculo de una Variable** y, de ahí, **se trabajará con la forma explícita**. Asimismo, se utilizará la **representación gráfica** de las formas explícitas a fin de facilitar la **interpretación de conceptos y operaciones**.  
 
-La Fig.1 muestra la representicón en un sistema de coordenadas rectangulares de una función $f(x)$. A la vez, se señala un subdominio o intervalo de $x$, definido entre $x_1=x$ y $x_2=x+h$ (siendo $h$ un número real), para el cual, y debido a las propiedades de las funciones (continuidad, univocidad/biyectividad), es posible afimar que se encuentra asociado el intervalo de f(x), definido entre $f(x_1)$ y $f(x_2)$. 
+La Fig.1 muestra la representación en un sistema de coordenadas rectangulares de una función $f(x)$. A la vez, se señala un subdominio o intervalo de $x$, definido para un valor $x_1$ y un valor $x_2=x_1+h$ (siendo $h$ un número real). En efecto, debido a las propiedades de las funciones (continuidad, univocidad/biyectividad), es posible afimar que este intervalo finito se encuentra asociado al intervalo finito de f(x), definido entre $f(x_1)$ y $f(x_2)$. 
 
 <p align = "center">
 [[https://github.com/leangior/MAP/blob/main/imgs/derivada.png]]
