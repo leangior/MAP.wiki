@@ -114,3 +114,11 @@ f(x)'&={\dfrac{df(x)}{dx}}
 que establece que la derivada de una función $f(x)$ queda dada mediante el cociente entre ambos diferenciales. 
 
 Luego, la **pregunta en términos de aplicación será por qué es conveniente la adopción de estas nociones**, **de la definición de la derivada en términos de un cociente de diferenciales**. La respuesta directa es, **la diferenciación es una operación** y luego $d$ es un operador. Así, **si se conocen las propiedades de la diferenciación, el cómputo de la derivada es directo**.
+
+Así también, como **la derivada** $f'(x)$ de la función $f(x)$ representa la tasa de cambio local o instantánea, **será útil para detectar máximos (picos) o mínimos (valles), puesto que es sabido que cuando se alcanza un pico o un valle la pendiente de $f(x)$ es 0** (verifique). Además, se debe saber que:
+
+- Toda función $f(x)'$ puede derivarse recursivamente al menos hasta que el valor de la función derivada obtenida sea una constante $k$, como ya veremos (la derivada de una constante es igual a 0, pues la pendiente es 0). 
+
+> Así, la $n$-énesima derivada de $f(x)$ será aquella función $g(x)$ que se obtiene al iterar(repetir) $n$-veces la operación de derivación sobre $f(x)$ (una vez que se obtiene una derivada, se vuelve a realizar al operación hasta cumplir con $n$ operaciones).
+ 
+Una aplicación de importancia de esto es el **estudio de la segunda derivada** de $f(x)$, $f(x)''$. Esta función **describe la curvatura** de $f(x)$ y será de importante aplicación para la detección de cambios en la curvatura. 
