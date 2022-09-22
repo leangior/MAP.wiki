@@ -60,13 +60,13 @@ La Fig.1 muestra la representación en un sistema de coordenadas rectangulares d
 Fig.1 - Representación gráfica de una función f(x) en un sistemas de coordenadas rectangular. Puede notarse que un incremento finito de la variable x se asocia a un incremento finito de la función f(x). El cociente de estos incrementos representa la tasa de cambio de la función f(x) entre los dos valores x considerados. 
 </p>
 
-En principio, introduzcamos la noción de *incremento o diferencia finita* de la variable $x$. Esto es, dados dos puntos $x_1$ y $x_2$, considerando la información del ejemplo de la Fig. 1:
+En principio, introduzcamos la noción de **incremento o diferencia finita** de la variable $x$. Esto es, dados dos puntos $x_1$ y $x_2$, considerando la información del ejemplo de la Fig. 1:
 
 $$\begin{align*}
     \Delta x &= x_2 - x_1 = x + h - x = h \\
 \end{align*}$$ 
 
-A la vez, introduxcamos el concepto de *incremento o diferencia finita* de la función $f(x)$:
+A la vez, introduxcamos el concepto de **incremento o diferencia finita** de la función $f(x)$:
 
 $$\begin{align*}
     \Delta f(x) &= f(x_2 ) - f(x_1 ) = f(x + h) - f(x) \\
@@ -78,4 +78,4 @@ $$\begin{align*}
     \dfrac{\Delta f(x)}{\Delta x} &= \dfrac{f(x + h) - f(x)}{h}
 \end{align*}$$ 
 
-es la **pendiente de la recta secante** que une los puntos $(x_1,x_2)$ y $f(x_1),f(x_2)$.
+es la **pendiente de la recta secante** que une los puntos $(x_1,x_2)$ y $(f(x_1),f(x_2))$. Esto es, **la tasa de incremento medio de $f(x)$ en el intervalo con límites $x_1$ y $x_2$ **.
