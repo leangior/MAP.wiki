@@ -122,3 +122,5 @@ Así también, como **la derivada** $f'(x)$ de la función $f(x)$ representa la 
 > Así, la $n$-énesima derivada de $f(x)$ será aquella función $g(x)$ que se obtiene al iterar(repetir) $n$-veces la operación de derivación sobre $f(x)$ (una vez que se obtiene una derivada, se vuelve a realizar al operación hasta cumplir con $n$ operaciones).
  
 Una aplicación de importancia de esto es el **estudio de la segunda derivada** de $f(x)$, $f(x)''$. Esta función **describe la curvatura** de $f(x)$ y será de importante aplicación para la detección de cambios en la curvatura. 
+
+> Así como primer derivada se denota mediante $f(x)'$, la segunda se denota mediante $f(x)''$ y así en adelante. Asimismo, la notación diferencial es más conveniente, pues permite una mayor generalización. En esta se define a la derivada de orden $n$ como aquella función definida mediante la operación: $$\dfrac{d^n f(x)}{dx^n}$$. 
