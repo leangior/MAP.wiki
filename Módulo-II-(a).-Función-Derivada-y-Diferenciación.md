@@ -26,6 +26,8 @@
 
 > En el desarrollo de esta sección se asumirá que el lector está familiarizado con los conceptos básicos de función $f(x):R \to R$ de una variable real $x$ (e.g. definición, univocacidad/biyectividad, teorema de continuidad de Bolzano, funciones polinómicas y funciones trascendentales - exponenciales, logarítmicas, trigonométricas -, límites de una función, funciones invertibles y composición de funciones), propios del desarrollo de una Introducción a las Matemáticas Superiores o de las Matemáticas Generales. En todo caso, se recomienda realizar un breve repaso por los ítems mencionados. 
 
+### Función Derivada
+
 Es sabido que **muchos procesos ecológicos varían continuamente en el espacio o en el tiempo, alterando las magnitudes de los factores involucrados**. Por ejemplo, se sabe que la cantidad de biomasa en un organismo irá variando de acuerdo a su estado ontogenético, el cual depende del tiempo. Luego, si el proceso puede describirse a partir de una relación, al menos unívoca, entre el tiempo y la biomasa, y si llamamos $M$ a esta magnitud y $t$ al tiempo, $M(t):R \to R$ será la función que permite asignarle a cada valor real de $t$, un valor real $M$.
 
  > En este ejemplo, además debiera considerarse que $t$ estará definido para un subconjunto en el intervalo $[0,T]$ (en donde $T$ es la extensión esperada del ciclo de vida del organismo), tanto como $M$ estará definido en el intervalo $[0,M_0]$ (en donde $M_0$ será la biosama máxima que pueda alcanzar dicho organismo). Así, sería más apropiado formular $M(t):[0,T] \to [0,M_0]$ .
