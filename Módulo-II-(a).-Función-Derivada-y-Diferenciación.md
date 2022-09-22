@@ -98,7 +98,7 @@ $$dx=\lim{\Delta x \to 0}$$
 
 En otras palabras, el **diferencial de una variable** es una **diferencia infinitesimal**. Coloquialmente, 'tan pequeña como podamos imaginar y aun más, hasta dejar de imaginarlo'. Estrictamente, **una diferencia infinitamente pequeña**.
 
-Del mismo modo se introduce la **noción de diferencial de una función $f(x)$ como:
+Del mismo modo, se introduce la **noción de diferencial de una función** $f(x)$ como:
 
 $$df(x)=\lim_{\Delta x \to 0} \Delta f(x)$$
 
@@ -112,3 +112,5 @@ f(x)'&={\dfrac{df(x)}{dx}}
 > Asimismo, puede observase que se deduce $f(x)'dx=df(x)$. Esto es, se establece que el incremento infinitesimal de una función es igual al producto entre la derivada de la función $f(x)$ y el diferencial de la variable $dx$. Esto será fundamental para entender en mayor profundidad, posteriormente, el cálculo integral (puesto que $f(x)'dx$ será el *integrando*). 
 
 que establece que la derivada de una función $f(x)$ queda dada mediante el cociente entre ambos diferenciales. 
+
+Luego, la **pregunta en términos de aplicación será por qué es conveniente la adopción de estas nociones**, **de la definición de la derivada en términos de un cociente de diferenciales**. La respuesta directa es, **la diferenciación es una operación** y luego $d$ es un operador. Así, **si se conocen las propiedades de la diferenciación, el cómputo de la derivada es directo**.
