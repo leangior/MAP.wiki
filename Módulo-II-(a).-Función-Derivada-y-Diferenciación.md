@@ -1,0 +1,54 @@
+# Matemática Aplicada (Introducción a la Modelación Matemática en Cs. Ambientales) 
+- Comisión Ecología: Dr. Leandro Giordano / Prof. Silvana Ávila
+
+## Módulo II: Aplicaciones de Cálculo de una Variable
+
+### Objetivo
+
+* Hacer uso de las herramientas de cálculo de una variable para la formulación de modelos matemáticos en la estimación de variables biofísicas, mediante las técnicas de derivación e integración (i.e. cálculo de tasas/valores extremos y de valores acumulados/valor medio, estimación de áreas y volúmenes), incorporando las nociones de diferencial de una variable y una función, por un lado, y de integración definida, por otro.
+
+### Aplicaciones
+
+1. Problemas de Extremos (máximos/mínimos, locales/globales, puntos de inflexión)
+    
+    * Ejemplos: Estimar rendimientos o puntos de localización óptimos. Estimar el pico y el tiempo al pico de distintas señales (e.g. concentración de un contaminante, caudal líquido en una sección fluvial)Estimar puntos de inflexión (función curvatura). 
+    
+    
+>
+
+2. Estimación del área bajo una curva y del valor medio. Estimación de volúmenes a partir de aplicación de la técnica de integración sobre curvas Área-Elevación.  
+
+
+    * Ejemplos: Estimar el stock o resevas acumuladas o su valor medio en un intervalo de tiempo, a partir del conocimiento de sus tasas de varaición. Extraer Curvas Área-Volumen a partir de Información Topográfica. *Resampleo* de señales a distinta resolución temporal.  
+    
+
+## Función derivada y Concepto de Diferencial 
+
+> En el desarrollo de esta sección se asumirá que el lector está familiarizado con los conceptos básicos de función $f(x):R \to R$ de una variable real $x$ (e.g. definición, univocacidad/biyectividad, teorema de continuidad de Bolzano, funciones polinómicas y funciones trascendentales - exponenciales, logarítmicas, trigonométricas -, funciones invertibles y composición de funciones), propios del desarrollo de una Introducción a las Matemáticas Superiores o de las Matemáticas Generales. En todo caso, se recomienda realizar un breve repaso por los ítems mencionados. 
+
+Es sabido que **muchos procesos ecológicos varían continuamente en el espacio o en el tiempo, alterando las magnitudes de los factores involucrados**. Por ejemplo, se sabe que la cantidad de biomasa en un organismo irá variando de acuerdo a su estado ontogenético, el cual depende del tiempo. Luego, si el proceso puede describirse a partir de una relación, al menos unívoca, entre el tiempo y la biomasa, y si llamamos $M$ a esta magnitud y $t$ al tiempo, $M(t):R \to R$ será la función que permite asignarle a cada valor real de $t$, un valor real $M$.
+
+ > En este ejemplo, además debiera considerarse que $t$ estará definido para un subconjunto en el intervalo $[0,T]$ (en donde $T$ es la extensión esperada del ciclo de vida del organismo), tanto como $M$ estará definido en el intervalo $[0,M_0]$ (en donde $M_0$ será la biosama máxima que pueda alcanzar dicho organismo). Así, sería más apropiado formular $M(t):[0,T] \to [0,M_0]$ .
+
+Particularmente, **el interés en la formulación** de este tipo de modelos puede residir en responder a **preguntas** tales cómo:
+
+> - ¿Cuál es la tasa de crecimiento de la función $M(t)$? ¿Es caracterizable por otra función $f(t)$?
+>
+> - ¿Hay algún instante $t$ para el cual esta tasa sea máxima, nula o mínima? 
+>
+> - ¿Para qué instantes $t_1,t_2,...,t_n$ la función $M(t)$ presenta máximos o mínimos locales/globales? 
+>
+> - ¿Cambia la curvatura de la función $M(t)$ en algún instante?
+
+Por lo general, una función $f(x)$ puede presentarse de 3 formas:
+
+- (a) Como una tabla con dos columnas, una para la variable $x$ y otra para $f(x)$ (i.e. una matriz con 2 vectores columnas $\mathbf{X}=[x_1,...,x_n]$ y $\mathbf{Y}=[f(x_1),...,f(x_n)]$)
+
+- (b) Como **gráfica en un sistema de coordenadas rectangulares** $(x,y)$ con $y=f(x)$  
+
+- (c) Como expresión análitica o su **forma explícita**. Por ejemplo, la función lineal $f(x)=a_1 x+a_0$
+
+Cualquiera de estas **3 representaciones** es una función matemática, siempre y cuando se satisfaga el principio básico que establece que *a cada elemento del **conjunto dominio** $\mathbf{X}$ le corresponda **uno y sólo un elemento** del **conjunto imagen** $\mathbf{Y}$*. En este módulo se aplicarán propiedades del **Cálculo de una Variable** y, de ahí, **se trabajará con la forma explícita**. Asimismo, se utilizará la **representación gráfica** de las formas explícitas a fin de facilitar la **interpretación de conceptos y operaciones**.  
+
+La Fig.1 muestra 
+
