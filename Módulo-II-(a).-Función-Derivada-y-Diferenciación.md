@@ -85,5 +85,5 @@ es la **pendiente de la recta secante** que une los puntos $(x_1,x_2)$ y $(f(x_1
 Luego, se introduce el **concepto de función derivada** $f(x)'$ de la función $f(x)$, como el límite de este conciente cuando $\Delta x \to 0$ (o loq ue es lo mismo, $h \to 0$):
 
 $$\begin{align}
-f(x)'=\lim{\Delta x \to 0}{\dfrac{\Delta f(x)}{x}}
+f(x)'=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{x}}
 \end{align}$$
