@@ -105,6 +105,10 @@ $$df(x)=\lim_{\Delta x \to 0} \Delta f(x)$$
 Y así pude observarse que se sotiene la siguiente igualdad:
 
 $$\begin{align}
-f(x)'&=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{x}} \\
+f(x)'&=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}} \\
 f(x)'&={\dfrac{df(x)}{dx}}
 \end{align}$$
+
+> Asimismo, puede observase que se deduce $f(x)'dx=df(x)$. Esto es, se establece que el incremento infinitesimal de una función es igual al producto entre la derivada de la función $f(x)$ y $dx$. Esto será fundamental para entender en mayor profundidad, posteriormente, el cálculo integral (puesto que $f(x)'dx$ será el *integrando*). 
+
+que establece que la derivada de una función $f(x)$ queda dada mediante el cociente entre ambos diferenciales. 
