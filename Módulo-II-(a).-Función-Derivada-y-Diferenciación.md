@@ -52,5 +52,14 @@ Cualquiera de estas **3 representaciones** es una función matemática, siempre 
 
 La Fig.1 muestra 
 
-![]()
+[[https://github.com/leangior/MAP/blob/main/imgs/derivada.png]]
+
+$$\begin{align*}
+    v.A=Q \space \space ; \space \space v &= k \dfrac{\Delta h}{\Delta L} \\
+\end{align*}$$ 
+
+<p align = "center">
+Fig.1 - 
+</p>
+
 
