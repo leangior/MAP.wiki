@@ -96,7 +96,7 @@ f(x)'=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}}
 
 Asimismo, se introduce la **noción de diferencial de una variable** $x$, como el límite cuando $\Delta x \to 0$:
 
-$$dx=\lim{\Delta x \to 0}$$
+$$dx=\lim_{h \to 0} \Delta x$$
 
 En otras palabras, el **diferencial de una variable** es una **diferencia infinitesimal**. Coloquialmente, 'tan pequeña como podamos imaginar y aun más, hasta dejar de imaginarlo'. Estrictamente, **una diferencia infinitamente pequeña**.
 
