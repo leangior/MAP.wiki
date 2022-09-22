@@ -56,18 +56,6 @@ La Fig.1 muestra la representación en un sistema de coordenadas rectangulares d
 [[https://github.com/leangior/MAP/blob/main/imgs/derivada.png]]
 </p>
 
-$$\begin{align*}
-    \Delta x &= x_2 - x_1 = x + h - x = h \\
-\end{align*}$$ 
-
-$$\begin{align*}
-    \Delta f(x) &= f(x_2 ) - f(x_1 ) = f(x + h) - f(x) \\
-\end{align*}$$ 
-
-$$\begin{align*}
-    \dfrac{\Delta f(x)}{\Delta x} &= \dfrac{f(x + h) - f(x)}{h}
-\end{align*}$$ 
-
 <p align = "center">
 Fig.1 - Representación gráfica de una función f(x) en un sistemas de coordenadas rectangular. Puede notarse que un incremento finito de la variable x se asocia a un incremento finito de la función f(x). El cociente de estos incrementos representa la tasa de cambio de la función f(x) entre los dos valores x considerados. 
 </p>
