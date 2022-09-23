@@ -104,7 +104,7 @@ Del mismo modo, se introduce la **noción de diferencial de una función** $f(x)
 
 $$df(x)=\lim_{\Delta x \to 0} \Delta f(x)$$
 
-Y así pude observarse que se sotiene la siguiente igualdad:
+Y así puede **observarse** también que se sostiene la **siguiente igualdad**:
 
 $$\begin{align}
 f(x)'&=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}} \\
