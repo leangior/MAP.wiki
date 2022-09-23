@@ -100,7 +100,7 @@ $$dx=\lim_{h \to 0} \Delta x$$
 
 En otras palabras, el **diferencial de una variable** es una **diferencia infinitesimal**. Coloquialmente, 'tan pequeña como podamos imaginar y aun más, hasta dejar de imaginarlo'. Estrictamente, **una diferencia infinitamente pequeña**.
 
-Del mismo modo, se introduce la **noción de diferencial de una función** $f(x)$ como:
+Del mismo modo, se introduce la **noción de diferencial de una función** $f(x)$ como el límite del incremento finito $\Delta f(x)$ cuando $h \to 0$ o lo que es lo mismo cuando $\Delta t \to 0$:
 
 $$df(x)=\lim_{\Delta x \to 0} \Delta f(x)$$
 
