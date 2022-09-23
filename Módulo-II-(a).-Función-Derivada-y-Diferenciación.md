@@ -90,7 +90,7 @@ $$\begin{align}
 f(x)'=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}}
 \end{align}$$
 
-> La interpretación geométrica es la siguiente: si $\Delta x \to 0$ (luego veremos que este límite es igual al diferencial de la variable $dx$), luego también $\Delta f(x) \to 0$ (también veremos que este límite es igual al diferencial de la función $df(x)$ ). En el límite, la **recta secante**  de la Fig. 1 se transformará en una **recta tangente**, aquella que *pasa* solamente por el punto con coordenadas $x_1$ y $f(x_1)$. Luego, **el límite del cociente de estos incrementos finitos representa la tasa de cambio local o instantánea** de $f(x)$ en $x_1$, **cuyo valor será igual a la pendiente de esta recta tangente** a $f(x)$ en $x_1,f(x_1)$.    
+> La interpretación geométrica es la siguiente: si $\Delta x \to 0$, luego también $\Delta f(x) \to 0$ . Consecuentemente, en el límite, la **recta secante**  de la Fig. 1 se transformará en una **recta tangente**, aquella que *pasa* solamente por el punto con coordenadas $x_1$ y $f(x_1)$. Luego, **el límite del cociente de estos incrementos finitos representa la tasa de cambio local o instantánea** de $f(x)$ en $x_1$, **cuyo valor será igual a la pendiente de esta recta tangente** a $f(x)$ en $x_1,f(x_1)$.    
 
 ### Noción de diferencial. Derivada como cociente de diferenciales
 
