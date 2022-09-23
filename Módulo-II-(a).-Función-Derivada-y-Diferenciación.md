@@ -59,7 +59,7 @@ La Fig.1 muestra la representación en un sistema de coordenadas rectangulares d
 </p>
 
 <p align = "center">
-Fig.1 - Representación gráfica de una función f(x) en un sistemas de coordenadas rectangular. Puede notarse que un incremento finito de la variable x se asocia a un incremento finito de la función f(x). El cociente de estos incrementos representa la tasa *promedio* de cambio de la función f(x) entre los dos valores x considerados (tasa promedio en intervalo en x) 
+Fig.1 - Representación gráfica de una función f(x) en un sistemas de coordenadas rectangular. Puede notarse que un incremento finito de la variable x se asocia a un incremento finito de la función f(x). El cociente de estos incrementos representa la tasa promedio de cambio de la función f(x) entre los dos valores x considerados (tasa promedio en intervalo en x) 
 </p>
 
 En principio, introduzcamos la noción de **incremento o diferencia finita** de la variable $x$. Esto es, dados dos puntos $x_1$ y $x_2$, considerando la información del ejemplo de la Fig. 1:
