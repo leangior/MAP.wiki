@@ -828,7 +828,14 @@ En Ecología y Cs. Ambientales este tipo de modelos se utilizan para la represen
 
 Supongamos **el crecimiento en el tiempo de una población de bacterias**, en un caldo de cultivo (aislado y sin intercambio con la frontera exterior). Asumiendo que los recursos son ilimitados, podría sostenerse la hipótesis que establece que esta población presentará una **tasa de reproducción con valor constante** $r$ (en individuos/individuo) y una **tasa de mortalidad con valor constante** $m$ (proporción de individuos que sobreviven durante el intervalo de cálculo, computada sobre la base de la población a inicios de este). 
 
-Luego, se sabe que el **crecimiento de la población** será igual a la **diferencia entre la cantidad nueva de individuos**, por reproducción de las bacterias, y la **cantidad de muertes**. Si el proceso se *muestreara* a intervalos regulares de duración $\Delta t=t_2-t_1$ (siendo $t_1$ t $t_2$ dos instancias de medición/observación adyacentes), reagrupando las tasas (coeficientes), se obtiene el siguiente *modelo dinámico en tiempo discreto*:
+Luego, se sabe que el **crecimiento de la población** será igual a la **diferencia entre la cantidad nueva de individuos**, por reproducción de las bacterias, y la **cantidad de muertes**. Si el proceso:
+
+- Para un *muestreo* a intervalos regulares de duración $\Delta t=t_2-t_1$ (siendo $t_1$ y $t_2$ dos instancias de medición/observación adyacentes), 
+
+- Si denominamos $x(k)$ a la población de bacterias para el $k$-ésimo intervalo de tiempo (o el instante $t=\Delta t k$)
+
+
+reagrupando las tasas (coeficientes) se obtiene el siguiente *modelo dinámico en tiempo discreto*:
 
 $$\begin{align*}
 rx(k)-mx(k)&=x(k+1) \\
@@ -847,7 +854,7 @@ $$\begin{align*}
 a&=(r-m)
 \end{align*}$$
 
-Esto es, $a$ representa la **tasa de crecimiento efectivo**, $x(k)$ representa la población de bacterias para el $k$-ésimo intervalo de duración $\Delta t$. Por esto mismo, puede deducirse que dado valor inicial $x(k=0)$, también expresado como $x(0)$ y conocidos los coeficientes  $r$ y $m$, consecuentemente, para el p-ésimo paso de cálculo, la población de bacterias será:
+Esto es, $a$ representa la **tasa de crecimiento efectivo**, $x(k+1)$ representa la población de bacterias para el $k+1$-ésimo intervalo de duración $\Delta t$ (o instante $t= \Delta t (k+1)$ ). Por esto mismo, puede deducirse que dado un valor inicial $x(k=0)$, también expresado como $x(0)$, y conocidos los coeficientes  $r$ y $m$, consecuentemente, para el p-ésimo paso de cálculo, la población de bacterias será:
 
 $$a^px(0)=x(p)$$
 
