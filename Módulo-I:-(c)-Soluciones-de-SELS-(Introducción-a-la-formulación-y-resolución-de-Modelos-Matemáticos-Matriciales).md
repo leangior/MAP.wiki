@@ -860,7 +860,7 @@ En efecto, esta es una **propiedad fundamental** de los **sistemas dinámicos li
 * Finalmente, si $0 < a < 1$ la población *decrecerá exponencialmente con asíntota horizontal 0* (extinción)
 
 <p align="center">
-    [[https://github.com/leangior/MAP/blob/main/imgs/DinamicaLineal_N1.png]
+    [[https://github.com/leangior/MAP/blob/main/imgs/DinamicaLineal_N1.png]]
 </p>
 
 <p align="center">
