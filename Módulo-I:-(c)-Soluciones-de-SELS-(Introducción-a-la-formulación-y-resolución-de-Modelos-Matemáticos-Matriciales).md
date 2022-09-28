@@ -832,7 +832,7 @@ Luego, se sabe que el **crecimiento de la población** será igual a la **difere
 
 - Para un *muestreo* a intervalos regulares de duración $\Delta t=t_2-t_1$ (siendo $t_1$ y $t_2$ dos instancias de medición/observación adyacentes), 
 
-- Si denominamos $x(k)$ a la población de bacterias para el $k$-ésimo intervalo de tiempo (o el instante $t=\Delta t k$)
+- Si denominamos $x(k)$ a la población de bacterias para el $k$-ésimo intervalo de tiempo (o el instante $t=k \Delta t$)
 
 
 reagrupando las tasas (coeficientes) se obtiene el siguiente *modelo dinámico en tiempo discreto*:
@@ -854,7 +854,7 @@ $$\begin{align*}
 a&=(r-m)
 \end{align*}$$
 
-Esto es, $a$ representa la **tasa de crecimiento efectivo**, $x(k+1)$ representa la población de bacterias para el $k+1$-ésimo intervalo de duración $\Delta t$ (o instante $t= \Delta t (k+1)$ ). Por esto mismo, puede deducirse que dado un valor inicial $x(k=0)$, también expresado como $x(0)$, y conocidos los coeficientes  $r$ y $m$, consecuentemente, para el p-ésimo paso de cálculo, la población de bacterias será:
+Esto es, $a$ representa la **tasa de crecimiento efectivo**, $x(k+1)$ representa la población de bacterias para el $(k+1)$-ésimo intervalo de duración $\Delta t$ (o instante $t=(k+1) \Delta t$ ). Por esto mismo, puede deducirse que dado un valor inicial $x(k=0)$, también expresado como $x(0)$, y conocidos los coeficientes  $r$ y $m$, consecuentemente, para el p-ésimo paso de cálculo, la población de bacterias será:
 
 $$a^px(0)=x(p)$$
 
