@@ -1198,6 +1198,8 @@ $$\lambda \mathbf{x(k)}=\mathbf{x(k+1)}$$
 
 > Concluyendo que el valor $\lambda$ cumplirá exactamente la misma función que el valor $a$ del caso más simple. Esto es, $\lambda$ representa la **tasa constante de crecimiento que el sistema alcanzará a partir de algún momento $\Delta t k$**, al respecto del inicio de la operación, **aspecto propio la linealidad**.  
 
+> Así, debido a la linealidad presente (i.e. coeficientes de transición constantes) es posible afirmar que en estos sistemas $\lim_{k \to M} \mathbf{Ax}(k) = \lambda \mathbf{x}(k)$. Esto es, a medida que $k$ tiende a aproximarse a un númeror relativamente grande $M$, el producto matricial se transforma en un producto escalar por el factor $\lambda$. Más específicamente, *el sistema entrará en régimen a partir de este punto*, autodetermiando el crecimiento por el autovalor. Asimismo, podemos pensar que si el ciclo de un tránsito de cohorte es de $T$ años, luego debe cumplirse que $M$>$T$.
+
 La magnitud $\lambda$ se denomina **autovalor dominante** del sistema dinámico lineal. Para su cálculo se debe recurrir a principios básicos del Álgebra de Matrices. En primer lugar, se sabe que:
 
 $$\mathbf{Ax(k)}=\lambda \mathbf{x(k)}$$
