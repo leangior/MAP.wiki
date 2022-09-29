@@ -246,6 +246,44 @@ $$d(f(x)^n)=nf(x)^{n-1}df(x)$$
 
 **Diferenciación de funciones trigonométricas**
 
-> Si es necesario repasar sobre la definición de funciones trigonométricas, siempre es conveniente referirse a la circunferencia de radio 1 [(ver aquí!)](https://laprofematematik.co/circunferencia-trigonometrica/)
+> Si es necesario repasar sobre la definición de funciones trigonométricas, siempre es conveniente referirse a la circunferencia de radio 1 [(ver aquí!)](https://laprofematematik.co/circunferencia-trigonometrica/). En caso que quieran consultarse las *identidades trigonométricas* (relaciones entre operaciones), útiles para la simplificación de problemas, pueden consultar en páginas como [esta](https://www.matesfacil.com/ESO/trigonometria/identidades/identidades-trigonometricas-demostraciones-ejemplos.html).
 
-Para la forma general $g(x)=sen(f(x))$
+Para la forma general $g(x)=sen(f(x))$, $dg(x)$ será:
+
+$$d(sen(f(x))==cos(f(x))df(x)$$
+
+> Así, en el caso maś simple si $f(x)=x$, luego $d(sen(x))=cos(x)dx$. De forma tal que:  $$\dfrac{d(sen(x))}{dx}=cos(x)$$ Tal cual se puede apreciar en una simple tabla de derivadas. Esto también podrá verificarlo de manera análoga en todas las definiciones posteriores.
+
+Asimismo para $g(x)=cos(f(x))$, $dg(x)$ será:
+
+$$d(cos(f(x))=-sen(f(x))df(x)$$
+
+Finalmente para $g(x)=tan(f(x))$:
+
+$$d(cos(f(x))=sec^2(f(x))df(x)$$
+
+**Diferenciación de funciones potenciales/exponenciales**
+
+Sea $g(x)=a^{f(x)}$, la expresión general de una función potencial de $f(x)$ (y por tanto de $x$) y de base $a$. Luego $dg(x)$ queda definida mediante:
+
+$$d \left (a^{f(x)} \right)=ln(a)a^{f(x)}df(x)$$
+
+> Así, para el caso más simple $f(x)=x$, luego $dg(x)=d(a^{f(x)})=ln(a)a^xdx$ y, de ahi que: $$\dfrac{d(a^x)}{dx}=ln(a)a^{x}$$
+como se puede apreciar en una simple tabla de derivadas.
+
+Queda claro que si el exponente $a=e$ (el número exponencial o nepperiano), entonces reemplazando se obtiene:
+
+$$d \left (e^{f(x)} \right)=ln(e)e^{f(x)}df(x)=e^{f(x)}df(x)$$
+
+> Así, para el caso más simple $f(x)=x$, puede comprobrase que (verifique): $$\dfrac{d(e^x)}{dx}=e^x$$. 
+
+Finalmente para la función inversa de la exponenciación, la logaritmación $g(x)=ln(f(x))$, la diferenciación queda dada mediante:
+
+$$d(ln(f(x))=\dfrac{1}{f(x)}df(x)$$
+
+> Así, puede demostrarse que para el caso más simple $f(x)=x$, será (verifique): $$\dfrac{dg(x)}{dx}=\dfrac{d(ln(x))}{dx}=\dfrac{1}{x}$$ 
+
+
+Pues bien, con la definición de estas operaciones y de las propiedades fundamentales de la diferenciación de funciones, se ha visto que para el caso más simple $f(x)=x$, la operación es directa, eliminpándose $dx$ en la expresión  resultante. A continuación, se introducirá una regla con importante aplicación (y hasta ahora, como podrá ver *a posteriori* fue aplciada implícitamente), pues nos permitirá derivar de forma sencilla funciones compuestas de la variable independiente.
+
+**Regla de la cadena**
