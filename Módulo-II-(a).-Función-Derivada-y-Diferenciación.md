@@ -113,7 +113,7 @@ f(x)'&={\dfrac{df(x)}{dx}}
 
 > Asimismo, puede observase que se deduce $f(x)'dx=df(x)$. Esto es, se establece que el incremento infinitesimal de una función es igual al producto entre la derivada de la función $f(x)$ y el diferencial de la variable $dx$. Esto será fundamental para entender en mayor profundidad, posteriormente, el cálculo integral (puesto que $f(x)'dx$ será el *integrando*). 
 
-que establece que la derivada de una función $f(x)$ queda dada mediante el cociente entre ambos diferenciales. 
+que establece que la derivada $f(x)'$ de una función $f(x)$ queda dada mediante el cociente entre ambos diferenciales. 
 
 Luego, la **pregunta en términos de aplicación será por qué es conveniente la adopción de estas nociones**, **de la definición de la derivada en términos de un cociente de diferenciales**. La respuesta directa es, **la diferenciación es una operación** y luego $d$ es un operador. Así, **si se conocen las propiedades de la diferenciación, el cómputo de la derivada es directo**.
 
@@ -126,3 +126,50 @@ Así también, como **la derivada** $f'(x)$ de la función $f(x)$ representa la 
 Una aplicación de importancia de esto es el **estudio de la segunda derivada** de $f(x)$, comúnmente denotada como $f(x)''$. Esta función **describe la curvatura** de $f(x)$ y será de importante aplicación para la detección de cambios en la curvatura. 
 
 > Así como primer derivada se denota mediante $f(x)'$, la segunda se denota mediante $f(x)''$ y así en adelante. Asimismo, la notación diferencial es más conveniente, pues permite una mayor generalización. En esta se define a la derivada de orden $n$ como aquella función definida mediante la operación: $$\dfrac{d^n f(x)}{dx^n}$$. 
+
+### Propiedades de la diferenciación
+
+#### El río de los recuerdos. Cómputo de la derivada como límite. La 'vieja escuela'
+
+Antes de las propiedades de la diferenciación y su aplicación para el cómputo de derivadas, es muy posible que para esto haya tenido que desarrollar el cálculo del límite de $\lim_{\Delta x \to 0}{\frac{\Delta f(x)}{\Delta x}}$, de forma explícita. 
+
+Por ejemplo, si consideramos:
+
+$$f(x)=ax^2+bx+c$$
+
+Para esto se procedía de la siguiente forma. Se sabe que:
+
+$$\begin{align*}
+f(x)'=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}}=\lim_{\Delta x \to 0}{\dfrac{f(x+\Delta x)-f(x)}{\Delta x}}
+\end{align*}$$
+
+Luego si reemplazamos $f(x)$ por la expresión cuadrática precedente (igualdad precedente), se obtiene:
+
+$$\begin{align*}
+\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}}=\lim_{\Delta x \to 0}{\dfrac{a(x+\Delta x)^2+b(x+\Delta x)+b-(ax^2+bx+c)}{\Delta x}}
+\end{align*}$$
+
+Desarrollando el binomio y el producto $b(x+\Delta x)$, eliminando las constantes $c$, se llega a:
+
+$$\begin{align*}
+\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}}=\lim_{\Delta x \to 0}{\dfrac{ax^2+2ax\Delta x+a\Delta x^2+bx+b\Delta x-ax^2-bx}{\Delta x}}
+\end{align*}$$
+
+Aplicando propiedad distributiva y eliminando los factores con igual valor se obtiene:
+
+$$\begin{align*}
+\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}}=\lim_{\Delta x \to 0}{2ax+a\Delta x+b}=2ax+b
+\end{align*}$$
+
+Luego, finalmente puede establecerse la igualdad:
+
+$$\begin{align*}
+f(x)'=2ax+b
+\end{align*}$$
+
+
+Los pasos del método pueden repertirse para otras funciones. En lenguaje coloquial, la estrategia consiste en eliminar a $\Delta x$ del denominador, a fin de poder calcular el límite de forma directa. 
+
+Ciertamente, la aplicación de este método para polinomios de bajo orden puede no ser muy dificultosa para personas con ganas y tiempo (si quiere probar con un ejemplo inicial le recomendamos el cálculo para la función lineal. Intuitivamente podemos pensar que es una constante e igual a su pendiente, pues la recta tangente a los puntos de una recta, es la misma recta). 
+
+Como siempre hay entusiastas de la ciencia, muchas personas se dedicaron a estudiar estos límites paralas funciones polinómicas, trignométricas y exponenciales. Gracias a ello, siempre se pudo disponer de *tablas de derivadas*. Aun así, la introducción del uso del operador diferencial y sus reglas (i.e. las mismas de la derivación), nos permitirá fácilmente deducir derivadas, puesto el carácter directo de la operación. Una vez calculado el diferencial de una función $df(x)$, veremos que en el cociente $\frac{df(x)}{dx}$ (que es la función derivada), $dx$ siempre se anulará.
