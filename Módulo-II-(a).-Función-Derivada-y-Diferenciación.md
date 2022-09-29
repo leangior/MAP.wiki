@@ -24,7 +24,7 @@
 
 ## Función derivada y Concepto de Diferencial 
 
-> En el desarrollo de esta sección se asumirá que el lector está familiarizado con los conceptos básicos de función $f(x):R \to R$ de una variable real $x$ (e.g. definición, univocacidad/biyectividad, teorema de continuidad de Bolzano, funciones polinómicas y funciones trascendentales - exponenciales, logarítmicas, trigonométricas -, límites de una función, funciones invertibles y composición de funciones), propios del desarrollo de una Introducción a las Matemáticas Superiores o de las Matemáticas Generales. En todo caso, se recomienda realizar un breve repaso por los ítems mencionados. 
+> En el desarrollo de esta sección se asumirá que se está familiarizado con los conceptos básicos de función $f(x):R \to R$ de una variable real $x$ (e.g. definición, univocacidad/biyectividad, teorema de continuidad de Bolzano, funciones polinómicas y funciones trascendentales - exponenciales, logarítmicas, trigonométricas -, límites de una función, funciones invertibles y composición de funciones), propios del desarrollo de una Introducción a las Matemáticas Superiores o de las Matemáticas Generales. En todo caso, se recomienda realizar un breve repaso por los ítems mencionados. 
 
 ### Función Derivada
 
