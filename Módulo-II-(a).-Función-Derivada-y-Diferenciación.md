@@ -173,3 +173,79 @@ Los pasos del método pueden repertirse para otras funciones. En lenguaje coloqu
 Ciertamente, la aplicación de este método para polinomios de bajo orden puede no ser muy dificultosa para personas con ganas y tiempo (si quiere probar con un ejemplo inicial le recomendamos el cálculo para la función lineal. Intuitivamente podemos pensar que es una constante e igual a su pendiente, pues la recta tangente a los puntos de una recta, es la misma recta). 
 
 Como siempre hay entusiastas de la ciencia, muchas personas se dedicaron a estudiar estos límites paralas funciones polinómicas, trignométricas y exponenciales. Gracias a ello, siempre se pudo disponer de *tablas de derivadas*. Aun así, la introducción del uso del operador diferencial y sus reglas (i.e. las mismas de la derivación), nos permitirá fácilmente deducir derivadas, puesto el carácter directo de la operación. Una vez calculado el diferencial de una función $df(x)$, veremos que en el cociente $\frac{df(x)}{dx}$ (que es la función derivada), $dx$ siempre se anulará.
+
+#### Diferenciales y Diferenciación de una Función $f(x)$
+
+Al inicio de este módulo se presentó la siguiente igualdad, introduciendo el concepto de diferencial de una variable $x$ y diferencial de una función $f(x)$:
+
+$$\begin{align*}
+f(x)'=\dfrac{df(x)}{dx}
+\end{align*}$$
+
+Que como se ha visto, también puede expresarse como:
+
+$$\begin{align*}
+df(x)=f(x)'dx
+\end{align*}$$
+
+Quedando en claro que la diferenciación es una operación y, por tanto, $d$ es un operador. En consecuencia, resulta conveniente conocer las **leyes del operador** $d$ en $f(x)$. 
+
+> Ya se mencionó que esta expresión tiene importantes consecuencias operativas en el cálculo (el diferencial de una función es el integrando en el cálculo integral). Específicamente se desarrollarán a continuación las vinculadas al cómputo de la derivada. Aún así, no quisiera dejar de notarse que un aspecto *bello* de esta igualdad es que zanja algunos aspectos en la *guerra del cálculo*, librada por Newton y Leibniz [ver aquí!] (https://www.fca.unl.edu.ar/Intdef/Historia1.htm), puesto que pone en relación la notación operativa de ambos autores.
+
+#### Propiedades fundamentales
+
+En primer lugar:
+
+> 0. El diferencia de una constante escalar $k$ es siempre:
+
+$$d(k)=0$$
+
+Esto guarda sentido, puesto que si el valor es constante, cualquier diferencia finita es igual a 0 y, de ahí, que el diferencial también lo sea.
+
+Además:
+
+> 1. El diferencial del producto de un escalar $k$ y una función $f(x)$ es igual al producto de $k$ por el diferencial de la función $f(x)$:
+
+($$d(kf(x))=kdf(x)$$
+
+> 2. La diferenciación de funciones es distributiva y conmutativa en la suma (resta). Luego:
+
+$$\begin{align*}
+d(f(x)+g(x))=df(x)+dg(x)=dg(x)+df(x)
+\end{align*}$$
+
+> 3. El diferencial del producto de 2 funciones queda dao mediante (regla del producto):
+
+$$d(f(x).g(x)))=g(x)dx+f(x)dg(x)$$
+
+> 4. Finalmente, se introduce la regla del cociente:
+
+$$d \left  (\dfrac{f(x)}{g(x)} \right)=\dfrac{g(x)dx-f(x)dg(x)}{g(x)^2}$$
+
+Estas propiedades serán utilizadas para simplificar el cómputo de la derivada.
+
+#### Diferenciación de funciones
+
+A continuación, se introducen las definiciones de la operación diferenciación en funciones polinómicas, trigonométricas, potenciación y logaritmación.
+
+**Diferenciación de Polinomios**
+
+Para el caso de los polinomios, se introduce el caso general $g(x)=f(x)^n$ (podrá ver que las propiedades 1 y 2 y el desarrollo de un n-nomio así lo permiten). 
+
+> Nótese que el caso más simple será $f(x)=x$ (función identidad de la variable independiente), de manera tal que $g(x)=f(x)^n=x^n$, en dicho caso. En esta sección utilziamos $f(x)$ en lugar de $x$ pues se está trabajando con el operador 'diferencial de una función'. Asimismo, si $f(x)=x$, luegoq ueda claro que $df(x)=dx$. 
+
+Luego, la diferenciación de polinomios queda dada mediante:
+
+$$d(f(x)^n)=nf(x)^{n-1}df(x)$$
+
+> Aquí surgen **2 aspectos interesantes**. El primero, es que si recuerda la tabla de derivadas de los polinomios, la forma es exactamente la misma (ahí la relación entre operaciones). El segundo, es que **siempre al diferenciar una función, el resultado es el producto de otra función y el diferencial de la primera**. Esto último tiene consecuencias importantes en el cómputo de la derivada, al *eliminar* el denominador del cociente.
+
+> Veamos un ejemplo, **para el caso más simple** $f(x)=x$, **entonces** $dg(x)=d(f(x)^n)=nx^{n-1}dx$. 
+
+> Y de ahí, $\dfrac{dg(x)}{dx}=\dfrac{nx^{n-1}dx}{dx}=nx^{n-1}$, tal cual puede observarse en una simple tabla de derivadas.   
+
+**Diferenciación de funciones trigonométricas**
+
+> Si es necesario repasar sobre la definición de funciones trigonométricas, siempre es conveniente referirse a la circunferencia de radio 1 [ver aquí!] (https://laprofematematik.co/circunferencia-trigonometrica/)
+
+Para la forma general $g(x)=sen(f(x))$
