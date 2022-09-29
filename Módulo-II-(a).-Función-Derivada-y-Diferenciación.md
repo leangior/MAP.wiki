@@ -206,7 +206,7 @@ Además:
 
 > 1. El diferencial del producto de un escalar $k$ y una función $f(x)$ es igual al producto de $k$ por el diferencial de la función $f(x)$:
 
-($$d(kf(x))=kdf(x)$$
+$$d(kf(x))=kdf(x)$$
 
 > 2. La diferenciación de funciones es distributiva y conmutativa en la suma (resta). Luego:
 
@@ -290,7 +290,7 @@ Pues bien, con la definición de estas operaciones y de las propiedades fundamen
 
 **Regla de la cadena**
 
-Sea $g(u)$ una función de una variable $u=f(x)$ (composición de funciones), ambas funciones continuas y derivables en un dominio específico de $x$. Podrá mostrarse, que en términos algebraicos se sostiene la igualdad:
+Sea $g(u)$ una función de una variable $u=f(x)$ (i.e. luego puede realizarse la composición de funciones). Además, sean ambas funciones continuas y derivables en un dominio específico de $x$. Podrá mostrarse, que en términos algebraicos se sostiene la igualdad:
 
 $$g(x)'=\dfrac{dg(u)}{dx}=\dfrac{dg(u)}{du}\dfrac{du}{dx}$$
 
@@ -301,3 +301,28 @@ $$g(x)'=\dfrac{dg(u)}{du}\dfrac{df(x)}{dx}$$
 Que también puede expresarse como:
 
 $$g(x)'=g(u)'g(x)'$$
+
+En pocas palabras, en dicha situación la derivada $g(x)'$ equivale al producto de derivar $g(u)'$ y $f(x)$'.
+
+> **Ejemplo de aplicación de la regla de la cadena**
+>
+> Sea $g(x)=cos(u)$ con $u=f(x)$ y $f(x)=ax^n+b$. Luego, puede plantearse de acuerdo a lo formulado:
+> $$\dfrac{dg(x)}{dx}=\dfrac{dg(u)}{du}\dfrac{du}{dx}=\dfrac{g(u)}{du}\dfrac{df(x)}{dx}$$ 
+>Primeramente puede resolverse:
+> $$\dfrac{dg(u)}{du}=\dfrac{-sen(u)du}{du}=-sen(u)$$
+> Luego, mediante la aplicación de las propiedades y definiciones fundamentales de la diferenciación de funciones, también se procede a resolver:
+> $$\dfrac{du}{dx}=\dfrac{df(x)}{dx}=\dfrac{d(ax^n+b)}{dx}$$
+> $$\dfrac{du}{dx}=\dfrac{d(ax^n+b)}{dx}=\dfrac{d(ax^n)}{dx}+\dfrac{d(b)}{dx} $$
+> $$\dfrac{du}{dx}=anx^{n-1}\dfrac{dx}{dx}+0$$
+> $$\dfrac{du}{dx}=anx^{n-1}$$
+> Finalmente, reemplazando ambos resultados en la igualdad formulada originalmente, y sustituyendo mediante la definición explícita de $u=f(x)$ se obtiene:
+>
+>$$\begin{align}
+\dfrac{dg(x)}{dx}&=-ansen(u)x^{n-1} \\
+\dfrac{dg(x)}{dx}&=-ansen(ax^n+b)x^{n-1} \\
+>\end{align}$$
+> O lo que es lo mismo:
+>$$g(x)'=-ansen(ax^n+b)x^{n-1}$$
+>
+> En los slides de los talleres precedentes (NotasdeAula3.pdf) podrán obserar un desarrollo alternativo de esta regla, aplicando directamente las propiedades de diferenciación de forma recursiva, primeramente al diferenciar $g(u)$ y al reemplazar $u=f(x)$ y continuar diferenciado hasta reducir la diferenciación a $dx$, el diferencial de la variable independiente de la función (composición) explícita $g(x)$ (debe tenerse en cuenta que hay una errata en la primer linea del último paso del desarrollo - una $n$ de más, que luego se corrige -). 
+
