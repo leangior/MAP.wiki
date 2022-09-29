@@ -284,6 +284,20 @@ $$d(ln(f(x))=\dfrac{1}{f(x)}df(x)$$
 > Así, puede demostrarse que para el caso más simple $f(x)=x$, será (verifique): $$\dfrac{dg(x)}{dx}=\dfrac{d(ln(x))}{dx}=\dfrac{1}{x}$$ 
 
 
-Pues bien, con la definición de estas operaciones y de las propiedades fundamentales de la diferenciación de funciones, se ha visto que para el caso más simple $f(x)=x$, la operación es directa, eliminpándose $dx$ en la expresión  resultante. A continuación, se introducirá una regla con importante aplicación (y hasta ahora, como podrá ver *a posteriori* fue aplciada implícitamente), pues nos permitirá derivar de forma sencilla funciones compuestas de la variable independiente.
+Pues bien, con la definición de estas operaciones y de las propiedades fundamentales de la diferenciación de funciones, se ha visto que para el caso más simple $f(x)=x$, la operación es directa, eliminpándose $dx$ en la expresión  resultante. A continuación, se introducirá una regla con importante aplicación (y hasta ahora, como podrá ver *a posteriori* fue aplicada implícitamente), pues nos permitirá derivar de forma sencilla funciones compuestas de la variable independiente.
 
 **Regla de la cadena**
+
+**Regla de la cadena**
+
+Sea $g(u)$ una función de una variable $u=f(x)$ (composición de funciones), ambas funciones continuas y derivables en un dominio específico de $x$. Podrá mostrarse, que en términos algebraicos se sostiene la igualdad:
+
+$$g(x)'=\dfrac{dg(u)}{dx}=\dfrac{dg(u)}{du}\dfrac{du}{dx}$$
+
+Que en términos operativos equivale a:
+
+$$g(x)'=\dfrac{dg(u)}{du}\dfrac{df(x)}{dx}$$
+
+Que también puede expresarse como:
+
+$$g(x)'=g(u)'g(x)'$$
