@@ -11,7 +11,7 @@
 
 1. Problemas de Extremos (máximos/mínimos, locales/globales, puntos de inflexión)
     
-    * Ejemplos: Estimar rendimientos o puntos de localización óptimos. Estimar el pico y el tiempo al pico de distintas señales (e.g. concentración de un contaminante, caudal líquido en una sección fluvial)Estimar puntos de inflexión (función curvatura). 
+    * Ejemplos: Estimar rendimientos o puntos de localización óptimos. Estimar el pico y el tiempo al pico de distintas señales (e.g. concentración de un contaminante, caudal líquido en una sección fluvial). Estimar puntos de inflexión (función curvatura). 
     
     
 >
