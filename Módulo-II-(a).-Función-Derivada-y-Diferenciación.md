@@ -90,11 +90,7 @@ $$\begin{align}
 f(x)'=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}}
 \end{align}$$
 
-> La interpretación geométrica es la siguiente: si $\Delta x \to 0$, luego también $\Delta f(x) \to 0$ . Consecuentemente, en el límite, la **recta secante**  de la Fig. 1 se transformará en una **recta tangente**, aquella que *pasa* solamente por el punto con coordenadas $x_1$ y $f(x_1)$. Luego, **el límite del cociente de estos incrementos finitos representa la tasa de cambio local o instantánea** de $f(x)$ en $x_1$, **cuyo valor será igual a la pendiente de esta recta tangente** a $f(x)$ en $x_1,f(x_1)$. En la Fig. 2 se presenta una animación que da cuenta de esto. 
-
-<p align = "center">
-![Concepto de Derivada y relación con la pendiente de la recta tangente y la noción de cociente de diferenciales](http://pormasmatematica.com.ar/wp-content/uploads/2018/08/gif-Derivada.gif)
-</p>
+> La interpretación geométrica es la siguiente: si $\Delta x \to 0$, luego también $\Delta f(x) \to 0$ . Consecuentemente, en el límite, la **recta secante**  de la Fig. 1 se transformará en una **recta tangente**, aquella que *pasa* solamente por el punto con coordenadas $x_1$ y $f(x_1)$. Luego, **el límite del cociente de estos incrementos finitos representa la tasa de cambio local o instantánea** de $f(x)$ en $x_1$, **cuyo valor será igual a la pendiente de esta recta tangente** a $f(x)$ en $x_1,f(x_1)$. En la Fig. 2 se presenta una animación que da cuenta de esto y lo pone en relación con la noción de diferencial. 
      
 
 ### Noción de diferencial. Derivada como cociente de diferenciales
@@ -115,6 +111,12 @@ $$\begin{align}
 f(x)'&=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}} \\
 f(x)'&={\dfrac{df(x)}{dx}}
 \end{align}$$
+
+![Concepto de Derivada y relación con la pendiente de la recta tangente y la noción de cociente de diferenciales](http://pormasmatematica.com.ar/wp-content/uploads/2018/08/gif-Derivada.gif)
+
+<p align = "center">
+Fig.2 - Derivada como límite del cociente de incrementales de la función f(x) y la variable independiente x, relación con el cociente de diferenciales
+</p>
 
 > Asimismo, puede observase que se deduce $f(x)'dx=df(x)$. Esto es, se establece que el incremento infinitesimal de una función es igual al producto entre la derivada de la función $f(x)$ y el diferencial de la variable $dx$. Esto será fundamental para entender en mayor profundidad, posteriormente, el cálculo integral (puesto que $f(x)'dx$ será el *integrando*). 
 
