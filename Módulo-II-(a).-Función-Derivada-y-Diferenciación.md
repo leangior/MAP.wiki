@@ -232,7 +232,7 @@ A continuación, se introducen las definiciones de la operación diferenciación
 
 Para el caso de los polinomios, se introduce el caso general $g(x)=f(x)^n$ (podrá ver que las propiedades 1 y 2 y el desarrollo de un n-nomio así lo permiten). 
 
-> Nótese que el caso más simple será $f(x)=x$ (función identidad de la variable independiente), de manera tal que $g(x)=f(x)^n=x^n$, en dicho caso. En esta sección utilziamos $f(x)$ en lugar de $x$ pues se está trabajando con el operador 'diferencial de una función'. Asimismo, si $f(x)=x$, luegoq ueda claro que $df(x)=dx$. 
+> Nótese que el caso más simple será $f(x)=x$ (función identidad de la variable independiente), de manera tal que $g(x)=f(x)^n=x^n$, en dicho caso. En esta sección utilziamos $f(x)$ en lugar de $x$ pues se está trabajando con el operador 'diferencial de una función'. Asimismo, si $f(x)=x$, luego queda claro que $df(x)=dx$. 
 
 Luego, la diferenciación de polinomios queda dada mediante:
 
