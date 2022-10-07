@@ -257,7 +257,7 @@ $$d(f(x)^n)=nf(x)^{n-1}df(x)$$
 
 Para la forma general $g(x)=sen(f(x))$, $dg(x)$ será:
 
-$$d(sen(f(x))==cos(f(x))df(x)$$
+$$d(sen(f(x))=cos(f(x))df(x)$$
 
 > Así, en el caso maś simple si $f(x)=x$, luego $d(sen(x))=cos(x)dx$. De forma tal que:  $$\dfrac{d(sen(x))}{dx}=cos(x)$$ Tal cual se puede apreciar en una simple tabla de derivadas. Esto también podrá verificarlo de manera análoga en todas las definiciones posteriores.
 
@@ -295,8 +295,6 @@ Pues bien, con la definición de estas operaciones y de las propiedades fundamen
 
 **Regla de la cadena**
 
-**Regla de la cadena**
-
 Sea $g(u)$ una función de una variable $u=f(x)$ (i.e. luego puede realizarse la composición de funciones). Además, sean ambas funciones continuas y derivables en un dominio específico de $x$. Podrá mostrarse, que en términos algebraicos se sostiene la igualdad:
 
 $$g(x)'=\dfrac{dg(u)}{dx}=\dfrac{dg(u)}{du}\dfrac{du}{dx}$$
@@ -314,7 +312,7 @@ En pocas palabras, en dicha situación la derivada $g(x)'$ equivale al producto 
 > **Ejemplo de aplicación de la regla de la cadena**
 >
 > Sea $g(x)=cos(u)$ con $u=f(x)$ y $f(x)=ax^n+b$. Luego, puede plantearse de acuerdo a lo formulado:
-> $$\dfrac{dg(x)}{dx}=\dfrac{dg(u)}{du}\dfrac{du}{dx}=\dfrac{g(u)}{du}\dfrac{df(x)}{dx}$$ 
+> $$\dfrac{dg(x)}{dx}=\dfrac{dg(u)}{du}\dfrac{du}{dx}=\dfrac{dg(u)}{du}\dfrac{df(x)}{dx}$$ 
 >Primeramente puede resolverse:
 > $$\dfrac{dg(u)}{du}=\dfrac{-sen(u)du}{du}=-sen(u)$$
 > Luego, mediante la aplicación de las propiedades y definiciones fundamentales de la diferenciación de funciones, también se procede a resolver:
