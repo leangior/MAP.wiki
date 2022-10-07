@@ -227,7 +227,7 @@ $$d(f(x).g(x)))=g(x)df(x)+f(x)dg(x)$$
 
 > 4. Finalmente, se introduce la regla del cociente:
 
-$$d \left  (\dfrac{f(x)}{g(x)} \right)=\dfrac{g(x)dx-f(x)dg(x)}{g(x)^2}$$
+$$d \left  (\dfrac{f(x)}{g(x)} \right)=\dfrac{g(x)df(x)-f(x)dg(x)}{g(x)^2}$$
 
 Estas propiedades serán utilizadas para simplificar el cómputo de la derivada.
 
