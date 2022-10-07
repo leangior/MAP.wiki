@@ -223,7 +223,7 @@ d(f(x)+g(x))=df(x)+dg(x)=dg(x)+df(x)
 
 > 3. El diferencial del producto de 2 funciones queda dado mediante (regla del producto):
 
-$$d(f(x).g(x)))=g(x)df(x)+f(x)dg(x)$$
+$$d(f(x).g(x))=g(x)df(x)+f(x)dg(x)$$
 
 > 4. Finalmente, se introduce la regla del cociente:
 
@@ -267,7 +267,7 @@ $$d(cos(f(x))=-sen(f(x))df(x)$$
 
 Finalmente para $g(x)=tan(f(x))$:
 
-$$d(cos(f(x))=sec^2(f(x))df(x)$$
+$$d(tan(f(x))=sec^2(f(x))df(x)$$
 
 **Diferenciación de funciones potenciales/exponenciales**
 
