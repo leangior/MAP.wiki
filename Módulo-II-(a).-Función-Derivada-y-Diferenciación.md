@@ -221,9 +221,9 @@ $$\begin{align*}
 d(f(x)+g(x))=df(x)+dg(x)=dg(x)+df(x)
 \end{align*}$$
 
-> 3. El diferencial del producto de 2 funciones queda dao mediante (regla del producto):
+> 3. El diferencial del producto de 2 funciones queda dado mediante (regla del producto):
 
-$$d(f(x).g(x)))=g(x)dx+f(x)dg(x)$$
+$$d(f(x).g(x)))=g(x)df(x)+f(x)dg(x)$$
 
 > 4. Finalmente, se introduce la regla del cociente:
 
