@@ -153,7 +153,7 @@ f(x)'=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}}=\lim_{\Delta x \to 0}
 Luego si reemplazamos $f(x)$ por la expresión cuadrática precedente (igualdad precedente), se obtiene:
 
 $$\begin{align*}
-\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}}=\lim_{\Delta x \to 0}{\dfrac{a(x+\Delta x)^2+b(x+\Delta x)+b-(ax^2+bx+c)}{\Delta x}}
+\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}}=\lim_{\Delta x \to 0}{\dfrac{a(x+\Delta x)^2+b(x+\Delta x)+c-(ax^2+bx+c)}{\Delta x}}
 \end{align*}$$
 
 Desarrollando el binomio y el producto $b(x+\Delta x)$, eliminando las constantes $c$, se llega a:
