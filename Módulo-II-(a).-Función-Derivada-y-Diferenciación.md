@@ -351,6 +351,4 @@ Así por ejemplo, la Fig. 3 muestra como un ingreso instantáneo de caudal de 50
 
 <p align = "center">
 Fig.3 - Fig.3 - Modelo de tránsito de un caudal instantáneo de 500 m³/s sobre un tramo compuesto por 3 reservorios lineales, cada uno con un tiempo de residencia promedio de 2.5 días. El modelo representa como este ingreso instantáneo se distribuiría en su arribo a la salida del sistema (la descarga del 3 reservorio). Nótese el claro desarrollo de un pico, luego de la fase de ascenso y la posterior recesión (extinción exponencial), luego de un punto de inflexión o cambio de curvatura. Esto es común al apreciar 'tránsitos de avenidas' y, por tanto, el modelo puede utilizarse en varias situaciones, sobre todo, en aquellas que pueda asumirse una respuesta lineal (no en el caso de propagación rápida por rotura de una presa!).
-
-Representación gráfica de una función f(x) en un sistemas de coordenadas rectangular. Puede notarse que un incremento finito de la variable x se asocia a un incremento finito de la función f(x). El cociente de estos incrementos representa la tasa promedio de cambio de la función f(x) entre los dos valores x considerados (tasa promedio en intervalo en x) 
 </p>
