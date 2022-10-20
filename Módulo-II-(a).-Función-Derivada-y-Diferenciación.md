@@ -341,7 +341,7 @@ Como veremos luego, cuando se desarrollen las Ecuaciones Diferenciales Ordinaria
 
 $$Q(t)=\dfrac{Q_0}{(N-1)!} \left(\dfrac{t}{k} \right)^{N-1} e^{-t/k} $$
 
-En donde $Q(t)$ es el caudal o la concentración de un contaminante observado aguas abajo en el instante $t$ (con $t=0$ indicando el instante inicial del tránsito o del vuelco de un contaminante). El parámetro $N$ representa la cantidad de reservorios, la función $(N-1)!$ se conoce como función factorial [(ver aquí!)] (ttps://es.wikipedia.org/wiki/Factorial). Finalmente, $k$ un parámetro que representa el tiempo de residencia promedio de una partícula de agua o de la sustancia contaminante y $Q_0$ representa el impulso de caudal ingresante al tramo o la concentración de contaminante que se volcó en el instante $t=0$.
+En donde $Q(t)$ es el caudal o la concentración de un contaminante observado aguas abajo en el instante $t$ (con $t=0$ indicando el instante inicial del tránsito o del vuelco de un contaminante, de forma tal que $t>=0$). El parámetro $N$ representa la cantidad de reservorios, la función $(N-1)!$ se conoce como función factorial [(ver aquí!)] (ttps://es.wikipedia.org/wiki/Factorial). Finalmente, $k$ un parámetro que representa el tiempo de residencia promedio de una partícula de agua o de la sustancia contaminante y $Q_0$ representa el impulso de caudal ingresante al tramo o la concentración de contaminante que se volcó en el instante $t=0$.
 
 Así por ejemplo, la Fig. 3 muestra como un ingreso instantáneo de caudal de 500 $m^3/s$ se distribuiría a la salida de un tramo compuesto por 3 reservorios lineales, con tiempo de residencia $k$ igual a 2.5 días, y $t$ expresado en días. 
 
@@ -350,7 +350,47 @@ Así por ejemplo, la Fig. 3 muestra como un ingreso instantáneo de caudal de 50
 </p>
 
 <p align = "center">
-Fig.3 - Fig.3 - Modelo de tránsito de un caudal instantáneo de 500 m³/s sobre un tramo compuesto por 3 reservorios lineales, cada uno con un tiempo de residencia promedio de 2.5 días. El modelo representa como este ingreso instantáneo se distribuiría en su arribo a la salida del sistema (la descarga del 3 reservorio). Nótese el claro desarrollo de un pico, luego de la fase de ascenso y la posterior recesión (extinción exponencial), luego de un punto de inflexión o cambio de curvatura. Esto es común al apreciar 'tránsitos de avenidas' y, por tanto, el modelo puede utilizarse en varias situaciones, sobre todo, en aquellas que pueda asumirse una respuesta lineal (no en el caso de propagación rápida por rotura de una presa!).
+Fig.3 - Modelo de tránsito de un caudal instantáneo de 500 m³/s sobre un tramo compuesto por 3 reservorios lineales, cada uno con un tiempo de residencia promedio de 2.5 días. El modelo representa como este ingreso instantáneo se distribuiría en su arribo a la salida del sistema (la descarga del 3 reservorio). Nótese el claro desarrollo de un pico, luego de la fase de ascenso y la posterior recesión (extinción exponencial), luego de un punto de inflexión o cambio de curvatura. Esto es común al apreciar 'tránsitos de avenidas' y, por tanto, el modelo puede utilizarse en varias situaciones, sobre todo, en aquellas que pueda asumirse una respuesta lineal (no en el caso de propagación rápida por rotura de una presa!).
 </p>
 
-> Para el caso de este modelo, bien podríamos indagar si bien pudiera establecerse alguna relación directa entre el _tiempo al pico_ $t_p$ (el instante en que $Q(t)$ es máximo) y el parámetro de _tiempo de residencia_ $k$. Entre otras cosas, puesto que observado un tiempo al pico, bien podría permitirnos inferir el valor del parámetro o, simplemente, dado que conociendo el parámetro se podría calcular directamente este.
+Para el caso de este modelo, bien podríamos indagar si bien pudiera establecerse alguna relación directa entre el _tiempo al pico_ $t_p$ (el instante en que $Q(t)$ es máximo) y el parámetro de _tiempo de residencia_ $k$. Entre otras cosas, puesto que observado un tiempo al pico, bien podría permitirnos inferir el valor del parámetro o, simplemente, dado que conociendo el parámetro se podría calcular directamente este.
+
+> En efecto, si el tiempo al pico $t_p$ es el instante para el cual la función $Q(t)$ se maximiza luego debe satisfacerse:
+
+$$\dfrac{dQ}{dt}=0$$
+
+Por lo que primero se procede a calcular la primer derivada. Aplicando las propiedades de diferenciación podemos desarrollar esto mediante:
+
+$$\begin{align*}
+\dfrac{dQ}{dt}=\dfrac{Q_0}{(N-1)!} \dfrac{d}{dt} \left[ \left (\dfrac{t}{k} \right)^{N-1} e^{-t/k} \right]
+\end{align*}
+$$
+
+Aplicando la regla del producto y la definición de diferenciación de un polinomio y de la función exponencial, se obtiene:
+
+$$\begin{align*}
+\dfrac{dQ}{dt}=\dfrac{Q_0}{(N-1)!} \left [ - \left (\dfrac{t}{k} \right)^{N-1} \dfrac{e^{-t/k}}{k} + \dfrac{(N-1)}{k} \left (\dfrac{t}{k} \right)^{N-2} e^{-t/k} \right ]
+\end{align*}
+$$
+
+De manera tal que **igualando a 0 la derivada** y utilizando el factor común $\left (\dfrac{t}{k} \right)^{N-2} \dfrac{e^{-t/k}}{k}$, eliminando $\dfrac{Q_0}{(N-1)!}$ (puesto que al realizar $\frac{dQ}{d0}=0$ así puede hacerse, pues es una constante que puede _sacarse_ de la diferenciación - verifique, propiedad 0 -), **se debe satisfacer**:
+$$\begin{align*}
+\left (\dfrac{t}{k} \right)^{N-2} \dfrac{e^{-t/k}}{k} \left (\dfrac{-t}{k}  + N - 1 \right)=0
+\end{align*}
+$$
+
+Luego, por un lado se sabe que:
+
+$$\left (\dfrac{t}{k} \right)^{N-2} \dfrac{e^{-t/k}}{k}=0$$
+
+si y sólo si $t=0$. Y en tal caso es un mínimo. Luego, resta analizar el otro término, evaluando para qué valores de $t>=0$ se satisface:
+
+$$\left (\dfrac{-t}{k}  + N - 1 \right)=0$$
+
+Concluyendo que $t$ debe ser:
+
+$$t=(N-1)k$$
+
+Como puede observarse, en este tipo de función este valor será un máximo absoluto, por tanto bien puede corrobarse que para este modelo, siempre será:
+
+$$t_p=(N-1)k$$
