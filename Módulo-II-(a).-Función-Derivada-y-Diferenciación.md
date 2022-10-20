@@ -395,3 +395,5 @@ $$t=(N-1)k$$
 Como puede observarse, en este tipo de función este valor será un máximo absoluto, por tanto bien puede corrobarse que para este modelo, siempre será:
 
 $$t_p=(N-1)k$$
+
+Así, para el caso del ejemplo de la Fig. 3 si $N=3$ y $k=2.5$ días, luego $t_p$ será igual a 5 días. Por otro lado, si hubieran informado que se tratara de un sistema con 3 reservorios lineales, con pico de respuesta al impulso igual $t_p=5$ días, se podría haber deducido que $k=2.5$ días.
