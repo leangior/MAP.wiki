@@ -409,3 +409,45 @@ En principio diremos que un espacio isotrópico es aquel para el cual la variaci
 <p align = "center">
 Fig.3 - Modelo de localización de la Teoría del Lugar Central. La renta urbana depende únicamente de la distancia al centro de servicios (CBD), sin importar la dirección considerada.
 </p>
+
+### Ejemplo 2. Localización óptima en un espacio isotrópico. Un primer modelo simple.
+
+En principio diremos que un espacio isotrópico es aquel para el cual la variación de una magnitud $z$ sólo depende de la _distancia_ $x$ a un foco o punto central, _sin importar la dirección_ ($x$>=0). Este tipo de asunción sobre la variación de un campo escalar, por ejemplo _la renta urbana_, fue ampliamente utilziado en Ecología y en Geografía Urbana. En esta última disciplina dio lugar a la Teoría del lugar central de E. Burguess (1925) [(ver aquí)](https://hum.unne.edu.ar/biblioteca/apuntes/Apuntes%20Ciencias%20de%20la%20Educacion/Sociologia/Unidad3/ChicagoBurgess.pdf), de la Escuela de Chicago (Fig. 4).
+
+<p align = "center">
+[[https://github.com/leangior/MAP/blob/main/imgs/Burguess.png]]
+</p>
+
+<p align = "center">
+Fig.3 - Modelo de localización de la Teoría del Lugar Central. La renta urbana depende únicamente de la distancia al centro de servicios (CBD), sin importar la dirección considerada.
+</p>
+
+En consecuencia, podrá decirse que el modelo se simplifica a una relación $z(x)$ (el escalar z es función de una variable x). Por lo general, podemos partir de la asunción que la renta urbana estará controlada por:
+
+* El costo de de desplazarse al centro desde el lugar de residencia. El cual se incrementa a medida que la distancia $x$ también crece. En principio consideraremos que este costo se incrementa linealmente a una tasa $a$ (energía o dinero por unidad de longitud), esto es:
+
+$$C_t(x)=ax$$
+
+En donde $C_t(x)$ reprenta el costo de transporte a una distancia $x$ del centro.
+
+* El costo de residencia o de establecerse en un sitio particular. Este costo dependerá de varios factores. En una primera y simple aproximación supondremos que este decrece exponencialmente desde el centro a la periferia (se asume que la competencia por el espacio es mayor), siguiendo la ley:
+
+$$C_r(x)=C_0e^{-x/k}$$
+
+En donde $C_0$ es el costo fijo cuando $x=0$ y $k$ es un parámetro que regula la caída de la renta de residencia (en unidades de longitud).
+
+El costo total $C(x)$ queda dado entonces por:
+
+$$C(x)=C_t(x)+C_r(x)=ax+C_0e^{-x/k}$$
+
+Luego, si quiéramos evaluar en qué sitio se minimizaría la renta y, por tanto, el costo de situarse en el mismo, se encontraría un sitio óptimo. Nuevamente, para esto se procede evaluando:
+
+$$\dfrac{dC}{dx}=0$$
+
+Desarrollando, mediante la propiedad distributiva de la diferenciación y mediante las definiciones para polinomios (una recta lo es, de grado 1) y exponenciales, se obtiene:
+
+$$\dfrac{dC}{dx}=a-\dfrac{C_0}{k}e^{-x/k}=0$$
+
+de modo tal que operando se obtiene, que el candidato a mínimo debe satisfacer:
+
+$$x=- k \left [ln(a) + ln (C_0) - ln(k) \right]$$
