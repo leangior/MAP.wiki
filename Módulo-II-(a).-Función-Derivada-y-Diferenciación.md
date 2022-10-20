@@ -407,7 +407,7 @@ En principio diremos que un espacio isotrópico es aquel para el cual la variaci
 </p>
 
 <p align = "center">
-Fig.3 - Modelo de localización de la Teoría del Lugar Central. La renta urbana depende únicamente de la distancia al centro de servicios (CBD), sin importar la dirección considerada.
+Fig.4 - Modelo de localización de la Teoría del Lugar Central. La renta urbana depende únicamente de la distancia al centro de servicios (CBD), sin importar la dirección considerada.
 </p>
 
 En consecuencia, podrá decirse que el modelo se simplifica a una relación $z(x)$ (el escalar z es función de una variable x). Por lo general, podemos partir de la asunción que la renta urbana estará controlada por:
@@ -439,3 +439,11 @@ $$\dfrac{dC}{dx}=a-\dfrac{C_0}{k}e^{-x/k}=0$$
 de modo tal que operando se obtiene, que el candidato a mínimo debe satisfacer:
 
 $$x=- k \left [ln(a) + ln (C_0) - ln(k) \right]$$
+
+<p align = "center">
+[[https://github.com/leangior/MAP/blob/main/imgs/ModeloLoc.png]]
+</p>
+
+<p align = "center">
+Fig.5 - Ejemplo del modelo desarrollado.
+</p>
