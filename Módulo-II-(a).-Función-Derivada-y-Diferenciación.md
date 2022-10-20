@@ -331,3 +331,26 @@ En pocas palabras, en dicha situación la derivada $g(x)'$ equivale al producto 
 >
 > En los slides de los talleres precedentes (NotasdeAula3.pdf) podrán obserar un desarrollo alternativo de esta regla, aplicando directamente las propiedades de diferenciación de forma recursiva, primeramente al diferenciar $g(u)$ y al reemplazar $u=f(x)$ y continuar diferenciado hasta reducir la diferenciación a $dx$, el diferencial de la variable independiente de la función (composición) explícita $g(x)$ (debe tenerse en cuenta que hay una errata en la primer linea del último paso del desarrollo - una $n$ de más, que luego se corrige -). 
 
+## Ejemplos de Aplicación
+
+### Ejemplo 1. Determinación del tiempo al pico y su relación con el tiempo de residencia para un modelo de tránsito de caudales 
+
+Para la simulación del tránsito de caudales o de contaminantes sobre una red fluvial, más específicamente para la elaboración de funciones de transferencia en sistemas lineales, es común asumir un función de impulso-respuesta, que muestra cómo se distribuiría temporalmente el volumen de la escorrentía generado en una cuenca en el punto de cierre de esta, el traslado del caudal registrado aguas arriba hacia un punto situado aguas abajo o el volumen del vuelco de un contaminante desde un punto situado aguas arriba en su arribo a un sitio aguas abajo. Una aproximación para elaborar dicha función de transferencia consiste en _conceptualizar_  la red fluvial o el tramo como un sistema de reservorios en serie, para los cuales la relación entre la descarga y el almacenamiento es lineal ($S=kQ$, con $S$ siendo el almacenamiento, $Q$ el caudal y $k$ una constante de proprocionalidad que representa el tiempo de residencia medio). 
+
+Como veremos luego, cuando se desarrollen las Ecuaciones Diferenciales Ordinarias Lineales de Primer Grado, esta asunción conduce al siguiente modelo matemático (por ahora, tómelo por hecho!):
+
+$$Q(t)=\dfrac{Q_0}{(N-1)!} \left(\dfrac{t}{k} \right)^{N-1} e^{-t/k} $$
+
+En donde $Q(t)$ es el caudal o la concentración de un contaminante observado aguas abajo en el instante $t$ (con $t=0$ indicando el instante inicial del tránsito o del vuelco de un contaminante). El parámetro $N$ representa la cantidad de reservorios, la función $(N-1)!$ se conoce como función factorial [(ver aquí!)] (ttps://es.wikipedia.org/wiki/Factorial). Finalmente, $k$ un parámetro que representa el tiempo de residencia promedio de una partícula de agua o de la sustancia contaminante y $Q_0$ representa el impulso de caudal ingresante al tramo o la concentración de contaminante que se volcó en el instante $t=0$.
+
+Así por ejemplo, la Fig. 3 muestra como un ingreso instantáneo de caudal de 500 $m^3/s$ se distribuiría a la salida de un tramo compuesto por 3 reservorios lineales, con tiempo de residencia $k$ igual a 2.5 días, y $t$ expresado en días. 
+
+<p align = "center">
+[[https://github.com/leangior/MAP/blob/main/imgs/ModeloGamma.png]]
+</p>
+
+<p align = "center">
+Fig.3 - Modelo de tránsito de un caudal instantáneo de 500 m³/s sobre un tramo compuesto por 3 reservorios lineales, cada uno con un tiempo de residencia promedio de 2.5 días. El modelo representa como este ingreso instantáneo se distribuiría en su arribo a la salida del sistema (la descarga del 3 reservorio). 
+
+Representación gráfica de una función f(x) en un sistemas de coordenadas rectangular. Puede notarse que un incremento finito de la variable x se asocia a un incremento finito de la función f(x). El cociente de estos incrementos representa la tasa promedio de cambio de la función f(x) entre los dos valores x considerados (tasa promedio en intervalo en x) 
+</p>
