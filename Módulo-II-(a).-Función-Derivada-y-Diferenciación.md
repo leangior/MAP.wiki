@@ -341,7 +341,7 @@ Como veremos luego, cuando se desarrollen las Ecuaciones Diferenciales Ordinaria
 
 $$Q(t)=\dfrac{Q_0}{(N-1)!} \left(\dfrac{t}{k} \right)^{N-1} e^{-t/k} $$
 
-En donde $Q(t)$ es el caudal o la concentración de un contaminante observado aguas abajo en el instante $t$ (con $t=0$ indicando el instante inicial del tránsito o del vuelco de un contaminante, de forma tal que $t>=0$). El parámetro $N$ representa la cantidad de reservorios, la función $(N-1)!$ se conoce como función factorial [(ver aquí!)] (ttps://es.wikipedia.org/wiki/Factorial). Finalmente, $k$ un parámetro que representa el tiempo de residencia promedio de una partícula de agua o de la sustancia contaminante y $Q_0$ representa el impulso de caudal ingresante al tramo o la concentración de contaminante que se volcó en el instante $t=0$.
+En donde $Q(t)$ es el caudal o la concentración de un contaminante observado aguas abajo en el instante $t$ (con $t=0$ indicando el instante inicial del tránsito o del vuelco de un contaminante, de forma tal que $t>=0$). El parámetro $N$ representa la cantidad de reservorios, la función $(N-1)!$ se conoce como función factorial [(ver aquí!)] (https://es.wikipedia.org/wiki/Factorial). Finalmente, $k$ un parámetro que representa el tiempo de residencia promedio de una partícula de agua o de la sustancia contaminante y $Q_0$ representa el impulso de caudal ingresante al tramo o la concentración de contaminante que se volcó en el instante $t=0$.
 
 Así por ejemplo, la Fig. 3 muestra como un ingreso instantáneo de caudal de 500 $m^3/s$ se distribuiría a la salida de un tramo compuesto por 3 reservorios lineales, con tiempo de residencia $k$ igual a 2.5 días, y $t$ expresado en días. 
 
