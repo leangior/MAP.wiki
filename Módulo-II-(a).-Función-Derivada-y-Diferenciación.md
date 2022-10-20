@@ -398,18 +398,6 @@ $$t_p=(N-1)k$$
 
 Así, para el caso del ejemplo de la Fig. 3 si $N=3$ y $k=2.5$ días, luego $t_p$ será igual a 5 días. Por otro lado, si hubieran informado que se tratara de un sistema con 3 reservorios lineales, con pico de respuesta al impulso igual $t_p=5$ días, se podría haber deducido que $k=2.5$ días.
 
-### Ejemplo 2. Localización óptima en un espacio isotrópico. Un primer modelo simple de Ecología Humana.
-
-En principio diremos que un espacio isotrópico es aquel para el cual la variación de una magnitud $z$ sólo depende de la _distancia_ $x$, _sin importar la dirección_. Este tipo de asunción sobre la variación de un campo escalar, por ejemplo _la renta urbana_, fue ampliamente utilizado en Ecología y en Geografía Urbana. En esta última disciplina dio lugar a la Teoría del lugar central de E. Burguess (1925) [(ver aquí)](https://hum.unne.edu.ar/biblioteca/apuntes/Apuntes%20Ciencias%20de%20la%20Educacion/Sociologia/Unidad3/ChicagoBurgess.pdf), de la Escuela de Chicago (Fig. 4).
-
-<p align = "center">
-[[https://github.com/leangior/MAP/blob/main/imgs/Burguess.png]]
-</p>
-
-<p align = "center">
-Fig.3 - Modelo de localización de la Teoría del Lugar Central. La renta urbana depende únicamente de la distancia al centro de servicios (CBD), sin importar la dirección considerada.
-</p>
-
 ### Ejemplo 2. Localización óptima en un espacio isotrópico. Un primer modelo simple.
 
 En principio diremos que un espacio isotrópico es aquel para el cual la variación de una magnitud $z$ sólo depende de la _distancia_ $x$ a un foco o punto central, _sin importar la dirección_ ($x$>=0). Este tipo de asunción sobre la variación de un campo escalar, por ejemplo _la renta urbana_, fue ampliamente utilziado en Ecología y en Geografía Urbana. En esta última disciplina dio lugar a la Teoría del lugar central de E. Burguess (1925) [(ver aquí)](https://hum.unne.edu.ar/biblioteca/apuntes/Apuntes%20Ciencias%20de%20la%20Educacion/Sociologia/Unidad3/ChicagoBurgess.pdf), de la Escuela de Chicago (Fig. 4).
@@ -424,7 +412,7 @@ Fig.3 - Modelo de localización de la Teoría del Lugar Central. La renta urbana
 
 En consecuencia, podrá decirse que el modelo se simplifica a una relación $z(x)$ (el escalar z es función de una variable x). Por lo general, podemos partir de la asunción que la renta urbana estará controlada por:
 
-* El costo de de desplazarse al centro desde el lugar de residencia. El cual se incrementa a medida que la distancia $x$ también crece. En principio consideraremos que este costo se incrementa linealmente a una tasa $a$ (energía o dinero por unidad de longitud), esto es:
+* El costo de de desplazarse al centro desde el lugar de residencia. El cual se incrementa a medida que la distancia $x$ también crece. En principio consideraremos que este costo se incrementa linealmente a una tasa $a$, esto es:
 
 $$C_t(x)=ax$$
 
@@ -434,7 +422,7 @@ En donde $C_t(x)$ reprenta el costo de transporte a una distancia $x$ del centro
 
 $$C_r(x)=C_0e^{-x/k}$$
 
-En donde $C_0$ es el costo fijo cuando $x=0$ y $k$ es un parámetro que regula la caída de la renta de residencia (en unidades de longitud).
+En donde $C_0$ es el costo fijo cuando $x=0$ y $k$ es un parámetro que regula la caída de la renta de residencia.
 
 El costo total $C(x)$ queda dado entonces por:
 
