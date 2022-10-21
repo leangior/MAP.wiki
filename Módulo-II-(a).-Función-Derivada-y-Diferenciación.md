@@ -362,7 +362,7 @@ Así por ejemplo, la Fig. 4 muestra como un ingreso instantáneo de caudal de 50
 </p>
 
 <p align = "center">
-Fig.3 - Modelo de tránsito de un caudal instantáneo de 500 m³/s sobre un tramo compuesto por 3 reservorios lineales, cada uno con un tiempo de residencia promedio de 2.5 días. El modelo representa como este ingreso instantáneo se distribuiría en su arribo a la salida del sistema (la descarga del 3 reservorio). Nótese el claro desarrollo de un pico, luego de la fase de ascenso y la posterior recesión (extinción exponencial), luego de un punto de inflexión o cambio de curvatura, durante la fase de descenso. Esto es común al apreciar 'tránsitos de avenidas' y, por tanto, el modelo puede utilizarse en varias situaciones, sobre todo, en aquellas que pueda asumirse una respuesta lineal (no en el caso de propagación rápida por rotura de una presa!).
+Fig.4 - Modelo de tránsito de un caudal instantáneo de 500 m³/s sobre un tramo compuesto por 3 reservorios lineales, cada uno con un tiempo de residencia promedio de 2.5 días. El modelo representa como este ingreso instantáneo se distribuiría en su arribo a la salida del sistema (la descarga del 3 reservorio). Nótese el claro desarrollo de un pico, luego de la fase de ascenso y la posterior recesión (extinción exponencial), luego de un punto de inflexión o cambio de curvatura, durante la fase de descenso. Esto es común al apreciar 'tránsitos de avenidas' y, por tanto, el modelo puede utilizarse en varias situaciones, sobre todo, en aquellas que pueda asumirse una respuesta lineal (no en el caso de propagación rápida por rotura de una presa!).
 </p>
 
 Para el caso de este modelo, bien podríamos indagar si bien pudiera establecerse alguna relación directa entre el _tiempo al pico_ $t_p$ (el instante en que $Q(t)$ es máximo) y el parámetro de _tiempo de residencia_ $k$. Entre otras cosas, puesto que observado un tiempo al pico, bien podría permitirnos inferir el valor del parámetro o, simplemente, dado que conociendo el parámetro se podría calcular directamente este.
@@ -408,7 +408,7 @@ Como puede observarse, en este tipo de función este valor será un máximo abso
 
 $$t_p=(N-1)k$$
 
-Así, para el caso del ejemplo de la Fig. 3 si $N=3$ y $k=2.5$ días, luego $t_p$ será igual a 5 días. Por otro lado, si hubieran informado que se tratara de un sistema con 3 reservorios lineales, con pico de respuesta al impulso igual $t_p=5$ días, se podría haber deducido que $k=2.5$ días.
+Así, para el caso del ejemplo de la Fig. 4 si $N=3$ y $k=2.5$ días, luego $t_p$ será igual a 5 días. Por otro lado, si hubieran informado que se tratara de un sistema con 3 reservorios lineales, con pico de respuesta al impulso igual $t_p=5$ días, se podría haber deducido que $k=2.5$ días.
 
 ### Ejemplo 2. Localización óptima en un espacio isotrópico. Un primer modelo simple.
 
