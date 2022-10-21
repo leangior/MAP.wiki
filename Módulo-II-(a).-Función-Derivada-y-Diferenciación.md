@@ -335,7 +335,9 @@ En pocas palabras, en dicha situación la derivada $g(x)'$ equivale al producto 
 
 ### Ejemplo 1. Determinación del tiempo al pico y su relación con el tiempo de residencia para un modelo de tránsito de caudales 
 
-Para la simulación del tránsito de caudales o de contaminantes sobre una red fluvial, más específicamente para la elaboración de funciones de transferencia en sistemas lineales, es común asumir un función de impulso-respuesta, que muestra cómo se distribuiría temporalmente el volumen de la escorrentía generado en una cuenca en el punto de cierre de esta, el traslado del caudal registrado aguas arriba hacia un punto situado aguas abajo o el volumen del vuelco de un contaminante desde un punto situado aguas arriba en su arribo a un sitio aguas abajo. Una aproximación para elaborar dicha función de transferencia consiste en _conceptualizar_  la red fluvial o el tramo como un sistema de reservorios en serie, para los cuales la relación entre la descarga y el almacenamiento es lineal ( $S=kQ$, con $S$ siendo el almacenamiento, $Q$ el caudal y $k$ una constante de proprocionalidad que representa el tiempo de residencia medio). 
+Para la simulación del tránsito de caudales o de contaminantes sobre una red fluvial, más específicamente para la elaboración de funciones de transferencia en sistemas lineales, es común asumir un función de impulso-respuesta, que muestra cómo se distribuiría temporalmente un impulso de escorrentía generado en una cuenca sobre el punto de cierre de esta, el traslado de un impulso de caudal registrado aguas arriba hacia un punto situado aguas abajo o el vuelco instantáneo de un contaminante, desde un punto situado aguas arriba en su arribo a un sitio aguas abajo, entre otras situaciones (e.g. también puede simular la distribución temporal en respuesta a la ingesta instantánea de una sustancia). 
+
+Para el tránsito de caudales o de sustancia contaminantes, una aproximación para elaborar dicha función de transferencia consiste en _conceptualizar_  la red fluvial, o el tramo considerado, como un sistema de reservorios en serie, para los cuales la relación entre la descarga y el almacenamiento es lineal ( $S=kQ$, con $S$ siendo el almacenamiento, $Q$ el caudal y $k$ una constante de proprocionalidad que representa el tiempo de residencia medio). La Fig.  
 
 Como veremos luego, cuando se desarrollen las Ecuaciones Diferenciales Ordinarias Lineales de Primer Grado, esta asunción conduce al siguiente modelo matemático (por ahora, tómelo por hecho!):
 
@@ -343,14 +345,14 @@ $$Q(t)=\dfrac{Q_0}{(N-1)!} \left(\dfrac{t}{k} \right)^{N-1} e^{-t/k} $$
 
 En donde $Q(t)$ es el caudal o la concentración de un contaminante observado aguas abajo en el instante $t$ (con $t=0$ indicando el instante inicial del tránsito o del vuelco de un contaminante, de forma tal que $t>=0$). El parámetro $N$ representa la cantidad de reservorios, la función $(N-1)!$ se conoce como función factorial [(ver aquí!)](https://es.wikipedia.org/wiki/Factorial). Finalmente, $k$ es un parámetro que representa el tiempo de residencia promedio de una partícula de agua o de la sustancia contaminante y $Q_0$ representa el impulso de caudal ingresante al tramo o la concentración de contaminante que se volcó en el instante $t=0$, con las mismas unidades que $t$.
 
-Así por ejemplo, la Fig. 3 muestra como un ingreso instantáneo de caudal de 500 $m^3/s$ se distribuiría a la salida de un tramo compuesto por 3 reservorios lineales, con tiempo de residencia $k$ igual a 2.5 días, y $t$ expresado en días. 
+Así por ejemplo, la Fig. 4 muestra como un ingreso instantáneo de caudal de 500 $m^3/s$ se distribuiría a la salida de un tramo compuesto por 3 reservorios lineales, con tiempo de residencia $k$ igual a 2.5 días, y $t$ expresado en días. 
 
 <p align = "center">
 [[https://github.com/leangior/MAP/blob/main/imgs/ModeloGamma.png]]
 </p>
 
 <p align = "center">
-Fig.3 - Modelo de tránsito de un caudal instantáneo de 500 m³/s sobre un tramo compuesto por 3 reservorios lineales, cada uno con un tiempo de residencia promedio de 2.5 días. El modelo representa como este ingreso instantáneo se distribuiría en su arribo a la salida del sistema (la descarga del 3 reservorio). Nótese el claro desarrollo de un pico, luego de la fase de ascenso y la posterior recesión (extinción exponencial), luego de un punto de inflexión o cambio de curvatura, durante la fase de descenso. Esto es común al apreciar 'tránsitos de avenidas' y, por tanto, el modelo puede utilizarse en varias situaciones, sobre todo, en aquellas que pueda asumirse una respuesta lineal (no en el caso de propagación rápida por rotura de una presa!).
+Fig.4 - Modelo de tránsito de un caudal instantáneo de 500 m³/s sobre un tramo compuesto por 3 reservorios lineales, cada uno con un tiempo de residencia promedio de 2.5 días. El modelo representa como este ingreso instantáneo se distribuiría en su arribo a la salida del sistema (la descarga del 3 reservorio). Nótese el claro desarrollo de un pico, luego de la fase de ascenso y la posterior recesión (extinción exponencial), luego de un punto de inflexión o cambio de curvatura, durante la fase de descenso. Esto es común al apreciar 'tránsitos de avenidas' y, por tanto, el modelo puede utilizarse en varias situaciones, sobre todo, en aquellas que pueda asumirse una respuesta lineal (no en el caso de propagación rápida por rotura de una presa!).
 </p>
 
 Para el caso de este modelo, bien podríamos indagar si bien pudiera establecerse alguna relación directa entre el _tiempo al pico_ $t_p$ (el instante en que $Q(t)$ es máximo) y el parámetro de _tiempo de residencia_ $k$. Entre otras cosas, puesto que observado un tiempo al pico, bien podría permitirnos inferir el valor del parámetro o, simplemente, dado que conociendo el parámetro se podría calcular directamente este.
@@ -400,14 +402,14 @@ Así, para el caso del ejemplo de la Fig. 3 si $N=3$ y $k=2.5$ días, luego $t_p
 
 ### Ejemplo 2. Localización óptima en un espacio isotrópico. Un primer modelo simple.
 
-En principio diremos que un espacio isotrópico es aquel para el cual la variación de una magnitud $z$ sólo depende de la _distancia_ $x$ a un foco o punto central, _sin importar la dirección_ ($x$>=0). Este tipo de asunción sobre la variación de un campo escalar, por ejemplo _la renta urbana_, fue ampliamente utilziado en Ecología y en Geografía Urbana. En esta última disciplina dio lugar a la Teoría del lugar central de E. Burguess (1925) [(ver aquí)](https://hum.unne.edu.ar/biblioteca/apuntes/Apuntes%20Ciencias%20de%20la%20Educacion/Sociologia/Unidad3/ChicagoBurgess.pdf), de la Escuela de Chicago (Fig. 4).
+En principio diremos que un espacio isotrópico es aquel para el cual la variación de una magnitud $z$ sólo depende de la _distancia_ $x$ a un foco o punto central, _sin importar la dirección_ ($x$>=0). Este tipo de asunción sobre la variación de un campo escalar, por ejemplo _la renta urbana_, fue ampliamente utilziado en Ecología y en Geografía Urbana. En esta última disciplina dio lugar a la Teoría del lugar central de E. Burguess (1925) [(ver aquí)](https://hum.unne.edu.ar/biblioteca/apuntes/Apuntes%20Ciencias%20de%20la%20Educacion/Sociologia/Unidad3/ChicagoBurgess.pdf), de la Escuela de Chicago (Fig. 5).
 
 <p align = "center">
 [[https://github.com/leangior/MAP/blob/main/imgs/Burguess.png]]
 </p>
 
 <p align = "center">
-Fig.4 - Modelo de localización de la Teoría del Lugar Central. La renta urbana depende únicamente de la distancia al centro de servicios (CBD), sin importar la dirección considerada.
+Fig.5 - Modelo de localización de la Teoría del Lugar Central. La renta urbana depende únicamente de la distancia al centro de servicios (CBD), sin importar la dirección considerada.
 </p>
 
 En consecuencia, podrá decirse que el modelo se simplifica a una relación $z(x)$ (el escalar z es función de una variable x). Por lo general, podemos partir de la asunción que la renta urbana estará controlada por:
@@ -440,10 +442,12 @@ de modo tal que operando se obtiene, que el candidato a mínimo debe satisfacer:
 
 $$x=- k \left [ln(a) + ln (C_0) - ln(k) \right]$$
 
+La Fig. 6 muestra un modelo de este tipo, con parámetros a=1.5 ARG/km k=0.5 km y C0=100 ARG (En donde ARG representa pesos, sí... un poco desactualizado... pero en 1929 debía ser bastante!)
+
 <p align = "center">
 [[https://github.com/leangior/MAP/blob/main/imgs/ModeloLoc.png]]
 </p>
 
 <p align = "center">
-Fig.5 - Ejemplo del modelo desarrollado.
+Fig.6 - Ejemplo del modelo desarrollado.
 </p>
