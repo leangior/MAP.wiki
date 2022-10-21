@@ -337,13 +337,22 @@ En pocas palabras, en dicha situación la derivada $g(x)'$ equivale al producto 
 
 Para la simulación del tránsito de caudales o de contaminantes sobre una red fluvial, más específicamente para la elaboración de funciones de transferencia en sistemas lineales, es común asumir un función de impulso-respuesta, que muestra cómo se distribuiría temporalmente un impulso de escorrentía generado en una cuenca sobre el punto de cierre de esta, el traslado de un impulso de caudal registrado aguas arriba hacia un punto situado aguas abajo o el vuelco instantáneo de un contaminante, desde un punto situado aguas arriba en su arribo a un sitio aguas abajo, entre otras situaciones (e.g. también puede simular la distribución temporal en respuesta a la ingesta instantánea de una sustancia). 
 
-Para el tránsito de caudales o de sustancia contaminantes, una aproximación para elaborar dicha función de transferencia consiste en _conceptualizar_  la red fluvial, o el tramo considerado, como un sistema de reservorios en serie, para los cuales la relación entre la descarga y el almacenamiento es lineal ( $S=kQ$, con $S$ siendo el almacenamiento, $Q$ el caudal y $k$ una constante de proprocionalidad que representa el tiempo de residencia medio). La Fig.  
+Para el tránsito de caudales o de sustancia contaminantes, una aproximación para elaborar dicha función de transferencia consiste en _conceptualizar_  la red fluvial, o el tramo considerado, como un sistema de $n$ reservorios en serie, para los cuales la relación entre la descarga y el almacenamiento es lineal ( $S=kQ$, con $S$ siendo el almacenamiento, $Q$ el caudal y $k$ una constante de proprocionalidad que representa el tiempo de residencia medio). La Fig. 3 muestra una cascada de $n$ reservorios lineales y las funciones de transferencia que se obtendrían en cada uno de estos (si $n=1,2,3...,N$). Nótese como _la onda_ se atenúa y retarda al incrementarse el número de reservorios, por efecto del almacenamiento (esto es algo que puede observarse en el fenómeno de tránsito y que se puede reproducir con este modelo).  
 
 Como veremos luego, cuando se desarrollen las Ecuaciones Diferenciales Ordinarias Lineales de Primer Grado, esta asunción conduce al siguiente modelo matemático (por ahora, tómelo por hecho!):
 
 $$Q(t)=\dfrac{Q_0}{(N-1)!} \left(\dfrac{t}{k} \right)^{N-1} e^{-t/k} $$
 
 En donde $Q(t)$ es el caudal o la concentración de un contaminante observado aguas abajo en el instante $t$ (con $t=0$ indicando el instante inicial del tránsito o del vuelco de un contaminante, de forma tal que $t>=0$). El parámetro $N$ representa la cantidad de reservorios, la función $(N-1)!$ se conoce como función factorial [(ver aquí!)](https://es.wikipedia.org/wiki/Factorial). Finalmente, $k$ es un parámetro que representa el tiempo de residencia promedio de una partícula de agua o de la sustancia contaminante y $Q_0$ representa el impulso de caudal ingresante al tramo o la concentración de contaminante que se volcó en el instante $t=0$, con las mismas unidades que $t$.
+
+<p align = "center">
+[[https://github.com/leangior/MAP/blob/main/imgs/CascadeLinearReservoirs.png]]
+</p>
+
+<p align = "center">
+Fig.4 - Modelo de tránsito de caudal o sustancias contaminantes sobre la base de una cascada de reservorios lineales en serie (ver Nash, J. E.: The form of the instantaneous unit hydrograph, IAHS Publ., 45(3), 114-121, 1957). Se asume que un impulso de información o masa ingresa al sistema (un pulso de duración infinitesimal) y el tránsito por la cascada lo proaga en el tiempo, dando por resultado una función de transferencia. Nótese que a medida que se incrementa la cantidad $n$ de reservorios, la función obtenida presenta un pico más ténue y el tiempo al pico (la distancia temporal al inicio del tránsito) se incrementa (retardo y atenuación, por almacenamiento). Si el sistema presenta una respuesta lineal, esta función impulso-respuesta puede agregarse a pasos de cálculo de duración $\Delta t$ (mediante integración definida), obteniéndose una función de transferencia ser utilizada para la propagación de una serie de pulsos finitos de duración $\Delta t$, mediante producto matricial (siguiendo los principios de superposición y aditividad).  
+</p>
+
 
 Así por ejemplo, la Fig. 4 muestra como un ingreso instantáneo de caudal de 500 $m^3/s$ se distribuiría a la salida de un tramo compuesto por 3 reservorios lineales, con tiempo de residencia $k$ igual a 2.5 días, y $t$ expresado en días. 
 
@@ -442,7 +451,7 @@ de modo tal que operando se obtiene, que el candidato a mínimo debe satisfacer:
 
 $$x=- k \left [ln(a) + ln (C_0) - ln(k) \right]$$
 
-La Fig. 6 muestra un modelo de este tipo, con parámetros a=1.5 ARG/km k=0.5 km y C0=100 ARG (En donde ARG representa pesos, sí... un poco desactualizado... pero en 1929 debía ser bastante!)
+La Fig. 6 muestra un modelo de este tipo, con parámetros a=1.5 ARG/km k=0.5 km y C0=100 ARG (En donde ARG representa pesos, sí... un poco desactualizado... pero en 1925 debía ser bastante!)
 
 <p align = "center">
 [[https://github.com/leangior/MAP/blob/main/imgs/ModeloLoc.png]]
