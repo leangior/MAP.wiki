@@ -172,3 +172,14 @@ $$\begin{align*}
 > Finalmente, reemplazando por la expresión original $u(x)=ax+b$, se puede verificar que:
 
 $$ \int e^{ax+b} dx = \dfrac{1}{a} (e^{ax+b}+C)$$
+### La integral definida $\int_{x_1}^{x_2} f(x)dx$ 
+
+Partamos de considerar una curva $f(x)$ como la que se muestra en la figura adjunta. Supóngase que quisiéramos computar el _área bajo la curva_ para el intervalo con límite inferior $x=x_1$ y $x=x_2$. En principio, podríamos considerar un conjunto de $n$ intervalos de longitud $\Delta x$ y obtener una estimación mediante la sumatoria de los rectángulos de base $\Delta x$ y altura $f(x)$, tal como se muestra en la Fig. 1.
+
+<p align = "center">
+[[https://github.com/leangior/MAP/blob/main/imgs/Riemann.gif]]
+</p>
+
+<p align = "center">
+Fig.1 - Aproximación al cómputo del área bajo la curva de acuerdo a la suma de Riemann. 
+</p>
