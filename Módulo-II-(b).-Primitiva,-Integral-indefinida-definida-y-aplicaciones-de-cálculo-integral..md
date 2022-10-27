@@ -81,14 +81,16 @@ $$\int f(x)d \left ( g(x) \right)=f(x)g(x)-\int g(x)d \left ( f(x) \right)$$
 >
 >Si se parte del producto de 2 funciones $f(x)$ y $g(x)$, a partir de la diferenciación podrá notarse que (regla del producto):
 >
-> $$d \left(f(x)g(x) \right)=g(x)d(f(x))+f(x)d(g(x))$$
+$$d \left(f(x)g(x) \right)=g(x)d(f(x))+f(x)d(g(x))$$
 >
 > Luego, si se integran ambos miembros podrá verse que (propiedad distributiva e integral de un diferencial):
 >
-> $$\begin{align*}
+
+$$\begin{align*}
 \int d \left(f(x)g(x) \right) &= \int [g(x)d(f(x))+f(x)d(g(x))] \\
 f(x)g(x) &= \int g(x)d(f(x)) + \int f(x)d(g(x))
-> \end{align*}$$
+\end{align*}$$
+
 > Finalmente, reordenando los términos (realziando las operaciones algebraicas necesarias), se obtiene:
 >
 > $$\int f(x)d \left ( g(x) \right)=f(x)g(x)-\int g(x)d \left ( f(x) \right)$$
