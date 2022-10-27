@@ -121,11 +121,13 @@ $$\int u^n du = \dfrac{u^{n+1}}{n+1}+C$$
 >
 > Luego, si el polinomio es $f(x)=a_nx^n+a_{n-1}x^{n-1}+...+a_1x+a_0$, de acuerdo a la definición precedente y la propiedad de multiplicación por un escalar y la propiedad distributiva para la suma/resta, aplicando las definiciones precedentes se obtiene:
 >
+
 $$\begin{align*}
 \int f(x) dx &= a_n \int x^ndx+a_{n-1} \int x^{n-1}dx+...+a_1\int x dx + a_0\int dx \\ 
 \int f(x) dx &= a_n \dfrac{x^{n+1}}{n+1}+a_{n-1} \dfrac{x^{n}}{n}+...a_1 \dfrac{x^{2}}{2}+a_0x+C
 \end{align*}$$
-Asimismo, cabe preguntarse ¿Esta generalización aplica para el caso $\int x^{-1} dx$? ¿Por qué?
+
+> Asimismo, cabe preguntarse ¿Esta generalización aplica para el caso $\int x^{-1} dx$? ¿Por qué?
 
 * **Integral de un logaritmo**
 
@@ -161,9 +163,12 @@ $$\begin{align*}
 > \dfrac{du}{a}&=dx
 >\end{align*}$$
 > Así reemplazando $ax+b$ por $u(x)$ y $dx$ por $du/a$ en la expresión original, se obtiene (aplicando la propiedad de multiplicación por un escalar y la definición de integral de función exponencial):
+
 $$\begin{align*} 
 \int e^{ax+b} dx &= \dfrac{1}{a} \int e^{u(x)} du \\
 \int e^{ax+b} dx &= \dfrac{1}{a} (e^{u(x)}+C) \\
 \end{align*}$$
+
 > Finalmente, reemplazando por la expresión original $u(x)=ax+b$, se puede verificar que:
+
 $$ \int e^{ax+b} dx = \dfrac{1}{a} (e^{ax+b}+C)$$
