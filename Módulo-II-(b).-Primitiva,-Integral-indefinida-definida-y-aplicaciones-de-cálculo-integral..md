@@ -219,11 +219,11 @@ $$F(x)+C=\int f(x)dx$$
 
 El valor medio de una función $f(x)$ para el intervalo $[x_1,x_n]$ puede obtenerse mediante el cómputo de la integral definida y su posterior división por la longitud del intervalo $x_n-x_1$. Esto es:
 
-$$ \overline f(x_1,x_n) = \dfrac{\int_{x_1}^{x_n} f(x)dx}{x_n-x_1}$$
+$$\overline f(x_1,x_n) = \dfrac{\int_{x_1}^{x_n} f(x)dx}{x_n-x_1}$$
 
-En donde $ \overline f(x_1,x_n)$ representa el valor medio de la función $f(x)$ para el intervalo $[x_1,x_n]$. 
+En donde $\overline f(x_1,x_n)$ representa el valor medio de la función $f(x)$ para el intervalo $[x_1,x_n]$. 
 
-> En primer lugar, de acuerdo a lo visto en la introducción al cómputo de diferenciales, puede notarse que si se integra $f(x)$ se obtiene una función $F(x)+C$ para la cual $f(x)$ representa la tasa de cambio local o instantánea de $F(X)+C$ en $x$. Esto era, la pendiente de la recta tangente al punto con coordenada horizontal $x$ y vertical $F(X)+C$, en un sistema de representación rectangular. Luego, el valor medio $ \overline f(x_1,x_n)$ representará la tasa de cambio media de $f(x)$ en el intervalo $[x_1,x_n]$, o lo que es lo mismo: la pendiente de la recta secante que une los puntos (x_1,F(x_1)+C) y (x_n,F(x_n)+C), en dicho sistema de representación.
+> En primer lugar, de acuerdo a lo visto en la introducción al cómputo de diferenciales, puede notarse que si se integra $f(x)$ se obtiene una función $F(x)+C$ para la cual $f(x)$ representa la tasa de cambio local o instantánea de $F(X)+C$ en $x$. Esto era, la pendiente de la recta tangente al punto con coordenada horizontal $x$ y vertical $F(X)+C$, en un sistema de representación rectangular. Luego, el valor medio $\overline f(x_1,x_n)$ representará la tasa de cambio media de $f(x)$ en el intervalo $[x_1,x_n]$, o lo que es lo mismo: la pendiente de la recta secante que une los puntos (x_1,F(x_1)+C) y (x_n,F(x_n)+C), en dicho sistema de representación.
 
 > Una aplicación importante de esta definición es que si se conoce el valor medio, es directo el cómputo de la integral definida de $f(x)$ en $[x_1,x_n]$, ya que reordenando los términos podrá notarse que:
 
