@@ -48,7 +48,7 @@ Puesto que $d \left(F(x)+C \right) = dF(x) $. Luego, igualando las expresiones q
 
 $$F(x) + C=\int f(x)dx$$
 
->  Puede observarse que la integración se realiza sobre el producto $f(x)dx$. En otras palabras, sobre el producto de una función y el diferencial de la variable independiente (que bien puede ser función de otrra variable!). Esto guarda un significado fuertemente geométrico. Así, luego podrá deducirse intuitivamente la **integral definida** si se parte de la definición de la _integral como el área bajo la curva_ $f(x)$. En efecto, se verá que este cómputo puede realizarse mediante una aproximación numérica conocida como suma de Riemann ([ver aquí](https://es.wikipedia.org/wiki/Integral_de_Riemann)): en un intervalo $[x_1,x_n]$, compuesto por $n$ sub-intervalos de longitud igual a $\Delta x$, mediante $\sum_{k=1}^{n} f(x_k) \Delta x$. 
+>  Puede observarse que la integración se realiza sobre el producto $f(x)dx$. En otras palabras, sobre el producto de una función y el diferencial de la variable independiente (que bien puede ser función de otrra variable!). Esto guarda un significado fuertemente geométrico. Así, luego podrá deducirse intuitivamente la **integral definida** si se parte de la definición de la _integral como el área bajo la curva_ $f(x)$. En efecto, se verá que este cómputo puede realizarse mediante una aproximación numérica conocida como suma de Riemann ([ver aquí](https://es.wikipedia.org/wiki/Integral_de_Riemann)): en un intervalo $[x_1,x_n]$, compuesto por $n$ sub-intervalos de longitud igual a $\Delta x$, mediante $\sum_{k=2}^{n} f(x_k) \Delta x$. 
 
 ### Propiedades de la integración
 
@@ -121,12 +121,10 @@ $$\int u^n du = \dfrac{u^{n+1}}{n+1}+C$$
 >
 > Luego, si el polinomio es $f(x)=a_nx^n+a_{n-1}x^{n-1}+...+a_1x+a_0$, de acuerdo a la definición precedente y la propiedad de multiplicación por un escalar y la propiedad distributiva para la suma/resta, aplicando las definiciones precedentes se obtiene:
 >
-
-$$\begin{align*}
-\int f(x) dx &= a_n \int x^ndx+a_{n-1} \int x^{n-1}dx+...+a_1\int x dx + a_0\int dx \\ 
-\int f(x) dx &= a_n \dfrac{x^{n+1}}{n+1}+a_{n-1} \dfrac{x^{n}}{n}+...a_1 \dfrac{x^{2}}{2}+a_0x+C
-\end{align*}$$
-
+>$$\begin{align*}
+> \int f(x) dx &= a_n \int x^ndx+a_{n-1} \int x^{n-1}dx+...+a_1\int x dx + a_0\int dx \\ 
+>\int f(x) dx &= a_n \dfrac{x^{n+1}}{n+1}+a_{n-1} \dfrac{x^{n}}{n}+...a_1 \dfrac{x^{2}}{2}+a_0x+C
+> \end{align*}$$
 > Asimismo, cabe preguntarse ¿Esta generalización aplica para el caso $\int x^{-1} dx$? ¿Por qué?
 
 * **Integral de un logaritmo**
@@ -143,7 +141,7 @@ $$\int e^u du = e^u + C$$
 
 * Integral de funciones trigonométricas
 
-Finalmente, de acuerdo a las definicones adoptadas apra la diferenciación, bien puede mostrarse que:
+Finalmente, de acuerdo a las definiciones adoptadas para la diferenciación, bien puede mostrarse que:
 
 $$\begin{align*}
 \int sen(u) du &= - cos(u) + C \\
@@ -163,27 +161,12 @@ $$\begin{align*}
 > \dfrac{du}{a}&=dx
 >\end{align*}$$
 > Así reemplazando $ax+b$ por $u(x)$ y $dx$ por $du/a$ en la expresión original, se obtiene (aplicando la propiedad de multiplicación por un escalar y la definición de integral de función exponencial):
-
-$$\begin{align*} 
-\int e^{ax+b} dx &= \dfrac{1}{a} \int e^{u(x)} du \\
-\int e^{ax+b} dx &= \dfrac{1}{a} (e^{u(x)}+C) \\
-\end{align*}$$
-
+>$$\begin{align*} 
+> \int e^{ax+b} dx &= \dfrac{1}{a} \int e^{u(x)} du \\
+>\int e^{ax+b} dx &= \dfrac{1}{a} (e^{u(x)}+C) \\
+>\end{align*}$$
 > Finalmente, reemplazando por la expresión original $u(x)=ax+b$, se puede verificar que:
-
-$$ \int e^{ax+b} dx = \dfrac{1}{a} (e^{ax+b}+C)$$
-
-### La integral definida $\int_{x_1}^{x_2} f(x)dx$ 
-
-Partamos de considerar una curva $f(x)$ como la que se muestra en la figura adjunta. Supóngase que quisiéramos computar el _área bajo la curva_ para el intervalo con límite inferior $x=x_1$ y $x=x_2$. En principio, podríamos considerar un conjunto de $n$ intervalos de longitud $\Delta x$ y obtener una estimación mediante la sumatoria de los rectángulos de base $\Delta x$ y altura $f(x)$, tal como se muestra en la Fig. 1.
-
-<p align = "center">
-[[https://github.com/leangior/MAP/blob/main/imgs/Riemann.gif]]
-</p>
-
-<p align = "center">
-Fig.1 - Aproximación al cómputo del área bajo la curva de acuerdo a la suma de Riemann. Relación entre la suma de Riemann y la integral definida.
-</p>
+> $$ \int e^{ax+b} dx = \dfrac{1}{a} (e^{ax+b}+C)$$
 
 ### La integral definida $\int_{x_1}^{x_n} f(x)dx$ 
 
@@ -226,3 +209,23 @@ $$A(x_1,x_n)=F(x_n)-F(x_1)$$
 En donde:
 
 $$F(x)+C=\int f(x)dx$$
+
+### Valor medio de $f(x)$ en el intervalo $[x_1,x_n]$
+
+El valor medio de una función $f(x)$ para el intervalo $[x_1,x_n]$ puede obtenerse mediante el cómputo de la integral definida y su posterior división por la longitud del intervalo $x_n-x_1$. Esto es:
+
+$$ \overline f(x_1,x_n) = \dfrac{\int_{x_1}^{x_n} f(x)dx}{x_n-x_1}$$
+
+En donde $ \overline f(x_1,x_n)$ representa el valor medio de la función $f(x)$ para el intervalo $[x_1,x_n]$. 
+
+> En primer lugar, de acuerdo a lo visto en la introducción al cómputo de diferenciales, puede notarse que si se integra $f(x)$ se obtiene una función $F(x)+C$ para la cual $f(x)$ representa la tasa de cambio local o instantánea de $F(X)+C$ en $x$. Esto era, la pendiente de la recta tangente al punto con coordenada horizontal $x$ y vertical $F(X)+C$, en un sistema de representación rectangular. Luego, el valor medio $ \overline f(x_1,x_n)$ representará la tasa de cambio media de $f(x)$ en el intervalo $[x_1,x_n]$, o lo que es lo mismo: la pendiente de la recta secante que une los puntos (x_1,F(x_1)+C) y (x_n,F(x_n)+C), en dicho sistema de representación.
+
+> Una aplicación importante de esta definición es que si se conoce el valor medio, es directo el cómputo de la integral definida de $f(x)$ en $[x_1,x_n]$, ya que reordenando los términos podrá notarse que:
+
+$$\overline f(x_1,x_n) (x_n-x_1) = \int_{x_1}^{x_n} f(x)dx $$
+
+> Esto lleva a que en muchos procedimientos numéricos se aproxime un valor medio mediante el cómputo de la media aritmética:
+
+$$\overline f(x_1,x_n) \approx \sum_{k=1}^{n} \frac {f(x_k)}{n}$$
+
+Para luego aproximar el valor del cómputo del área bajo la curva (o el valor acumulado de $f(x)$ entre $x_1$ y $x_n$) mediante el uso de la definición precedente.
