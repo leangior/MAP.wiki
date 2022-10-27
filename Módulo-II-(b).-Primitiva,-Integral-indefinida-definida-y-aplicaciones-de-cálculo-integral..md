@@ -184,3 +184,45 @@ Partamos de considerar una curva $f(x)$ como la que se muestra en la figura adju
 <p align = "center">
 Fig.1 - Aproximación al cómputo del área bajo la curva de acuerdo a la suma de Riemann. Relación entre la suma de Riemann y la integral definida.
 </p>
+
+### La integral definida $\int_{x_1}^{x_n} f(x)dx$ 
+
+Partamos de considerar una curva $f(x)$ como la que se muestra en la figura adjunta. Supóngase que quisiéramos computar el _área bajo la curva_ para el intervalo con límite inferior $x=x_1$ y $x=x_n$. En principio, podríamos considerar un conjunto de $n$ intervalos de longitud $\Delta x$ y obtener una estimación mediante la sumatoria de los rectángulos de base $\Delta x$ y altura $f(x)$, tal como se muestra en la Fig. 1 (en donde $x_1=1$ y $x_n$=7).
+
+<p align = "center">
+[[https://github.com/leangior/MAP/blob/main/imgs/Riemann.gif]]
+</p>
+
+<p align = "center">
+Fig.1 - Aproximación al cómputo del área bajo la curva de acuerdo a la suma de Riemann. Relación entre la suma de Riemann y la integral definida.
+</p>
+
+Bien puede apreciarse que:
+
+$$\sum_{k=2}^{n} f(x_k) \Delta x \approx A(x_1,x_n)$$
+
+En donde $A(x_1,x_n)$ es el área bajo $f(x)$ entre los límites de cómputo $x_1$ y $x_n$,  $\Delta x$ es la longitud del paso de cálculo (o resolución adoptada) y $f(x_k)$ es la función $f(x)$ evaluada en el límite superior de cada intervalo (esto es arbitrario, puesto que podría elegirse el límite inferior o el valor mediano de $x$ en cada intervalo). 
+
+En la animación puede observarse ademaś que si $\Delta x \to 0$, luego el cómputo, en el límite, es exacto. Esto es: 
+
+$$\lim_{\Delta x \to 0} \sum_{k=2}^{n} f(x_k) \Delta x = A(x_1,x_n)$$
+
+Asimismo, ya se pudo ver que $\lim \Delta x \to 0=dx$. Por otro lado, en este límite, la operación sumatoria se transforma en una integral (y, posiblemente de ahí el término 'integración', una '_suma continua_'), de modo tal que se establece la siguiente igualdad:
+
+$$\lim_{\Delta x \to 0} \sum_{k=2}^{n} f(x_k) \Delta x = \int_{x_1}^{x_n} f(x)dx$$
+
+En donde el miembro derecho $\int_{x_1}^{x_n} f(x)dx$ se denomina como la **integral definida** de $f(x)$ en el intervalo $[x_1,x_n]$. El cómputo de  la integral definida se realiza mediante la diferencia del valor de la integral indefinifa $F(x)+C$ evaluado en el límite superior $x_n$ al respecto de su valor correspondiente para el límite inferior $x_1$, esto es:
+
+$$\int_{x_1}^{x_n} f(x)dx = F(x_n)+C-[F(x_1)+C]$$
+
+Como las constantes se eliminan (puesto que es la misma constante $C$), se simplifica a:
+
+$$\int_{x_1}^{x_n} f(x)dx = F(x_n)-F(x_1)$$
+
+Reemplazando en las igualdades precedentes queda claro que el área bajo la curva $f(x)$ en el intervalo $[x_1,x_n]$, se computa exactamente mediante:
+
+$$A(x_1,x_n)=F(x_n)-F(x_1)$$
+
+En donde:
+
+$$F(x)+C=\int f(x)dx$$
