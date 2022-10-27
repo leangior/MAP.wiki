@@ -1,0 +1,169 @@
+# Matemática Aplicada (Introducción a la Modelación Matemática en Cs. Ambientales) 
+- Comisión Ecología: Dr. Leandro Giordano / Prof. Silvana Ávila
+
+## Módulo II: Aplicaciones de Cálculo de una Variable
+
+### Objetivo
+
+* Hacer uso de las herramientas de cálculo de una variable para la formulación de modelos matemáticos en la estimación de variables biofísicas, mediante las técnicas de derivación e integración (i.e. cálculo de tasas/valores extremos y de valores acumulados/valor medio, estimación de áreas y volúmenes), incorporando las nociones de diferencial de una variable y una función, por un lado, y de integración definida, por otro.
+
+### Aplicaciones
+
+1. Problemas de Extremos (máximos/mínimos, locales/globales, puntos de inflexión)
+    
+    * Ejemplos: Estimar rendimientos o puntos de localización óptimos. Estimar el pico y el tiempo al pico de distintas señales (e.g. concentración de un contaminante, caudal líquido en una sección fluvial). Estimar puntos de inflexión (función curvatura). 
+    
+    
+>
+
+2. Estimación del área bajo una curva $f(x)$ y del valor medio de $f(x)$, en el intervalo $[x_1,x_2]$. Estimación de volúmenes a partir de aplicación de la técnica de integración en objetos bidimensionales o tridimensionales, sobre la base de un _eje_ $z$ y haciendo uso de las curvas Ancho-Elevación $W(z)$ ó Área-Elevación $A(z)$.  
+
+
+    * Ejemplos: Estimar el stock o resevas acumuladas o su valor medio en un intervalo de tiempo, a partir del conocimiento de sus tasas de varaición. Extraer Curvas Área-Volumen a partir de Información Topográfica. *Resampleo* de señales a distinta resolución temporal. 
+    
+
+## Integración y Noción de Primitiva de $f(x)$
+
+Dada una función $f(x)$, se define a la **primitiva** de $f(x)$ como aquella otra función $F(x) + C$, tal que:
+
+$$\dfrac{d \left (F(x)+C \right)}{dx} =  f(x) $$
+
+En pocas palabras: "la **primitiva** de $f(x)$ es toda aquella función $F(x)+C$ tal que su derivada respecto a $x$ es *exactamente* $f(x)$". En todo caso, $C$ es una constante que puede asumir el valor de cualquier número real. En consecuencia, el conjunto solución está compuesto por infinitas ecuaciones del tipo $F(x)+C$ en donde $F(x)$ es una función explícita de $x$ y $C$ la constante. Asimismo, aplicando las propiedades fundamentales de la diferenciación podrá notarse que: 
+
+$$\dfrac{d \left (F(x)+C \right)}{dx} = \dfrac{dF(x)}{dx} = f(x)  $$
+
+Estableciéndose que la derivada de $F(x)$ es $f(x)$ (puesto que la diferenciación de una constante es siempre 0). 
+
+A continuación, se introduce el concepto de **integral indefinida** de $f(x)dx$ como la primitiva de $f(x)$. En consecuencia, la *integración* es la operación inversa de la *diferenciación* (esto se deduce a partir del Teorema Fundamental del Cálculo [ver aquí](https://es.wikipedia.org/wiki/Teorema_fundamental_del_c%C3%A1lculo#:~:text=El%20teorema%20fundamental%20del%20c%C3%A1lculo%20se%20refiere%20a%20la%20diferenciaci%C3%B3n,estas%20dos%20operaciones%20estaban%20relacionadas.) o [aquí](https://www.superprof.es/apuntes/escolar/matematicas/calculo/integrales/integral-definida.html) ). Y, además, se se puede observar que la _integración_ es una operación _indirecta_, mientras la _diferenciación_ es una operación _directa_.
+
+Esto es, si reordenamos los términos de la ecuación precedente podrá notarse que:
+
+$$dF(x)=f(x)dx$$
+
+De acuerdo a la definición de la primitiva de $f(x)$ como inversa de la diferenciación y utilizando la notación del cálculo integral ( $\int $ ) podrá notarse que:
+
+$$\int dF(x) = F(x) + C$$
+
+Puesto que $d \left(F(x)+C \right) = dF(x) $. Luego, igualando las expresiones queda claro que:
+
+$$F(x) + C=\int f(x)dx$$
+
+>  Puede observarse que la integración se realiza sobre el producto $f(x)dx$. En otras palabras, sobre el producto de una función y el diferencial de la variable independiente (que bien puede ser función de otrra variable!). Esto guarda un significado fuertemente geométrico. Así, luego podrá deducirse intuitivamente la **integral definida** si se parte de la definición de la _integral como el área bajo la curva_ $f(x)$. En efecto, se verá que este cómputo puede realizarse mediante una aproximación numérica conocida como suma de Riemann ([ver aquí](https://es.wikipedia.org/wiki/Integral_de_Riemann)): en un intervalo $[x_1,x_n]$, compuesto por $n$ sub-intervalos de longitud igual a $\Delta x$, mediante $\sum_{k=1}^{n} f(x_k) \Delta x$. 
+
+### Propiedades de la integración
+
+Como ya se ha visto, la integración del diferencial de una función o de una variable, tiene por resultado la misma función o variable, más una constante $C$. Esto es:
+
+$$\int dx = x +C$$
+
+$$\int d \left( f(x) \right) = f(x) + C $$
+
+Si bien esta afirmación parece trivial, será de suma utilidad, por ejemplo, para demostrar la base teórica de la técnica de **integración por partes**.
+
+Asimismo, la integral de $f(x)=0$ será aquella función $F(x)$ cuya derivada sea igual a 0. Esto es, una constante $C$, puesto que la pendiente de una recta con valor constante es igual a 0.
+
+$$\int 0 dx=C$$
+
+Por otro lado, sea $k$ un número real distinto de 0, al igual que en la diferenciación podrá observarse que (producto por un escalar $k$ distinto a 0):
+
+$$\int kf(x)dx=k\int f(x)dx$$
+
+A la vez, la integración es distributiva con la suma (y resta) de funciones, así sean $f(x)$ y $g(x)$ distintas funciones de $x$:
+
+$$\int  \left (f(x)+g(x) \right) dx=\int f(x)dx + \int g(x)dx$$
+
+Asimismo, si el integrando está compuesto por el producto de una función $f(x)$ y el diferencial de otra función $d \left ( g(x) \right)$, puede procederse aplicndo la técnica de **integración por partes** ([ver aquí](https://www.mat.uson.mx/eduardo/calculo2/metodos.pdf)), que establece:
+
+
+$$\int f(x)d \left ( g(x) \right)=f(x)g(x)-\int g(x)d \left ( f(x) \right)$$
+
+> Demostración de la integración por partes a aprtir de las propiedades de diferenciación e integración:
+>
+>Si se parte del producto de 2 funciones $f(x)$ y $g(x)$, a partir de la diferenciación podrá notarse que (regla del producto):
+>
+> $$d \left(f(x)g(x) \right)=g(x)d(f(x))+f(x)d(g(x))$$
+>
+> Luego, si se integran ambos miembros podrá verse que (propiedad distributiva e integral de un diferencial):
+>
+> $$\begin{align*}
+\int d \left(f(x)g(x) \right) &= \int [g(x)d(f(x))+f(x)d(g(x))] \\
+f(x)g(x) &= \int g(x)d(f(x)) + \int f(x)d(g(x))
+> \end{align*}$$
+> Finalmente, reordenando los términos (realziando las operaciones algebraicas necesarias), se obtiene:
+>
+> $$\int f(x)d \left ( g(x) \right)=f(x)g(x)-\int g(x)d \left ( f(x) \right)$$
+
+Por otro lado, si partimos de una integral conocida:
+
+$$\int f(x)dx = g(x) + C$$
+
+y realizamos el cambio de la variable $x$ por una función continua y diferenciable (derivable) $u(x)$, cuya derivada $$u'(x)=\dfrac{d(u(x))}{dx}$$ es también una función continua, se obtiene la expresión general del cambio de variable:
+
+$$\int f(u(x))d(u(x)) = g(u(x))+C$$
+
+> Así, para poder aplicar esta técnica se debe identificar un integrando compuesto por la función $u(x)$ y su diferencial $d(u(x))$ (Podrán encontrar ejemplos de cómputo [aquí](https://www.mat.uson.mx/eduardo/calculo2/metodos.pdf))
+
+### Integrales indefinidas de funciones de una variable $u$ 
+
+Las integrales que se deducen a continaución se han generalizado para una variable $u$, que a la vez puede ser una composición $u(x)$. las mismas se pueden deducir, invirtiendo las definiciones adoptadas en el cálculo diferencial (siguiendo la noción de primitiva).
+
+* **Integral de un escalar** $k$
+
+$$\int kdu=ku+C$$
+
+>Lo cual puede deducirse de manera intuitiva a partir del concepto de primitiva, puesto que la derivada de una recta es un valor constante (la pendiente es constante).
+
+* **Integral de polinómicas**
+
+$$\int u^n du = \dfrac{u^{n+1}}{n+1}+C$$
+
+> **Ejemplo 1**. Calcular $\int f(x)dx$ con $f(x)=a_nx^n+a_{n-1}x^{n-1}+...+a_1x+a_0$.
+>
+> Luego, si el polinomio es $f(x)=a_nx^n+a_{n-1}x^{n-1}+...+a_1x+a_0$, de acuerdo a la definición precedente y la propiedad de multiplicación por un escalar y la propiedad distributiva para la suma/resta, aplicando las definiciones precedentes se obtiene:
+>
+>$$\begin{align*}
+> \int f(x) dx &= a_n \int x^ndx+a_{n-1} \int x^{n-1}dx+...+a_1\int x dx + a_0\int dx \\ 
+>\int f(x) dx &= a_n \dfrac{x^{n+1}}{n+1}+a_{n-1} \dfrac{x^{n}}{n}+...a_1 \dfrac{x^{2}}{2}+a_0x+C
+> \end{align*}$$
+> Asimismo, cabe preguntarse ¿Esta generalización aplica para el caso $\int x^{-1} dx$? ¿Por qué?
+
+* **Integral de un logaritmo**
+
+$$\int \dfrac{du}{u} = ln(u) + C$$
+
+En aplicaciones ecológicas será bastante común 'toparse' con este tipo de integración. 
+
+* **Integral de la función exponencial**
+
+$$\int e^u du = e^u + C$$
+
+> 'Para qué, total... si da lo mesmo'. Esto es parcial, puesto que sabemos que puede darse el caso más general $u=u(x)$. Luego, en dicho caso, habrá que realziar el cambio de variable correspondiente.
+
+* Integral de funciones trigonométricas
+
+Finalmente, de acuerdo a las definicones adoptadas apra la diferenciación, bien puede mostrarse que:
+
+$$\begin{align*}
+\int sen(u) du &= - cos(u) + C \\
+\int cos(u) du &= sen(u) + C \\
+\int sec^2(u) du &= tan(u) + C \\
+\end{align*}$$
+
+> A la vez, nótese que **siempre** se puede _verificar_ la integración, puesto que su diferenciación debe dar por resultado al integrando. Esto es: si $F(x)+C$ es el resultado de $\int {f(x)dx}$, luego debe satisfacerse $d(F(x))=f(x)dx$ (de acuerdo al concepto de primitiva).
+
+> **Ejemplo 2**. Un simple cambio de variable. Calcular: $$\int e^{ax+b} dx$$
+>
+> Para esto, primeramente se identifica que la integración responde a la forma $\int e^{u(x)} du$. Luego, se procede al cambio de variable: $$u(x)=ax+b$$
+> A continuación, se debe computar $du$, para su reemplazo en el integrando, así:
+>$$\begin{align*}
+> du&=d(ax+b) \\
+> du&=adx \\
+> \dfrac{du}{a}&=dx
+>\end{align*}$$
+> Así reemplazando $ax+b$ por $u(x)$ y $dx$ por $du/a$ en la expresión original, se obtiene (aplicando la propiedad de multiplicación por un escalar y la definición de integral de función exponencial):
+>$$\begin{align*} 
+> \int e^{ax+b} dx &= \dfrac{1}{a} \int e^{u(x)} du \\
+>\int e^{ax+b} dx &= \dfrac{1}{a} (e^{u(x)}+C) \\
+>\end{align*}$$
+> Finalmente, reemplazando por la expresión original $u(x)=ax+b$, se puede verificar que:
+> $$ \int e^{ax+b} dx = \dfrac{1}{a} (e^{ax+b}+C)$$
