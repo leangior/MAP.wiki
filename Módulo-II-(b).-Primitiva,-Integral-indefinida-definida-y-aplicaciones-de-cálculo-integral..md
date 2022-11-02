@@ -19,9 +19,8 @@
 2. Estimación del área bajo una curva $f(x)$ y del valor medio de $f(x)$, en el intervalo $[x_1,x_2]$. Estimación de volúmenes a partir de aplicación de la técnica de integración en objetos bidimensionales o tridimensionales, sobre la base de un _eje_ $z$ y haciendo uso de las curvas Ancho-Elevación $W(z)$ ó Área-Elevación $A(z)$.  
 
 
-    * Ejemplos: Estimar el stock o resevas acumuladas o su valor medio en un intervalo de tiempo, a partir del conocimiento de sus tasas de varaición. Extraer Curvas Área-Volumen a partir de Información Topográfica. *Resampleo* de señales a distinta resolución temporal. 
+    * Ejemplos: Estimar el stock o reservas acumuladas o su valor medio en un intervalo de tiempo, a partir del conocimiento de sus tasas de variación. Extraer Curvas Área-Volumen a partir de Información Topográfica. *Resampleo* de señales a distinta resolución temporal. 
     
-
 ## Integración y Noción de Primitiva de $f(x)$
 
 Dada una función $f(x)$, se define a la **primitiva** de $f(x)$ como aquella otra función $F(x) + C$, tal que:
