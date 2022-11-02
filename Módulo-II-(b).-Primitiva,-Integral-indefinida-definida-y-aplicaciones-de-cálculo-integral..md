@@ -235,3 +235,74 @@ $$\overline f(x_1,x_n) (x_n-x_1) = \int_{x_1}^{x_n} f(x)dx $$
 $$\overline f(x_1,x_n) \approx \sum_{k=1}^{n} \frac {f(x_k)}{n}$$
 
 Para luego aproximar el valor del cómputo del área bajo la curva (o el valor acumulado de $f(x)$ entre $x_1$ y $x_n$) mediante el uso de la definición precedente. En efecto, una aplicación directa del cálculo integral consiste en estimar el **valor acumulado** de $f(x)$ o **área bajo la curva** (recordemos que la integración es una '_suma continua_'), que representa generalmente una tasa de cambio en un proceso dinámico o en una dimensión espacial, mediante la integral definida $F(x_n)-F(x_1)$, tal cual se pide en varios de los ejercicios prácticos de la guía de TPs de la cursada de Matemática Aplicada (Comisión Ecología). 
+
+### Ejemplos de aplicación
+
+#### Ejemplo 1. Cómputo del valor acumulado de un atributo dinámico, sobre la base de su tasa de variación
+
+
+En Cs. Ambientales es bastante común realizar mediciones directas o indirectas de las tasas de crecimiento instanáneas o locales en los atributos de algún proceso físico o biofísico (e.g. caudal líquido en el ciclo hidrológico, variación de biomasa durente el ciclo fenológico, tasas de supervivencia y reproducción en la dinámica de poblaciones). Asimismo, en muchas ocasiones se desea estimar el valor acumulado del atributo durante un intervalo finito en el tiempo o en el espacio.
+
+**Supóngase** que **se conoce la tasa de variación** de biomasa $M$ para una especie animal en función del tiempo (esto es, su derivada temporal):
+
+$$\dfrac{dM}{dt}=f(t)$$
+
+y desea estimarse el valor acumulado o la variación total de biomasa entre dos instantes $t_1$ < $t_2$. Bien puede procederse realizando las operaciones algebraicas correspondientes, de manera tal que puedan reordenarse los términos de ambos miembros, dando lugar a la expresión:
+
+$$dM=f(t)dt$$
+
+luego, integrando ambos miembros:
+
+$$\int dM=\int f(t)dt$$
+
+puede obtenerse finalmente la expresión:
+
+$$M(t)=F(t)+C$$
+
+En donde $F(t)+C$ es la primitiva de $f(t)$. Luego, si se desea saber la variación de biomasa entre dos instantes $t_1$ < $t_2$, podrá verse que esto equivale a:
+
+$$\Delta M=M(t_2)-M(t_1)=\int_{t_1}^{t_2}f(t)dt$$
+
+Desarrollemos estas ideas teóricas con un simple **ejemplo práctico**. 
+
+Consideremos que la tasa de crecimiento de la población total de una especie animal $M$ (en miles de infividuos) puede modelarse mediante:
+
+$$\dfrac{dM}{dt}=1.218t^2-44.72t+709.1$$
+
+en donde $t$ expresa el tiempo en años y $t=0$ se corresponde con el año 1970. Además, supóngase que se desea estimar la variación de población entre 2005 y 2012.
+
+En primer lugar, debemos hallar el modelo general de $M(t)$, esto es la ecuación que expresa el número de individuos de la población (en miles) en función del tiempo $t$. Para poder realizar esto procedemos de acuerdo a lo expuesto precedentemente. 
+
+Se puede notar que:
+
+$$f(t)=1.218t^2-44.72t+709.1$$
+
+Luego, se sabe que:
+
+$$dM=f(t)dt=(1.218t^2-44.72t+709.1)dt$$
+
+Integrando ambos términos:
+
+$$\int dM=\int(1.218t^2-44.72t+709.1)dt$$
+
+de manera tal que, aplicando la propiedad distributiva y las definición de integral indefinida de un polinomio de grado $n$, se obtiene el modelo:
+
+$$M(t)=\dfrac{1.218}{3}t^3-\dfrac{44.72}{2}t^2+709.1t+C$$
+
+En donde $C$ es la constante de integración. 
+
+> Como se verá más adelante, esto constituye una **solución general** a nuestro primer interrogante, puesto que $C \in \mathbb{R}$ es en principio un valor real cualquiera. Asimismo, se verá que si se conoce el valor $M(t)$ para un instante $t=t_0$ (denominado condición inicial) es posible determinar el valor particular de $C$, igualando las expresiones y reemplazando $t$ por $t_0$ en la función explícita. Así por ejemplo si $t_0=0$ y $M(0)=10$, en este caso $C=10$. Así $M(t)=\frac{1.218}{3}t^3-\frac{44.72}{2}t^2+709.1t+10$ será una **solución particular**, si $M(0)=10$.  
+
+Luego, si se desea computar la variación de población entre dos intantes cualquiera $t_1$ < $t_2$, como se ha visto es evidente que:
+
+$$\Delta M = M(t_2)-M(t_1) = \int_{t_1}^{t_2}f(t)dt$$
+
+de forma tal que, para este cómputo, carece de interés la determinación de $C$, puesto que se anula en la substracción al computar la integración definida. En este caso, si se desarrolla (verifique):
+
+$$M(t_2)-M(t_1) = \int_{t_1}^{t_2}f(t)dt=\dfrac{1.218}{3}(t_2^3-t_1^3)-\dfrac{44.72}{2}(t_2^2-t_1^2)+709.1(t_2-t_1)$$
+
+Luego, si se sabe que $t=0$ se corresponde con el año 1970, luego si se desea averiguar la variación de  población entre 2005 y 2012, puede realizarse el cambio de variable por simple substracción y serán $t_1=2005-1970=35$ y $t_2=2012-1970=42$, pudiendo comprobarse que:
+
+$$M(t_2)-M(t_1) = 5584.138$$
+
+Por último, como el resultado está expresado en miles, **se podrá afirmar que durante los años 2005 y 2012, se produjo un crecimiento positivo de 5.584.138 individuos**.
