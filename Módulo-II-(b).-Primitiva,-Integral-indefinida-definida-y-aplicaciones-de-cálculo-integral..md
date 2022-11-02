@@ -306,3 +306,5 @@ Luego, si se sabe que $t=0$ se corresponde con el año 1970, luego si se desea a
 $$M(t_2)-M(t_1) = 5584.138$$
 
 Por último, como el resultado está expresado en miles, **se podrá afirmar que durante los años 2005 y 2012, se produjo un crecimiento positivo de 5.584.138 individuos**.
+
+> En conclusión, para todo problema en el cual se conozca una tasa de variación instantánea o local $\frac{dM}{dt}=f(t)$ y se desea conocer la variación $M(t_2)-M(t_1)$, esta puede computarse mediante $\int_{t_1}^{t_2}f(t)dt$.
