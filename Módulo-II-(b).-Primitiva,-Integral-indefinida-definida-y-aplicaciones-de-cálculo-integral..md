@@ -395,3 +395,17 @@ $$S(t) = \int \left [I(t)-Q(t) \right] dt=\int I(t)dt - \int Q(t)dt$$
 - Asimismo, si se desea conocer la variación de almacenamiento entre dos instantes $t_1$ < $t_2$, o lo que es lo mismo $\Delta S = S(t_2) - S(t_1)$, por definición de la integral definida esto es:
 
 $$\Delta S = S(t_2) - S(t_1)=\int_{t_1}^{t_2} I(t)dt-\int_{t_1}^{t_2} Q(t)dt$$
+
+##### 2.2 La aplicación 'indirecta' para el cómputo de áreas y volúmenes de figuras geométricas regulares o irregulares.
+
+Ya se ha visto la fuerza de la definición de la suma de Riemann a fin de introducir la definición y la interpretación geométrica de la integral definida. Este concepto puede utilizarse para el cómputo de secciones transversales de figuras geométricas o su volumen, utilizando el cálculo de una variable, cuando intuitivamente podríamos pensar que necesitaríamos de herramientas de cálculo de varias varibales (para maś detalle [ver aquí](https://www.giematic.unican.es/index.php/integracion-simple/aplicaciones/volumenes)). 
+
+En pocas palabras, si se sabe como varía el ancho de una figura $W(z)$ o en función de un eje de integración $z$ (ver Fig. 2), es posible obtener el valor del área $A(z)$.
+
+<p align = "center">
+[[https://github.com/leangior/MAP/blob/main/imgs/Riemann2.png]]
+</p>
+
+<p align = "center">
+Fig.2 - Aproximación al cómputo del área de una sección transversal mediante suma de Riemann. Puede notarse que definidos rectángulos de base W(z) y elevación dz, siendo el ancho W en función de la elevación Z, la integral definida de W(z) entre dos valores de z es justamente el valor del área de dicha sección transversal. 
+</p>
