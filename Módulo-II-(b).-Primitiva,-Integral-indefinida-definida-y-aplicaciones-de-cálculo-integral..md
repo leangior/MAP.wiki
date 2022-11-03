@@ -453,3 +453,33 @@ Finalmente, si quisiéramos evaluar el valor del área entre $z=0$ y $z=Z$, se a
 $$\int_{0}^{Z}W(z)dz=\dfrac{Z^2}{tan(\phi)}=A(Z)$$
 
 > En suma, si se dispone o se puede obtener una expresión $W(z)$, la integral definida $\int_{z_1}^{z_2} W(z)dz$ permite computar el valor de la sección transversal de la figura geométrica para el intervalo definido entre $z_1$ y $z_2$
+
+Esta idea puede utilizarse para el cálculo de volúmenes $V(z)$, si se establece un eje de integración $z$ y se conoce la ecuación que describe la variación del área en función de $z$, $A(Z)$. Este tipo de aplciación es común para el cómputo del volumen almacenado en embalses, a partir de datos topográficos (Fig. 3). 
+
+<p align = "center">
+[[https://github.com/leangior/MAP/blob/main/imgs/CotaArea.png]]
+</p>
+
+<p align = "center">
+Fig.3 - Boceto de carta topográfica que muestra la relación entre la cota o elevación del terreno, eje de integración z, y el área del espejo de agua correspondiente. 
+</p>
+
+En general el procedimiento es el siguiente:
+
+- A partir de información topográfica y generalmente mediante algún método de ajuste emṕírico o estadístico (e.g. **método de mínimos cuadrados**, ver Álgebra Lineal de Kolman), se extrae la función cota($z$)-área($A$), o más sencillamente $A(z)$
+
+- Luego se computa $\int A(z)dz=V(z)$
+
+- Finalmente, conocido los límites de integración $z_1$ y $z_2$ se computa el volumen definido entre ambos límites, aplicanco $\int_{z_1}^{z_2}A(z)dz=\Delta V$.
+
+Por ejemplo, supóngase que a partir de un relevamiento y apra un embalse se pudo mostrar que la relación cota-área es:
+
+$$A(z)=\lambda z^\gamma$$
+
+Computando la integral indefinida, se obtiene:
+
+$$V(z)=\lambda \dfrac{z^{\gamma+1}}{\gamma+1}$$
+
+Así, si $z_1=0$ y $z_2=Z$, luego:
+
+$$V(Z)=\lambda \dfrac{Z^{\gamma+1}}{\gamma+1}$$
