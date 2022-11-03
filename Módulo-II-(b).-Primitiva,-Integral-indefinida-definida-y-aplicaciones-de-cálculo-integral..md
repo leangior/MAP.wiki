@@ -370,3 +370,28 @@ $$\overline f(t_1,t_2)=\dfrac{C_0k \left [e^{-t_1/k}(t_1+ k)-e^{-t_2/k}(t_2+ k) 
 Y, luego, dados cualesquiera $t_1$ < $t_2$, y dados los valores $k$ y $C_0$ el cómputo del valor medio es directo. 
 
 > **En síntesis, si se siguen estos 3 pasos dada una función explícita $f(t)$, se obtiene la expresión para el cómputo del valor medio**  
+
+#### 2. Cómputo de áreas y volúmenes 
+
+##### 2.1 La aplicación directa: cómputo del área definida entre 2 o más curvas en un sistema de coordenadas rectangulares.
+
+Evidentemente, si el significato geométrico de la integral definida $\int_{x_1}^{x_2}f(x)dx$ es el valor del área bajo la curva $f(x)$ evaluada para el intervalo $x \in [x_1,x_2]$, una **aplicación directa del cálculo integral es el cómputo de áreas**, definida una curva $f(x)$ o un conjunto de curvas $f(x),g(x),...$ en un sistema de coordenadas rectangulares $\left (x,f(x) \right)$. Para mayor información o ejercicios de aplicación simple, pueden consultar [aquí](https://www.superprof.es/apuntes/escolar/matematicas/calculo/integrales/area-comprendida-entre-dos-funciones.html)
+
+- Si quisiéramos o debiéramos calcular el área $A$ entre las curvas $f(x)$ y $g(x)$ para el intervalo $[x_1,x_2]$, la operación queda definida mediante:
+
+$$A=\int_{x_1}^{x_2} \left (f(x) - g(x) \right) dx=\int_{x_1}^{x_2} f(x)dx-\int_{x_1}^{x_2} g(x)dx$$
+
+Si bien esta definición tiene aplicación práctica para el cómputo del aŕea de una superficie del terreno, definida entre dos o maś curvas, tanto más común es su utilización para el cómputo del balance de masa o energía, o más genéricamente en las denominadas ecuaciones dinámicas de conservación. 
+
+
+- Por ejemplo, sea $S(t)$ el almacenamiento de agua en un embalse. Sea $I(t)$ el caudal de entrada y $Q(t)$ la descarga o caudal de salida, resulta claro que la variación instantánea del almacenamiento, dependerá de las entradas y salidas, siguiendo la forma:
+
+$$\dfrac{dS}{dt}=I(t)-Q(t)$$
+
+- Luego, si se desea obtener el modelo general que describe $S(t)$, queda claro que deberá operarse siguiendo (realizando las operaciones algebraicas correspondientes e integrando ambos miembros):
+
+$$S(t) = \int \left [I(t)-Q(t) \right] dt=\int I(t)dt - \int Q(t)dt$$
+
+- Asimismo, si se desea conocer la variación de almacenamiento entre dos instantes $t_1$ < $t_2$, o lo que es lo mismo $\Delta S = S(t_2) - S(t_1)$, por definición de la integral definida esto es:
+
+$$\Delta S = S(t_2) - S(t_1)=\int_{x_1}^{x_2} I(t)dt-\int_{x_1}^{x_2} Q(t)dt$$
