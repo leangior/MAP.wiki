@@ -322,8 +322,8 @@ Ahora bien, suponga que se desea computar el valor medio de $f(t)$ para el inter
 $$\overline f(t_1,t_2)=\dfrac{\int_{t_1}^{t_2} f(t)dt}{t_2-t_1}$$
 
 - En primer lugar se caculará la integral indefinida $\int f(t)dt$
-- Luego, se computará la integral definida de $f(t)$ para el intervalo $t \in [t_1,t_2]$
-- Finalmente se realizará el cociente al respecto de $t_2-t_1$, obteniéndose el valor medio.
+- Luego, se computará la integral definida de $\int_{t_1}^{t_2}f(t)dt$, esto es para el intervalo $t \in [t_1,t_2]$
+- Finalmente se realizará el cociente de esta última integral al respecto de la amplitud $\Delta t=t_2-t_1$, obteniéndose el valor medio.
 
 Consecuentemente, **primero se procede al cálculo de la integral indefinida** (puesto que $C_0$ e una constante que multiplica el integrando):
 
@@ -365,8 +365,7 @@ $$\int_{t_1}^{t_2} C_0e^{-t/k}tdt=C_0k \left [e^{-t_1/k}(t_1+ k)-e^{-t_2/k}(t_2+
 
 Finalmente se divide por la longitud del intervalo $\Delta t = t_2-t_1$ y se obtiene la expresión general para el cómputo del valor medio para el modelo $f(t)=C_0e^{-t/k}t$:
 
-$$\overline f(t_1,t_2)=\dfrac{C_0k \left [e^{-t_1/k}(t_1+ k)-e^{-t_2/k}(t_2
-+ k) \right]}{t_2-t_1}$$
+$$\overline f(t_1,t_2)=\dfrac{C_0k \left [e^{-t_1/k}(t_1+ k)-e^{-t_2/k}(t_2+ k) \right]}{t_2-t_1}$$
 
 Y, luego, dados cualesquiera $t_1$ < $t_2$, y dados los valores $k$ y $C_0$ el cómputo del valor medio es directo. 
 
