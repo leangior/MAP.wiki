@@ -466,13 +466,13 @@ Fig.3 - Boceto de carta topográfica que muestra la relación entre la cota o el
 
 En general el procedimiento es el siguiente:
 
-- A partir de información topográfica y generalmente mediante algún método de ajuste emṕírico o estadístico (e.g. **método de mínimos cuadrados**, ver Álgebra Lineal de Kolman), se extrae la función cota($z$)-área($A$), o más sencillamente $A(z)$
+- A partir de información topográfica y generalmente mediante algún método de ajuste emṕírico o estadístico (e.g. **método de mínimos cuadrados**, ver Álgebra Lineal de Kolman), se extrae la función cota( $z$ )-área( $A$ ), o más sencillamente $A(z)$
 
 - Luego se computa $\int A(z)dz=V(z)$
 
-- Finalmente, conocido los límites de integración $z_1$ y $z_2$ se computa el volumen definido entre ambos límites, aplicanco $\int_{z_1}^{z_2}A(z)dz=\Delta V$.
+- Finalmente, conocido los límites de integración $z_1$ y $z_2$ se computa el volumen definido entre ambos límites, aplicando $\int_{z_1}^{z_2}A(z)dz$.
 
-Por ejemplo, supóngase que a partir de un relevamiento y apra un embalse se pudo mostrar que la relación cota-área es:
+Por ejemplo, supóngase que a partir de un relevamiento y para un embalse se pudo mostrar que la relación cota-área es:
 
 $$A(z)=\lambda z^\gamma$$
 
