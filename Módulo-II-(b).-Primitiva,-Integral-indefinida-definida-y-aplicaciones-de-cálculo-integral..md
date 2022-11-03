@@ -379,7 +379,7 @@ Evidentemente, si el significato geométrico de la integral definida $\int_{x_1}
 
 - Si quisiéramos o debiéramos calcular el área $A$ entre las curvas $f(x)$ y $g(x)$ para el intervalo $[x_1,x_2]$, la operación queda definida mediante:
 
-$$A=\int_{x_1}^{x_2} \left (f(x) - g(x) \right) dx=\int_{x_1}^{x_2} f(x)dx-\int_{x_1}^{x_2} g(x)dx$$
+$$A=\int_{x_1}^{x_2} \left [f(x) - g(x) \right] dx=\int_{x_1}^{x_2} f(x)dx-\int_{x_1}^{x_2} g(x)dx$$
 
 Si bien esta definición tiene aplicación práctica para el cómputo del aŕea de una superficie del terreno, definida entre dos o maś curvas, tanto más común es su utilización para el cómputo del balance de masa o energía, o más genéricamente en las denominadas ecuaciones dinámicas de conservación. 
 
