@@ -454,7 +454,9 @@ $$\int_{0}^{Z}W(z)dz=\dfrac{Z^2}{tan(\phi)}=A(Z)$$
 
 > En suma, si se dispone o se puede obtener una expresión $W(z)$, la integral definida $\int_{z_1}^{z_2} W(z)dz$ permite computar el valor de la sección transversal de la figura geométrica para el intervalo definido entre $z_1$ y $z_2$
 
-Esta idea puede utilizarse para el cálculo de volúmenes $V(z)$, si se establece un eje de integración $z$ y se conoce la ecuación que describe la variación del área en función de $z$, $A(Z)$. Este tipo de aplciación es común para el cómputo del volumen almacenado en embalses, a partir de datos topográficos (Fig. 3). 
+##### 2.1 La aplicación 'indirecta' para el cómputo de áreas y volúmenes de figuras geométricas regulares o irregulares.
+
+Esta idea también puede utilizarse para el cálculo de volúmenes $V(z)$, si se establece un eje de integración $z$ y se conoce la ecuación que describe la variación del área en función de $z$, $A(Z)$. Este tipo de aplciación es común para el cómputo del volumen almacenado en embalses, a partir de datos topográficos (Fig. 3). 
 
 <p align = "center">
 [[https://github.com/leangior/MAP/blob/main/imgs/CotaArea.png]]
