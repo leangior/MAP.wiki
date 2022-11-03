@@ -238,7 +238,7 @@ Para luego aproximar el valor del cómputo del área bajo la curva (o el valor a
 
 ### Ejemplos de aplicación
 
-#### Ejemplo 1. Cómputo del valor acumulado de un atributo dinámico, sobre la base de su tasa de variación
+#### 1. Cómputo del valor acumulado de un atributo dinámico, sobre la base de su tasa de variación
 
 
 En Cs. Ambientales es bastante común realizar mediciones directas o indirectas de las tasas de crecimiento instanáneas o locales en los atributos de algún proceso físico o biofísico (e.g. caudal líquido en el ciclo hidrológico, variación de biomasa durente el ciclo fenológico, tasas de supervivencia y reproducción en la dinámica de poblaciones). Asimismo, en muchas ocasiones se desea estimar el valor acumulado del atributo durante un intervalo finito en el tiempo o en el espacio.
