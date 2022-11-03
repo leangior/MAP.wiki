@@ -384,7 +384,7 @@ $$A=\int_{x_1}^{x_2} \left [f(x) - g(x) \right] dx=\int_{x_1}^{x_2} f(x)dx-\int_
 Si bien esta definición tiene aplicación práctica para el cómputo del aŕea de una superficie del terreno, definida entre dos o maś curvas, tanto más común es su utilización para el cómputo del balance de masa o energía, o más genéricamente en las denominadas ecuaciones dinámicas de conservación. 
 
 
-- Por ejemplo, sea $S(t)$ el almacenamiento de agua en un embalse, en funciónd el tiempo $t$. Sea $I(t)$ el caudal de entrada en el instante $t$ y $Q(t)$ la descarga o caudal de salida. Resulta claro que la variación instantánea del almacenamiento dependerá de las entradas y salidas, siguiendo la forma de un *balance de caja*:
+- Por ejemplo, sea $S(t)$ el almacenamiento de agua en un embalse, en funciónd el tiempo $t$. Sea $I(t)$ el caudal de entrada en el instante $t$ y $Q(t)$ la descarga o caudal de salida. Resulta claro que la variación instantánea del almacenamiento dependerá de las entradas y salidas, siguiendo la forma de un *balance de caja* ('la tasa de variación de stock es igual a las entradas menos las salidas'):
 
 $$\dfrac{dS}{dt}=I(t)-Q(t)$$
 
