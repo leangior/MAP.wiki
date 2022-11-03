@@ -373,39 +373,83 @@ Y, luego, dados cualesquiera $t_1$ < $t_2$, y dados los valores $k$ y $C_0$ el c
 
 #### 2. Cómputo de áreas y volúmenes 
 
-##### 2.1 La aplicación directa: cómputo del área definida entre 2 o más curvas en un sistema de coordenadas rectangulares.
-
-Evidentemente, si el significato geométrico de la integral definida $\int_{x_1}^{x_2}f(x)dx$ es el valor del área bajo la curva $f(x)$ evaluada para el intervalo $x \in [x_1,x_2]$, una **aplicación directa del cálculo integral es el cómputo de áreas**, definida una curva $f(x)$ o un conjunto de curvas $f(x),g(x),...$ en un sistema de coordenadas rectangulares $\left (x,f(x) \right)$. Para mayor información o ejercicios de aplicación simple, pueden consultar [aquí](https://www.superprof.es/apuntes/escolar/matematicas/calculo/integrales/area-comprendida-entre-dos-funciones.html)
-
-- Si quisiéramos o debiéramos calcular el área $A$ entre las curvas $f(x)$ y $g(x)$ para el intervalo $[x_1,x_2]$, la operación queda definida mediante:
-
-$$A=\int_{x_1}^{x_2} \left [f(x) - g(x) \right] dx=\int_{x_1}^{x_2} f(x)dx-\int_{x_1}^{x_2} g(x)dx$$
-
-Si bien esta definición tiene aplicación práctica para el cómputo del aŕea de una superficie del terreno, definida entre dos o maś curvas, tanto más común es su utilización para el cómputo del balance de masa o energía, o más genéricamente en las denominadas ecuaciones dinámicas de conservación. 
-
-
-- Por ejemplo, sea $S(t)$ el almacenamiento de agua en un embalse, en funciónd el tiempo $t$. Sea $I(t)$ el caudal de entrada en el instante $t$ y $Q(t)$ la descarga o caudal de salida. Resulta claro que la variación instantánea del almacenamiento dependerá de las entradas y salidas, siguiendo la forma de un *balance de caja* ('la tasa de variación de stock es igual a las entradas menos las salidas'):
-
-$$\dfrac{dS}{dt}=I(t)-Q(t)$$
-
-- Luego, si se desea obtener el modelo general que describe $S(t)$, queda claro que deberá operarse siguiendo (realizando las operaciones algebraicas correspondientes e integrando ambos miembros):
-
-$$S(t) = \int \left [I(t)-Q(t) \right] dt=\int I(t)dt - \int Q(t)dt$$
-
-- Asimismo, si se desea conocer la variación de almacenamiento entre dos instantes $t_1$ < $t_2$, o lo que es lo mismo $\Delta S = S(t_2) - S(t_1)$, por definición de la integral definida esto es:
-
-$$\Delta S = S(t_2) - S(t_1)=\int_{t_1}^{t_2} I(t)dt-\int_{t_1}^{t_2} Q(t)dt$$
-
-##### 2.2 La aplicación 'indirecta' para el cómputo de áreas y volúmenes de figuras geométricas regulares o irregulares.
+##### 2.1 La aplicación 'indirecta' para el cómputo de áreas y volúmenes de figuras geométricas regulares o irregulares.
 
 Ya se ha visto la fuerza de la definición de la suma de Riemann a fin de introducir la definición y la interpretación geométrica de la integral definida. Este concepto puede utilizarse para el cómputo de secciones transversales de figuras geométricas o su volumen, utilizando el cálculo de una variable, cuando intuitivamente podríamos pensar que necesitaríamos de herramientas de cálculo de varias varibales (para maś detalle [ver aquí](https://www.giematic.unican.es/index.php/integracion-simple/aplicaciones/volumenes)). 
 
-En pocas palabras, si se sabe como varía el ancho de una figura $W(z)$ o en función de un eje de integración $z$ (ver Fig. 2), es posible obtener el valor del área $A(z)$.
+En pocas palabras, si se sabe como varía el ancho de una figura $W(z)$ en función de un eje de integración $z$ (ver Fig. 2), es posible obtener el valor del área $A(z)$. Esto es, si se contruyen rectángulos de base $W(z)$ y espesor $\Delta z$, aplicando la suma de Riemann, se podría afirmar que:
+
+$$\sum_{k=1}^{n-1} W(z_k) \Delta Z \approx A(z_1,z_k)$$
+
+Y más enfáticamente que:
+
+$$\lim_{\Delta Z \to 0} \sum_{k=1}^{n-1} W(z_k) \Delta Z = A(z_1,zk) = \int_{z_1}^{z_n}W(z)dz$$
 
 <p align = "center">
 [[https://github.com/leangior/MAP/blob/main/imgs/Riemann2.png]]
 </p>
 
 <p align = "center">
-Fig.2 - Aproximación al cómputo del área de una sección transversal mediante suma de Riemann. Puede notarse que definidos rectángulos de base W(z) y elevación dz, siendo el ancho W en función de la elevación Z, la integral definida de W(z) entre dos valores de z es justamente el valor del área de la sección transversal definida en ese intervalo dz. 
+Fig.2 - Aproximación al cómputo del área de una sección transversal mediante suma de Riemann. Puede notarse que definidos rectángulos de base W(z) y elevación dz, siendo el ancho W(z) una función matemática de la elevación Z. La integral definida de W(z) entre dos valores de z es justamente el valor del área de la sección transversal definida en ese intervalo dz. 
 </p>
+
+En consecuencia, definida la función $W(z)$ es posible obetenr $A(z)$, mediante:
+
+$$ \int W(z)dz = A(z)$$
+
+**Para ejemplificar esto, tomemos el ejemplo concreto de la Fig. 2.** Partamos de **computar el área de acuerdo a principios básicos de la geometría euclidiana**, a fin de observar primeramente como *la aplicación de ambos métodos conduce al mismo resultado* (lo cual tendrá beneficios en casos más complejos!)
+
+- Se sabe que el área de un triángulo rectángulo es igual al producto de los catetos divido por 2. Por lo tanto, el área dos triángulos rectángulos será igual al producto de ambos catetos 8en efecto, es un rectángulo!). 
+
+- Se conoce la elevación $Z$ y el ángulo de inclinación $\phi$ de la sección triangular (datos). 
+
+- Utilizando la **definición de tangente**, podemos establecer que: 
+
+$$tan(\phi)=\dfrac{2Z}{W(Z)}$$
+
+> Puesto que cada lado adyacente tiene una dimensión $W(Z)/2$ y el opuesto es la elevación Z. 
+
+- Reordenando obtenemos la longitud de cada cateto adyacente:
+
+$$\dfrac{W(Z)}{2}=\dfrac{Z}{tan(\phi)}$$
+
+- El área del triángulo de elevación $Z$ es igual a la suma del área de los dos triángulos rectángulos:
+
+$$A(Z)=2 \left [\dfrac{W(Z)}{4} Z \right]=\dfrac{W(Z)}{2}Z$$
+
+- Finalmente, reemplazando:
+
+$$A(Z)=\dfrac{W(Z)Z}{2}=\dfrac{Z^2}{tan(\phi)}$$
+
+
+Pues bien, ahora **procedamos con el desarrollo de la integral definida** entre $z=0$ y $z=Z$, **de acuerdo a los lineamientos teóricos formulados al principio de este ejemplo** (nótese que $Z$ es un valor particular de la variable $z$). 
+
+Siguiendo nuestra primer definición establecemos que:
+
+$$A(z)=\int W(z)dz$$
+
+La función $W(z)$ ya ha se *descubierto*, puesto que para cualquier $z \in [0,Z]$, podremos observar que se satisface (como se ha mostrado inicialmente):
+
+$$\dfrac{W(z)}{2}=\dfrac{z}{tan(\phi)}$$
+
+Luego, reordenando:
+
+$$W(z)=\dfrac{2z}{tan(\phi)}$$
+
+Operando:
+
+$$A(z)=\int \dfrac{2z}{tan(\phi)}dz=\dfrac{2}{tan(\phi)}\int zdz$$
+
+Cuya solución general es:
+
+$$A(z)=\dfrac{2}{tan(\phi)} \dfrac{z^2}{2}+C$$
+
+o lo que es lo mismo:
+
+$$A(z)=\dfrac{z^2}{tan(\phi)}+C$$
+
+Finalmente, si quisiéramos evaluar el valor del área entre $z=0$ y $z=Z$, se aplica la integral definida, eliminándose la constante $C$ y el término con $z=0$, de forma tal que:
+
+$$\int_{0}^{Z}W(z)dz=\dfrac{Z^2}{tan(\phi)}=A(Z)$$
+
+> En suma, si se dispone o se puede obtener una expresión $W(z)$, la integral definida $\int_{z_1}^{z_2} W(z)dz$ permite computar el valor de la sección transversal de la figura geométrica para el intervalo definido entre $z_1$ y $z_2$
