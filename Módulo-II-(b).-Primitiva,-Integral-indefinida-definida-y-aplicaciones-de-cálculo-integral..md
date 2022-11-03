@@ -308,3 +308,66 @@ $$M(t_2)-M(t_1) = 5584.138$$
 Por último, como el resultado está expresado en miles, **se podrá afirmar que durante los años 2005 y 2012, se produjo un crecimiento positivo de 5.584.138 individuos**.
 
 > En conclusión, para todo problema en el cual se conozca una tasa de variación instantánea o local $\frac{dM}{dt}=f(t)$ y se desea conocer la variación $M(t_2)-M(t_1)$, esta puede computarse mediante $\int_{t_1}^{t_2}f(t)dt$.
+
+#### 1.b Cómputo del valor medio
+
+Supóngase que un proceso dinámico, por ejemplo la variación de la concentración de un contaminante en un sitio, pueda ser modelado mediante la ecuación:
+
+$$f(t)=C_0e^{-t/k}t$$
+
+En donde $k$ es un parámetro de forma (decaimiento exponencial), expresado en las mismas unidades que $t$ y $C_0$ presente unidades de concentración por unidad de $t$. 
+
+Ahora bien, suponga que se desea computar el valor medio de $f(t)$ para el intervalo de duración $\Delta t=t_2-t_1$. Así, si por definición el valor medio es:
+
+$$\overline f(t_1,t_2)=\dfrac{\int_{t_1}^{t_2} f(t)dt}{t_2-t_1}$$
+
+- En primer lugar se caculará la integral indefinida $\int f(t)dt$
+- Luego, se computará la integral definida de $f(t)$ para el intervalo $t \in [t_1,t_2]$
+- Finalmente se realizará el cociente al respecto de $t_2-t_1$, obteniéndose el valor medio.
+
+Consecuentemente, **primero se procede al cálculo de la integral indefinida** (puesto que $C_0$ e una constante que multiplica el integrando):
+
+$$\int C_0 e^{-t/k}tdt= C_0 \int e^{-t/k}tdt$$
+
+Por lo que debe calcularse:
+
+$$\int e^{-t/k}tdt$$
+
+La cual puede obtenerse aplicando la técnica de **integración por partes**:
+
+$$\int udv = uv-\int vdu$$
+
+considerando los cambios $u=t$ y $dv=e^{-t/k}dt$, luego $du=dt$ y $v=-ke^{-t/k}$ 
+
+> $du$ se obtiene diferenciando $u$ y $v$ último se obtiene por integración de $dv$. Asimismo, en un nivel práctico se omite la constante así puesto que si incluimos $C$, debiera realizarse tanto en $u$ como en $v$, y eventualmente se anulan al operar algebraicamente. 
+
+Reemplazando e igualando en la expresión a integar:
+
+$$\int e^{-t/k}tdt=-ke^{-t/k}t+ k \int e^{-t/k}dt$$
+
+
+Como $\int e^{-t/k}dt=-ke^{t/k}+C$, finalmente:
+
+$$\int e^{-t/k}tdt=-ke^{-t/k}t- k^2e^{-t/k}+C$$
+
+reagrupando, se obtiene la solución general: 
+
+$$\int e^{-t/k}tdt=-ke^{-t/k}(t+ k)+C$$
+
+
+A continuación, se computa la integral definida en el intervalo $t\in [t_1,t_2]$, por definición esto es igual a la resta de la integral indefinida evaluada en $t_2$ al respecto de la integral indefinida evaluada en $t_1$:
+
+$$\int_{t_1}^{t_2} e^{-t/k}tdt=-ke^{-t_2/k}(t_2+ k)+ke^{-t_1/k}(t_1+ k)$$
+
+Para poder computar exactamente la función requerida originalmente, se multiplican ambos miembros por $C_0$ a fin de obtener la integral definida $\int_{t1}^{t2} C_0 e^{-t/k}tdt$. Asimismo, se pueden agrupar las constantes y reordenar los términos, de manera tal que: 
+
+$$\int_{t_1}^{t_2} C_0e^{-t/k}tdt=C_0k \left [e^{-t_1/k}(t_1+ k)-e^{-t_2/k}(t_2+ k) \right]$$
+
+Finalmente se divide por la longitud del intervalo $\Delta t = t_2-t_1$ y se obtiene la expresión general para el cómputo del valor medio para el modelo $f(t)=C_0e^{-t/k}t$:
+
+$$\overline f(t_1,t_2)=\dfrac{C_0k \left [e^{-t_1/k}(t_1+ k)-e^{-t_2/k}(t_2
++ k) \right]}{t_2-t_1}$$
+
+Y, luego, dados cualesquiera $t_1$ < $t_2$, y dados los valores $k$ y $C_0$ el cómputo del valor medio es directo. 
+
+> **En síntesis, si se siguen estos 3 pasos dada una función explícita $f(t)$, se obtiene la expresión para el cómputo del valor medio**  
