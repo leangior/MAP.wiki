@@ -407,5 +407,5 @@ En pocas palabras, si se sabe como varía el ancho de una figura $W(z)$ o en fun
 </p>
 
 <p align = "center">
-Fig.2 - Aproximación al cómputo del área de una sección transversal mediante suma de Riemann. Puede notarse que definidos rectángulos de base W(z) y elevación dz, siendo el ancho W en función de la elevación Z, la integral definida de W(z) entre dos valores de z es justamente el valor del área de dicha sección transversal. 
+Fig.2 - Aproximación al cómputo del área de una sección transversal mediante suma de Riemann. Puede notarse que definidos rectángulos de base W(z) y elevación dz, siendo el ancho W en función de la elevación Z, la integral definida de W(z) entre dos valores de z es justamente el valor del área de la sección transversal definida en ese intervalo dz. 
 </p>
