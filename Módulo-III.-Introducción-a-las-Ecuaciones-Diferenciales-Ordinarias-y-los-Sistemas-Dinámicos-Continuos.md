@@ -57,7 +57,7 @@ $$\int dx=\int \left [I(t)-Q(t) \right] dt $$
 resolviéndose la integración, de acuerdo a las reglas del álgebra presentadas previamente, obteniéndose una **solución general** que involucra una **constante de integración** $C \in \mathbb{R}$. Esto es, un conjunto de infinitas soluciones. A la vez, si se conociera el valor de la cantidad $x(t)$ para $t=t_0$, denominado **condición inicial**, podría operarse para obtener el valor de $C$ que satisface dicha condición, obteniéndose una **solución particular**. 
 
 
-> Asimismo, las ideas que se desarrollaron también pueden aplicarse para analizar la variación de los estados dentro de un sistema, en un espacio unidimensional, considerando un instante o un intervalo de tiempo fijo, dado que también se obtendrían ecuaciones diferenciales ordinarias en dicho caso. Un ejemplo típico de aplicación es la obtención de la curva de distribución estática de presión $P(z)$, en función de la elevación $z$, para en un volumen de aire a temperatura constante (proceso isotérmico).
+> Asimismo, las ideas que se desarrollaron también pueden aplicarse para analizar la variación de un conjutno de estados dentro de un sistema, en un espacio unidimensional, considerando un instante o un intervalo de tiempo fijo, dado que también se obtendrían ecuaciones diferenciales ordinarias en dicho caso. Un ejemplo típico de aplicación es la obtención de la curva de distribución estática de presión $P(z)$, en función de la elevación $z$, para en un volumen de aire a temperatura constante (proceso isotérmico).
 
 
     
