@@ -120,7 +120,7 @@ $$\int N(x){dx}=\int M(t)dt$$
 
 Finalmente, si se conoce el valor de la condición inicial $x(t)$ para $x(t=t_0)$, se reemplazan $x(t=t_0)$ por $x(t)$ y $t$ por $t_0$ en la solución general, pudiendo despejarse el valor de $C$ para dicho caso, obteniéndose la solución particular. 
 
-> Ejemplo 1.
+> Ejemplo 1. Resolución de una EDO de variables separables
 >
 > Sea:
 >
@@ -214,4 +214,55 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 >
 > - Finalmente se divide por el factor de integración $e^{\int P(t)dt}$, de forma tal de poder obtener la **solución general** $x(t)$
 >
-> - Además, si se brinda información de la **condición inicial** $(t_0,x(t_0))$ es posible obtener la **solución particular** reemplazando $x(t)$ por $x(t_0)$ y $t$ por $t_0$ en ambos miembros de la solución general. 
+> - Además, si se brinda información de la **condición inicial** $(t_0,x(t_0))$ es posible obtener la **solución particular** reemplazando $x(t)$ por $x(t_0)$ y $t$ por $t_0$ en ambos miembros de la solución general.
+
+> Ejemplo 2. Desarrollo y resolución de una ecuación dinámica lineal 
+>
+> El caudal de ingreso para un tramo fluvial está dado por el valor $I(t)=sen(at+b)$, mientras el caudal descargado se encuentra en función del almacenamiento $KQ(t)=x(t)$, en donde $x(t)$ es el almacenamiento en el instante $t$, $K$ una constante de proporcionalidad con mismas unidades que $t$ (i.e. se puede asumir como el tiempo de residencia promedio de una partícula de agua en el tramo) y $Q(t)$ este caudal. Considérese que $a,b$ y $K \in  \mathbb{R}$ son parámetros que en un caso específico toman valores concretos (nuevamente, se hace uso de esta generalización).
+>
+> Ciertamente, como se sabe la tasa de variación del almacenamiento dependerá de la diferencia entre el caudal de entrada y el caudal de salida, esto es una **ecuación de conservación**:
+>
+> $$\dfrac{dx}{dt}=I(t)-Q(t)$$  
+>
+> Reemplazando por sus expresiones correspondientes y utilizando la ecuación que vincula el almacenamiento y el caudal de salida, se podrá observar que:
+>
+> $$\dfrac{dx}{dt}+\dfrac{x(t)}{K}=sen(at+b)$$
+>
+> Que es una EDO lineal con $P(t)=\dfrac{1}{K}$ y $G(t)=I(t)=sen(ax+b)$.
+>
+> Se sabe que la solución general se obtendrá mediante:  
+>
+> $$x(t)=\dfrac{\int G(t) e^{\int P(t) dt} dt}{e^{\int P(t) dt}}$$
+>
+> - Para esto **primero se calcula el exponente del factor de integración** $\int P(t) dt$
+>
+> $$\int P(t)dt = \dfrac{1}{K}\int {dt}=\dfrac{t}{K}+C$$
+>
+> En **términos prácticos**, en el cálculo del exponente del factor de integración **despreciaremos la constante de integración de este cómputo** (puesto que después operando se anula). Así, el **factor de integración** será considerado como:
+>
+> $$e^{\int P(t)dt}=e^{t/K}$$
+>
+> - Luego se procede a calcular la integral del miembro derecho de la igualdad, aplicando las equivalencias ya obtenidas o informadas previamente:
+>
+>$$\int G(t) e^{\int P(t) dt} dt=\int sen(at+b) e^{t/K} dt$$
+>
+>
+> La **integral** $\int sen(ax+b) e^{t/K} dt$ puede resolverse mediante la técnica de **integración por partes**, obteniéndose (verifique desarrollando al integración por partes, recuerde tratar a $K,a$ y $b$ como constantes):
+> 
+> $$\int sen(at+b) e^{t/K} dt=-\dfrac{Ke^{t/K}\left [aKcos(at+b)-sen(at+b) \right]}{a^2K^2+1}+C$$
+>
+> Finalmente, dividiendo la integral precedente por el factor de integración, se obtiene la **solución general**:
+>
+> $$x(t)=-\dfrac{K\left [aKcos(at+b)-sen(at+b) \right]}{a^2K^2+1}+Ce^{-t/K}$$
+>
+> Al mismo tiempo, si se informara que el almacenamiento inicial $x(t_0)=0$, con $t_0=0$, reemplazando en la solución general se obtiene:
+>
+>$$0 = -\dfrac{K\left [aKcos(b)-sen(b) \right]}{a^2K^2+1}+C$$
+>
+> de forma tal que:
+>
+>$$C=\dfrac{K\left [aKcos(b)-sen(b) \right]}{a^2K^2+1}$$
+>
+> y la **solución particular** a un problema de este tipo con la **condición inicial** $x(0)=0$ será (extrayendo el factor común y reordenando la suma, verifique):
+>
+> $$x(t)=\dfrac{K}{a^2K^2+1}\{{\left [aKcos(b)-sen(b) \right]}e^{-t/K}-\left [aKcos(at+b)-sen(at+b) \right]\}$$
