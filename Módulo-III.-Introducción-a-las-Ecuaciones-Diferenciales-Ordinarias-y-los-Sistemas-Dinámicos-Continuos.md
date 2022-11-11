@@ -20,7 +20,7 @@
 
 Ya se ha visto que **todo sistema puede definirse como un conjunto de componentes y flujos**. Así, cada *componente queda caracterizada por mecanismos específicos* que describen las **leyes que regulan el flujo de materia, energía o información a través su frontera y que alteran el estado del sistema**.
 
-Consecuentemente, el caso más simple de un **sistema dinámico** queda descrito por una única componente, caracterizada por una única variable de estado que varía en función del tiempo $x(t)$ - la cual representa la cantidad de materia, energía o información presente en el sistema en un instante específico - y de acuerdo a las tasas instantáneas de entrada y salida de materia, energía o información $I(t)$ y $Q(t)$. Esto se ejemplifica en la figura 1.
+Consecuentemente, el caso más simple de un **sistema dinámico** queda descrito por una única componente, caracterizada por una única variable de estado $x(t)$ - la cual representa la cantidad de materia, energía o información presente en el sistema en un instante específico -, que varía en función del tiempo  y de acuerdo a las tasas instantáneas de entrada y salida de materia, energía o información $I(t)$ y $Q(t)$. Esto se ejemplifica en la figura 1.
 
 <p align = "center">
 [[https://github.com/leangior/MAP/blob/main/imgs/DiagramaSistemaSimple.png]]
