@@ -1,7 +1,7 @@
 # Matemática Aplicada (Introducción a la Modelación Matemática en Cs. Ambientales) 
 - Comisión Ecología: Dr. Leandro Giordano / Prof. Silvana Ávila
 
-## Módulo III: Introducción a las Ecuaciones Diferenciales Ordinarias y los Sistemas Dinámicos Continuos
+## Módulo III: Introducción a las Ecuaciones Diferenciales Ordinarias y a los Sistemas Dinámicos Continuos
 
 ### Objetivo
 
@@ -59,5 +59,41 @@ resolviéndose la integración, de acuerdo a las reglas del álgebra presentadas
 
 > Asimismo, las ideas que se desarrollaron también pueden aplicarse para analizar la variación de un conjutno de estados dentro de un sistema, en un espacio unidimensional, considerando un instante o un intervalo de tiempo fijo, dado que también se obtendrían ecuaciones diferenciales ordinarias en dicho caso. Un ejemplo típico de aplicación es la obtención de la curva de distribución estática de presión $P(z)$, en función de la elevación $z$, para en un volumen de aire a temperatura constante (proceso isotérmico).
 
+## Introducción a las Ecuaciones Diferenciales Ordinarias
 
+### Aclaración
+
+A continuación se desarrollarán someramente los principales conceptos de Ecuaciones Diferenciales Ordinarias de primer grado, a manera de guía para señalar los aspectos conceptuales más relevantes, necesarios para un correcto desarrollo, formulación y resolución de este tipo de ecuaciones, en problemas de aplicación. Al respecto, para un desarrollo más profundo (y también necesario) y a fin de poder cumplimentar los requisitos de evaluación, se refiere al texto de Boyce y Di Prima, 'Ecuaciones diferenciales y problemas de valores de frontera', provisto en la bibliografía obligatoria del presente taller, particularmente los puntos 1.1 (Capítulo 1), 2.1 2.3, 2.5 y 2.6 (Capítulo 2). 
+
+### Definición
+
+Toda **Ecuación Diferencial Ordinaria**, particularmente de primer grado, tendrá la forma:
+
+$$\dfrac{dx}{dt}=f(x,t)$$
+
+y **el problema planteado consiste en hallar el conjunto solución** $x(t)$.
+
+Esto es, 'el conjunto de todas las ecuaciones $x(t)$ que satisfacen la ecuación diferencial'. En palabas más simples, aquellas expresiones $x(t)$ cuya derivada en función de la variable independiente $t$ es $f(x,t)$. 
+
+Ciertamente, para poder resolver una ecuación diferencial ordinaria o EDO se habrá de operar integrando ambos miembros. En consecuencia, el primer conjunto solución que pueda obtenerse estará compuesto por una cantidad infinita de ecuaciones que sólo variarán en el valor de la constante de integración $C$. Por esto mismo, esta solución se denomina **solución general**. 
+
+Por otro lado, si se conoce el valor de $x(t)$ para $t=t_0$ (siendo $t_0$ un instante arbitrario al que se denomina _instante inicial_), o lo que es lo mismo $x(t_0)$, valor denominado **condición inicial**, será posible despejar el valor de $C$ reemplazando $t$ por $t_0$ y $x(t_0)$ por $x(t)$ en la solución general y operando algebraicamente. Así, **se obtendrá un conjunto solución compuesto por una única solución, la solución particular** de la ecuación diferencial dada dicha condición inicial.
+
+Asimismo, el grado de una EDO queda dado por el orden de al diferenciación o derivación. Así,
+
+$$\dfrac{d^2x}{dt^2}=g(x,t)$$
+
+o,
+
+$$\dfrac{d^2x}{dt^2}+\dfrac{dx}{dt}=h(x,t)$$
+
+Serán ambas EDOs de segundo orden. Específicamente, en este taller trabajaremos con EDOS de primer orden.
+
+> Resumiendo
+>
+> - Una **ecuación diferencial** es una ecuación cuya **solución** es un **conjunto de ecuaciones** (solución general) u **otra ecuación** (solución particular).
+>
+>- Siempre uno de sus términos se expresa como **cociente de diferenciales** (o derivada), mientras el otro suele ser una expresión que **combina la función respuesta con la varable explicativa**.
+>
+> - En muchas ocasiones se nos brinda **información sobre la tasa de cambio de un proceso**,mientras el **objetivo** consiste en **obtener una descripción exacta del proceso**. Este es el **ámbito de aplicación**.
     
