@@ -16,7 +16,7 @@
 
 ## Ámbito de Aplicación
 
-#### Análisis de Sistemas Ambientales
+### Análisis de Sistemas Dinámicos
 
 Ya se ha visto que **todo sistema puede definirse como un conjunto de componentes y flujos**. Así, cada *componente queda caracterizada por mecanismos específicos* que describen las **leyes que regulan el flujo de materia, energía o información a través su frontera y que alteran el estado del sistema**.
 
