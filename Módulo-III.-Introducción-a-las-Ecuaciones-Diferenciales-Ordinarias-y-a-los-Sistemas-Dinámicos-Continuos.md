@@ -117,3 +117,49 @@ $$N(x){dx}=M(t)dt$$
 Luego, integrando ambos miembros se obtiene la solución general:
 
 $$\int N(x){dx}=\int M(t)dt$$
+
+Finalmente, si se conoce el valor de la condición inicial $x(t)$ para $x(t=t_0)$, se reemplazan $x(t=t_0)$ por $x(t)$ y $t$ por $t_0$ en la solución general, pudiendo despejarse el valor de $C$ para dicho caso, obteniéndose la solución particular. 
+
+> Ejemplo 1.
+>
+> Sea:
+>
+> $$\dfrac{dx}{dt}=\dfrac{ln(t)\sqrt{x}}{k}$$
+>
+> Con $k \in \mathbb{R}$. En donde $N(x)=k/\sqrt{x}$ y $M(t)=ln(t)$. Luego, aplicando el procedimiento para la obtención de la **solución general**: 
+>
+> $$k \int x^{-1/2}dx=\int ln(t)dt$$
+>
+> Para este caso, la integración del miembro derecho puede resolverse mediante aplicación de la técnica de integración por partes (puede plantearse $u=ln(t)$, $du=dt/t$, $dv=dx$ y $v=x$). Así, se obtiene (verifique):
+>
+> $$2k\sqrt{x}=t \left (ln(t)-1 \right)+C$$
+>
+> Finalmente, se obtiene la **solución general**:
+>
+> $$x(t)=\dfrac{\left [t \left (ln(t)-1 \right) \right]^2}{4k^2}+C$$
+>
+> Luego, si se sabe que la **condición inicial** es $x(t_0)=100$ y $t_0=1$, reemplazando en la solución general, se obtiene:
+>
+> $$\begin{align*}
+100&=\dfrac{\left [1 \left (ln(1)-1 \right) \right]^2}{4k^2}+C \\
+100&=\dfrac{1}{4k^2}+C 
+\end{align*}$$
+>
+> De manera tal que:
+>
+> $$C=100-\dfrac{1}{4k^2}$$
+>
+> Obteniéndose la **solución particular**:
+>
+> $$x(t)=\dfrac{1}{4k^2} [\left (t \left (ln(t)-1 \right) \right)^2-1]+100$$
+>
+
+> **Nota**: El ejemplo podría haberse desarrollado con un valor de $k$ específico. La razón de presentarlo así se debe a que en ciertas ocasiones se nos darán modelos, con parámetros cuyos valores pueden desconocerse, como puede ser el caso de un $k$ real desconocido.  Se ha visto con una ecuación diferencial ordinaria se obtiene la **solución general**. Luego, con una ecuación diferencial ordinaria y una condición inicial ($t_0,x(t_0))$ conocida, se otiene una **solución particular**. Si se deseara obtener el valor de $k$ para un caso específico, luego al agregar una incógnita (como ya se ha visto en SELs), se necesita al menos un dato más para poder determinar su valor, esto es otro par de valores $(x(t_1),t_1)$.
+
+#### EDOS lineales de primer orden
+
+Toda EDO que se ajuste a la estructura:
+
+$$\dfrac{dx}{dt}+P(t)x=G(t)$$
+
+con $P(t)$ y $G(t)$ siendo funciones explícitas de $t$, constituye una EDO lineal de primer order. 
