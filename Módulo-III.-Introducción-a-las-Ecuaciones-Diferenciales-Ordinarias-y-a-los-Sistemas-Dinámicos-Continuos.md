@@ -97,3 +97,23 @@ Serán ambas EDOs de segundo orden. Específicamente, en este taller trabajaremo
 >
 > - En muchas ocasiones se nos brinda **información sobre la tasa de cambio de un proceso**,mientras el **objetivo** consiste en **obtener una descripción exacta del proceso**. Este es el **ámbito de aplicación**.
     
+
+### Tipos de EDOs y resolución
+
+#### EDOS de variables separables
+
+Una EDO se dice de **variables separables** si:
+
+$$\dfrac{dx}{dt}=f(x,t)=\dfrac{M(t)}{N(x)}$$
+
+Esto es, si es posible expresar $f(x,t)$ como el cociente de 2 funciones, cada una al respecto de cada una de las variables involucradas (independiente y dependiente), esto es: $M(t)$ en función de $t$ y $N(x)$ en función de $x$. Luego si la EDO a resolver presenta la estructura:
+
+$$\dfrac{dx}{dt}=\dfrac{M(t)}{N(x)}$$
+
+Es posible operar algebraicamente para reacomodar los términos en cada miembro, _separando aquello que depende de $x$ y aquello que depende de $t$, de forma tal que la igualdad puede expresarse como el producto de la función por el diferencial de la variable considerada:
+
+$$N(x){dx}=M(t)dt$$
+
+Luego, integrando ambos miembros se obtiene la solución general:
+
+$$\int N(x){dx}=\int M(t)dt$$
