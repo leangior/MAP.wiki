@@ -30,6 +30,12 @@ Consecuentemente, el caso más simple de un **sistema dinámico** queda descrito
 Fig.1 - Sistema Dinámico Simple con una única componente, caracterizada por una única variable de estado. Los flujos de entrada y salida de materia, energía o información se consideran 'agregados', esto es: la suma de todas las entradas y las sumas de todas las salidas, respectivamente.
 </p>
 
+En función de todo lo anteriormente expuesto en el transcurso de este taller, se sabe que $\frac{dx}{dt}$ será la tasa de variación instantánea de $x(t)$. A la vez, podemos suponer que la cantidad total de materia, energía o información dependerá del balance entre entradas y salidas, de forma tal que matemáticamente esto se puede expresar mediante la siguiente ecuación:
+
+$$\dfrac{dx}{dt}=I(t)-Q(t)$$
+
+la cual es una **ecuación de conservación**, pues establece que la 'cantidad total de materia/energía/información disponible en un instante variará de acuerdo a la diferencia entre de las tasas instantáneas de entrada y salida de materia/energía/información'. Así, por ejemplo, si la salida es mayor a la entrada, la cantidad disponible en el sistema disminuirá, si ocurre lo contrario aumentará y si ambas tasas son iguales, la cantidad permanecerá estable. 
+
 > Asimismo, las ideas que se desarrollaron también pueden aplicarse para analizar la variación de los estados dentro de un sistema, en un espacio unidimensional, considerando un instante o un intervalo de tiempo fijo, dado que también se obtendrían ecuaciones diferenciales ordinarias en dicho caso. Un ejemplo típico de aplicación es la obtención de la curva de distribución estática de presión $P(z)$, en función de la elevación $z$, para en un volumen de aire a temperatura constante (proceso isotérmico).
 
 
