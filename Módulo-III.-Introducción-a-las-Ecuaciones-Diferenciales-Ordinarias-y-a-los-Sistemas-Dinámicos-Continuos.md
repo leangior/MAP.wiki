@@ -154,7 +154,7 @@ Finalmente, si se conoce el valor de la condición inicial $x(t)$ para $x(t=t_0)
 > $$x(t)=\dfrac{1}{4k^2} [\left (t \left (ln(t)-1 \right) \right)^2-1]+100$$
 >
 
-> **Nota**: El ejemplo podría haberse desarrollado con un valor de $k$ específico. La razón de presentarlo así se debe a que en ciertas ocasiones se nos darán modelos, con parámetros cuyos valores pueden desconocerse, como puede ser el caso de un $k$ real desconocido.  Se ha visto con una ecuación diferencial ordinaria se obtiene la **solución general**. Luego, con una ecuación diferencial ordinaria y una condición inicial $(t_0,x(t_0))$ conocida, se otiene una **solución particular**. Si se deseara obtener el valor de $k$ para un caso específico, luego al agregar una incógnita (como ya se ha visto en SELs), se necesita al menos un dato más para poder determinar su valor, esto es otro par de valores $(x(t_1),t_1)$.
+> **Nota**: El ejemplo podría haberse desarrollado con un valor de $k$ específico. La razón de presentarlo así se debe a que en ciertas ocasiones se nos darán modelos, con parámetros cuyos valores pueden desconocerse, como puede ser el caso de un $k$ real desconocido.  Se ha visto con una ecuación diferencial ordinaria se obtiene la **solución general**. Luego, con una ecuación diferencial ordinaria y una condición inicial ($t_0,x(t_0))$ conocida, se otiene una **solución particular**. Si se deseara obtener el valor de $k$ para un caso específico, luego al agregar una incógnita (como ya se ha visto en SELs), se necesita al menos un dato más para poder determinar su valor, esto es otro par de valores $(t_1,x(t_1))$.
 
 #### EDOS lineales de primer orden
 
@@ -163,3 +163,55 @@ Toda EDO que se ajuste a la estructura:
 $$\dfrac{dx}{dt}+P(t)x=G(t)$$
 
 con $P(t)$ y $G(t)$ siendo funciones explícitas de $t$, constituye una EDO lineal de primer order. 
+
+La **solución general**  de cualquier EDO lineal de primer orden se obtiene mediante el uso del factor integrante $e^{\int P(t) dt}$ en ambos miembros, pudiéndose demostar la siguiente igualdad:
+
+$$x(t)e^{\int P(t) dt}=\int G(t) e^{\int P(t) dt} dt $$
+
+En efecto, si derivamos el miembro izquierdo al respecto de $t$, por regla del producto podrá notarse que:
+
+$$\dfrac{d[x(t)e^{\int P(t) dt}]}{dt}=x(t)\dfrac{d(e^{\int P(t) dt})}{dt}+e^{\int P(t) dt}\dfrac{dx}{dt}$$
+
+Que equivale a (aplicando las propiedades de la diferenciación, cancelándose $dt$ en el primer término desarrollado):
+
+$$\dfrac{d[x(t)e^{\int P(t) dt}]}{dt}=x(t)P(t)e^{\int P(t) dt}+e^{\int P(t) dt}\dfrac{dx}{dt}$$
+
+o simplificando:
+
+$$\dfrac{d[x(t)e^{\int P(t) dt}]}{dt}= \left [x(t)P(t)+\dfrac{dx}{dt} \right] e^{\int P(t) dt}$$
+
+Por otro lado, la derivación de la integral del miembro derecho conduce a (recuérdese que la diferenciación de una integración _devuelve_ el integrando):
+
+$$\dfrac{d \int G(t) e^{\int P(t) dt} dt}{dt}= G(t) e^{\int P(t)dt}$$
+
+Nuevamente, igualando los miembros de la expresión original y reemplazando por los resultados obtenidos:
+
+$$\left [x(t)P(t)+\dfrac{dx}{dt} \right] e^{\int P(t) dt}=G(t) e^{\int P(t)dt}$$
+
+Finalmente, dividiendo ambos términos por el factor de integración, se llega a:
+
+$$\dfrac{dx}{dt}+P(t)x=G(t)$$
+
+Lo que demuestra que efectivamente:
+
+$$x(t)e^{\int P(t) dt}=\int G(t) e^{\int P(t) dt} dt $$
+
+o más llanamente:
+
+$$x(t)=\dfrac{\int G(t) e^{\int P(t) dt} dt}{e^{\int P(t) dt}}$$
+
+es el método de cómputo que permite hallar la **solución general** de cualquier EDO lineal.
+
+> **En síntesis**, para obtener la solución general de cualquier EDO lineal de primer orden:
+>
+> - Primero debe verificarse que la EDO evaluada se ajusta a la estructura $\dfrac{dx}{dt}+P(t)x(t)=G(t)$ (es efectivamente una EDO lineal)
+>
+> - Esto implica determinar las formas explícitas de $P(t)$ y $G(t)$. Para esto recuérdese que si $k \in \mathbb{R}$ es una constante cualquiera y se trabaja con formas del tipo $\dfrac{dx}{dt}+kx(t)=G(t)$ ó $\dfrac{dx}{dt}+P(t)x(t)=k$, bien puede asumirse que $P(t)=k$ ó $G(t)=k$, en cada caso.   
+>
+> - Una vez identificada esta estructura se procede a calcular $\int P(t)dt$ a fin de poder determinar exactamente el exponente del factor de integración $e^{\int P(t)dt}$.
+>
+> - A continuación se resuelve la integral indefinida $\int G(t) e^{\int P(t) dt} dt$
+>
+> - Finalmente se divide por el factor de integración $e^{\int P(t)dt}$, de forma tal de poder obtener la **solución general** $x(t)$
+>
+> - Además, si se brinda información de la **condición inicial** $(t_0,x(t_0))$ es posible obtener la **solución particular** reemplazando $x(t)$ por $x(t_0)$ y $t$ por $t_0$ en ambos miembros de la solución general. 
