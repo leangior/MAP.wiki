@@ -30,7 +30,7 @@ Consecuentemente, el caso más simple de un **sistema dinámico** queda descrito
 Fig.1 - Sistema Dinámico Simple con una única componente, caracterizada por una única variable de estado. Los flujos de entrada y salida de materia, energía o información se consideran 'agregados', esto es: la suma de todas las entradas y las sumas de todas las salidas, respectivamente.
 </p>
 
-> Asimismo, las ideas que se desarrollan también pueden aplicarse para analizar la variación de los estados de un sistema, en un espacio unidimensional, para un instante o intervalo de tiempo específico, dado que también se obtendrían ecuaciones diferenciales ordinarias en dicho caso. 
+> Asimismo, las ideas que se desarrollaron también pueden aplicarse para analizar la variación de los estados dentro de un sistema, en un espacio unidimensional, considerando un instante o un intervalo de tiempo fijo, dado que también se obtendrían ecuaciones diferenciales ordinarias en dicho caso. Un ejemplo típico de aplicación es la obtención de la curva de distribución estática de presión $P(z)$, en función de la elevación $z$, para en un volumen de aire a temperatura constante (proceso isotérmico).
 
 
     
