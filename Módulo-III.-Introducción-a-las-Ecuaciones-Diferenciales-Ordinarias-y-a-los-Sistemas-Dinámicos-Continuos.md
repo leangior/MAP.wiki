@@ -200,7 +200,7 @@ o más llanamente:
 
 $$x(t)=\dfrac{\int G(t) e^{\int P(t) dt} dt}{e^{\int P(t) dt}}$$
 
-es el método de cómputo que permite hallar la **solución general** de cualquier EDO lineal.
+es el método de cómputo que permite hallar la **solución general** de cualquier EDO lineal de primer orden.
 
 > **En síntesis**, para obtener la solución general de cualquier EDO lineal de primer orden:
 >
