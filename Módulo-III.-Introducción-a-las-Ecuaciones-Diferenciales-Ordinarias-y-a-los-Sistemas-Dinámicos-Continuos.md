@@ -162,7 +162,7 @@ Toda EDO que se ajuste a la estructura:
 
 $$\dfrac{dx}{dt}+P(t)x=G(t)$$
 
-con $P(t)$ y $G(t)$ siendo funciones explícitas de $t$, constituye una EDO lineal de primer order. 
+con $P(t)$ y $G(t)$ siendo funciones explícitas de $t$, constituye una **EDO lineal de primer orden**. 
 
 La **solución general**  de cualquier EDO lineal de primer orden se obtiene mediante el uso del factor integrante $e^{\int P(t) dt}$ en ambos miembros, pudiéndose demostar la siguiente igualdad:
 
