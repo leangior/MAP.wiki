@@ -254,7 +254,7 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 > 
 > $$\lambda \int sen(at+b) e^{t/K} dt=\dfrac{-\lambda Ke^{t/K}\left [aKcos(at+b)-sen(at+b) \right]}{a^2K^2+1}+C$$
 >
-> **Combinando ambas**, se obtiene:
+> - Así, **Combinando ambas** soluciones, se obtiene:
 >
 >$$\int G(t) e^{\int P(t) dt} dt=KI_0e^{t/K}-\dfrac{\lambda Ke^{t/K}\left [aKcos(at+b)-sen(at+b) \right]}{a^2K^2+1}+C$$
 >
