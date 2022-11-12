@@ -246,7 +246,7 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 >
 >$$\int G(t) e^{\int P(t) dt} dt=\int \left [I_0 + \lambda sen(at+b) \right] e^{t/K} dt=I_0 \int e^{t/k}dt + \lambda \int sen(at+b) dt $$
 >
-> La integral $I_0 \int e^{t/k} dt$ se resuelve por cambio de variable $u=t/K$, de manera tal que
+> La **integral** $I_0 \int e^{t/k} dt$ se resuelve por **cambio de variable** $u=t/K$, de manera tal que
 >
 > $$I_0\int e^{t/K}dt=KI_0e^{t/K}+C$$
 >  
@@ -254,9 +254,9 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 > 
 > $$\lambda \int sen(at+b) e^{t/K} dt=\dfrac{-\lambda Ke^{t/K}\left [aKcos(at+b)-sen(at+b) \right]}{a^2K^2+1}+C$$
 >
-> Combinando ambas, se obtiene:
+> **Combinando ambas**, se obtiene:
 >
->$$\int G(t) e^{\int P(t) dt} dt=KI_0e^{t/K}\dfrac{-\lambda Ke^{t/K}\left [aKcos(at+b)-sen(at+b) \right]}{a^2K^2+1}+C$$
+>$$\int G(t) e^{\int P(t) dt} dt=KI_0e^{t/K}-\dfrac{\lambda Ke^{t/K}\left [aKcos(at+b)-sen(at+b) \right]}{a^2K^2+1}+C$$
 >
 > Finalmente, dividiendo la integral precedente por el factor de integración, se obtiene la **solución general**:
 >
