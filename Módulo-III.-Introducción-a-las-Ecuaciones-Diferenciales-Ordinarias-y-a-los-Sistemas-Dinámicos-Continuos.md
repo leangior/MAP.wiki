@@ -246,6 +246,8 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 >
 >$$\int G(t) e^{\int P(t) dt} dt=\int \left [I_0 + \lambda sen(at+b) \right] e^{t/K} dt=I_0 \int e^{t/k}dt + \int \lambda sen(at+b) dt $$
 >
+> La integral $I_0 \int e^(t/k) dt$ se resuelve por cambio de variable $u=t/k$:
+>  
 > La **integral** $\int sen(ax+b) e^{t/K} dt$ puede resolverse mediante la técnica de **integración por partes**, obteniéndose (verifique desarrollando al integración por partes, recuerde tratar a $K,a$ y $b$ como constantes):
 > 
 > $$\int sen(at+b) e^{t/K} dt=-\dfrac{Ke^{t/K}\left [aKcos(at+b)-sen(at+b) \right]}{a^2K^2+1}+C$$
