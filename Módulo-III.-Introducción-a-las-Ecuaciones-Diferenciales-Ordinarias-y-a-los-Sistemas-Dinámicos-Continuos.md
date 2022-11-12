@@ -226,7 +226,7 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 >
 > Reemplazando por sus expresiones correspondientes y utilizando la ecuación que vincula el almacenamiento y el caudal de salida, se podrá observar que:
 >
-> $$\dfrac{dx}{dt}+\dfrac{x(t)}{K}=sen(at+b)$$
+> $$\dfrac{dx}{dt}+\dfrac{x(t)}{K}=I_0+\lambda sen(at+b)$$
 >
 > Que es una EDO lineal con $P(t)=\dfrac{1}{K}$ y $G(t)=I(t)=I_0+\lambda  sen(ax+b)$.
 >
