@@ -250,7 +250,7 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 >
 > $$I_0\int e^{t/K}dt=KI_0e^{t/K}+C$$
 >  
-> La **integral** $\lambda \int sen(ax+b) e^{t/K} dt$ puede resolverse mediante la técnica de **integración por partes**, obteniéndose (verifique desarrollando al integración por partes, recuerde tratar a $\lambda K,a$ y $b$ como constantes):
+> La **integral** $\lambda \int sen(ax+b) e^{t/K} dt$ puede resolverse mediante la técnica de **integración por partes**, obteniéndose (verifique desarrollando al integración por partes, recuerde tratar a $\lambda, K,a$ y $b$ como constantes):
 > 
 > $$\lambda \int sen(at+b) e^{t/K} dt=\dfrac{-\lambda Ke^{t/K}\left [aKcos(at+b)-sen(at+b) \right]}{a^2K^2+1}+C$$
 >
