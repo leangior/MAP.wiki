@@ -262,14 +262,14 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 >
 > $$x(t)=KI_0-\dfrac{\lambda K\left [aKcos(at+b)-sen(at+b) \right]}{a^2K^2+1}+Ce^{-t/K}$$
 >
-> Al mismo tiempo, si se informara que el almacenamiento inicial $x(t_0)=0$, con $t_0=0$, reemplazando en la solución general se obtiene:
+> - Al mismo tiempo, si se informara que el almacenamiento inicial $x(t_0)=0$, con $t_0=0$, reemplazando en la solución general se obtiene:
 >
->$$0 = -\dfrac{K\left [aKcos(b)-sen(b) \right]}{a^2K^2+1}+C$$
+>$$0 = KI_0-\dfrac{\lambda K\left [aKcos(b)-sen(b) \right]}{a^2K^2+1}+C$$
 >
 > de forma tal que:
 >
->$$C=\dfrac{K\left [aKcos(b)-sen(b) \right]}{a^2K^2+1}$$
+>$$C=\dfrac{K\left [aKcos(b)-sen(b) \right]}{a^2K^2+1}-KI_0$$
 >
 > y la **solución particular** a un problema de este tipo con la **condición inicial** $x(0)=0$ será (extrayendo el factor común y reordenando la suma, verifique):
 >
-> $$x(t)=\dfrac{K}{a^2K^2+1}\{{\left [aKcos(b)-sen(b) \right]}e^{-t/K}-\left [aKcos(at+b)-sen(at+b) \right]\}$$
+> $$x(t)=\dfrac{\lambda K}{a^2K^2+1}\{{\left [aKcos(b)-sen(b) \right]}e^{-t/K}-\left [aKcos(at+b)-sen(at+b) \right]\}-I_0Ke^{-t/k}$$
