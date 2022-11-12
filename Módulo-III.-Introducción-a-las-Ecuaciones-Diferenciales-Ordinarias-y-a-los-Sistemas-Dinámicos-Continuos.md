@@ -244,7 +244,7 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 >
 > - Luego se procede a calcular la integral del miembro derecho de la igualdad, aplicando las equivalencias ya obtenidas o informadas previamente:
 >
->$$\int G(t) e^{\int P(t) dt} dt=\int \left [I_0 + \lambda sen(at+b)] e^{t/K} dt=I_0 \int e^{t/k}dt + \int \lambda sen(at+b) dt $$
+>$$\int G(t) e^{\int P(t) dt} dt=\int \left [I_0 + \lambda sen(at+b) \right] e^{t/K} dt=I_0 \int e^{t/k}dt + \int \lambda sen(at+b) dt $$
 >
 > La **integral** $\int sen(ax+b) e^{t/K} dt$ puede resolverse mediante la técnica de **integración por partes**, obteniéndose (verifique desarrollando al integración por partes, recuerde tratar a $K,a$ y $b$ como constantes):
 > 
