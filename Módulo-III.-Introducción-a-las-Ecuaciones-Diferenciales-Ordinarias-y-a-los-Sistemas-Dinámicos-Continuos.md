@@ -270,6 +270,6 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 >
 >$$C=\dfrac{K\left [aKcos(b)-sen(b) \right]}{a^2K^2+1}-KI_0$$
 >
-> - Luego, la **solución particular** a un problema de este tipo con la **condición inicial** $x(0)=0$ será (reordenando términos y extrayendo algunos factores comunes):
+> **En consecuencia**, la **solución particular** a un problema de este tipo con la **condición inicial** $x(0)=0$ será (reordenando términos y extrayendo algunos factores comunes):
 >
 > $$x(t)=\dfrac{\lambda K}{a^2K^2+1}\{{\left [aKcos(b)-sen(b) \right]}e^{-t/K}-\left [aKcos(at+b)-sen(at+b) \right]\}+KI_0(1-e^{-t/k})$$
