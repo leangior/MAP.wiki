@@ -260,7 +260,7 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 >
 > Finalmente, dividiendo la integral precedente por el factor de integración, se obtiene la **solución general**:
 >
-> $$x(t)=-\dfrac{K\left [aKcos(at+b)-sen(at+b) \right]}{a^2K^2+1}+Ce^{-t/K}$$
+> $$x(t)=KI_0-\dfrac{\lambda K\left [aKcos(at+b)-sen(at+b) \right]}{a^2K^2+1}+Ce^{-t/K}$$
 >
 > Al mismo tiempo, si se informara que el almacenamiento inicial $x(t_0)=0$, con $t_0=0$, reemplazando en la solución general se obtiene:
 >
