@@ -218,7 +218,7 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 
 > Ejemplo 2. Desarrollo y resolución de una ecuación dinámica lineal 
 >
-> El caudal de ingreso para un tramo fluvial está dado por el valor $I(t)=sen(at+b)$, mientras el caudal descargado se encuentra en función del almacenamiento $KQ(t)=x(t)$, en donde $x(t)$ es el almacenamiento en el instante $t$, $K$ una constante de proporcionalidad con mismas unidades que $t$ (i.e. se puede asumir como el tiempo de residencia promedio de una partícula de agua en el tramo) y $Q(t)$ este caudal. Considérese que $a,b$ y $K \in  \mathbb{R}$ son parámetros que en un caso específico toman valores concretos (nuevamente, se hace uso de esta generalización).
+> El caudal de ingreso para un tramo fluvial está dado por el valor $I(t)=I_0+\lambda sen(at+b)$, en donde $I_0$ es el caudal promedio y $\lambda$ es un factor de escala, con unidades de caudal. Por otro lado, el caudal descargado se encuentra en función del almacenamiento $KQ(t)=x(t)$. En donde $x(t)$ es el almacenamiento en el instante $t$ y $K$ una constante de proporcionalidad con mismas unidades que $t$ (i.e. se puede asumir como el tiempo de residencia promedio de una partícula de agua en el tramo) y $Q(t)$ este caudal. Considérese que $a,b,\lambda$ y $K \in  \mathbb{R}$ son parámetros que en un caso específico toman valores concretos (nuevamente, se hace uso de esta generalización).
 >
 > Ciertamente, como se sabe la tasa de variación del almacenamiento dependerá de la diferencia entre el caudal de entrada y el caudal de salida, esto es una **ecuación de conservación**:
 >
@@ -228,7 +228,7 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 >
 > $$\dfrac{dx}{dt}+\dfrac{x(t)}{K}=sen(at+b)$$
 >
-> Que es una EDO lineal con $P(t)=\dfrac{1}{K}$ y $G(t)=I(t)=sen(ax+b)$.
+> Que es una EDO lineal con $P(t)=\dfrac{1}{K}$ y $G(t)=I(t)=I_0+\lambda  sen(ax+b)$.
 >
 > Se sabe que la solución general se obtendrá mediante:  
 >
@@ -244,8 +244,7 @@ es el método de cómputo que permite hallar la **solución general** de cualqui
 >
 > - Luego se procede a calcular la integral del miembro derecho de la igualdad, aplicando las equivalencias ya obtenidas o informadas previamente:
 >
->$$\int G(t) e^{\int P(t) dt} dt=\int sen(at+b) e^{t/K} dt$$
->
+>$$\int G(t) e^{\int P(t) dt} dt=\int \left [I_0 + \lambda sen(at+b)] e^{t/K} dt=I_0 \int e^{t/k}dt + \int \lambda sen(at+b) dt $$
 >
 > La **integral** $\int sen(ax+b) e^{t/K} dt$ puede resolverse mediante la técnica de **integración por partes**, obteniéndose (verifique desarrollando al integración por partes, recuerde tratar a $K,a$ y $b$ como constantes):
 > 
