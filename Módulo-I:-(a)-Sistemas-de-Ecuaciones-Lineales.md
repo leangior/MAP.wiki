@@ -74,7 +74,7 @@ La primer propiedad establece que el resultado de evaluar la función para el pr
 
 $$\sum_{i=1}^{n}f(a_ix_i)=f(\sum_{i=1}^{n}a_ix_i)$$
 
-con $$\sum_{i=1}^{n}f(a_ix_i)=f(a_1x_1)+f(a_2x_2)+...+f(a_{n-1}x_{n-1})+f(a_nx_n)$$
+con $$\sum_{i=1}^{n}f(a_ix_i)=f(a_1x_1)+f(a_2x_2)+...+f(a_{n-1}x_{n-1})+f(a_nx_n)=a_1f(x_1)+a_2f(x_2)+...+a_{n-1} f(x_{n-1})+a_n f(x_n)$$
 
 Como veremos más adelante, estas dos propiedades serán de fundamental importancia en la operación y resolución de sistemas de ecuaciones lineales.
 
