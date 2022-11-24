@@ -76,7 +76,7 @@ $$\sum_{i=1}^{n}f(a_ix_i)=f(\sum_{i=1}^{n}a_ix_i)$$
 
 con $$\sum_{i=1}^{n}f(a_ix_i)=f(a_1x_1)+f(a_2x_2)+...+f(a_{n-1}x_{n-1})+f(a_nx_n)$$
 
-Asimismo, aplicando el principio de *proporcionalidad*:
+Asimismo, aplicando la propiedad de *proporcionalidad*, se podrá observar que esta igualdad es equivalente a:
 
 $$\sum_{i=1}^{n}f(a_ix_i)=a_1f(x_1)+a_2f(x_2)+...+a_{n-1} f(x_{n-1})+a_n f(x_n)$$
 
