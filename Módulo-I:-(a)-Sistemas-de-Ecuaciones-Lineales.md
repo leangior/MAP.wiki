@@ -60,9 +60,13 @@ Fig.1 - Ejemplo de linealidad en sistemas hidroecológicos. Ley de Darcy para el
 
 Más estrictamente y en sentido matemático las relaciones entre magnitudes son funciones lineales $f(x)$ si se satisfacen dos propiedades básicas:
 
-- Proporcionalidad (Homogeneidad): $$\begin{align*} f(ax)=af(x) \\ \end{align*}$$
+- Proporcionalidad (Homogeneidad): 
 
-- Aditividad (Superposición): $$\begin{align*}f(x_1)+f(x_2)=f(x_1+x_2) \\ \end{align*}$$
+$$\begin{align*} f(ax)=af(x) \\ \end{align*}$$
+
+- Aditividad (Superposición): 
+
+$$\begin{align*}f(x_1)+f(x_2)=f(x_1+x_2) \\ \end{align*}$$
 
 >
 
