@@ -40,7 +40,7 @@
 
 En general, se asume que una relación entre dos o más magnitudes es lineal si existe relación de _proporcionalidad_. En otras palabras, debe existir una relación de escalamiento entre las magnitudes implicadas. Por ejemplo, supongamos una partícula que se desplaza a una velocidad constante. En tal caso, podemos establecer que la longitud recorrida por esta en un tiempo determinado será proporcional a esa velocidad. Esto es, si duplicamos la velocidad y asimismo la mantenemos constante durante un tiempo semejante, observaremos que se duplicará la longitud recorrida. Así como si triplicamos esta velocidad, esta longitud se triplicará. Evidentemente, bajo estas condiciones esto aplica para cualquier cambio en el valor en la velocidad considerada. 
 
-En efecto, existen numerosos ejemplos de sistemas físicos para los cuales el flujo de energía o masa entre dos puntos es proporcional a la diferencia del potencial de energía en cada punto. En otras palabras, relaciones lineales que pueden resultar de interés en problemas de aplicación para la estimación de flujos de masa/energía en sistemas hidro-ecológicos. Por ejemplo, la ley de Darcy establece que la velocidad del flujo de agua entre dos puntos situados en un medio poroso saturado es proporcional a la diferencia de carga o potencial hidraúlico (variación del nivel piezométrico). Esta proporción es una propiedad física del medio poroso y se denomina _conductividad hidraúlica_. Luego, conociendo el valor de esta magnitud para un medio poroso específico y midiendo el valor de la carga hidraúlica en dos puntos distintos, puede calcularse la velocidad de la corriente y, de ahí, el caudal de este medio (conociendo el área de la sección transversal, fig. 1).   
+En efecto, existen numerosos ejemplos de sistemas físicos para los cuales el flujo de energía o masa entre dos puntos es proporcional a la diferencia del potencial de energía en cada punto. En otras palabras, relaciones lineales que pueden resultar de interés en problemas de aplicación para la estimación de flujos de masa/energía en sistemas hidro-ecológicos. Por ejemplo, la ley de Darcy establece que la velocidad del flujo de agua entre dos puntos situados en un medio poroso saturado es proporcional al cociente entre la diferencia de carga o potencial hidraúlico (variación del nivel piezométrico) y la distancia entre estos. En otras palabras, la velocidad es proporcional a la variación promedio por unidad de longitud de la carga hidraúlica (i.e.la _pendiente de energía potencial_). Esta proporción es una propiedad física del medio poroso y se denomina _conductividad hidraúlica_. Luego, conociendo el valor de esta magnitud para un medio poroso específico y midiendo el valor de la carga hidraúlica en dos puntos distintos, conociendo la distancia entre estos, puede calcularse la velocidad de la corriente y, de ahí, el caudal de este medio (conociendo el área de la sección transversal, fig. 1).   
 
 >
 
@@ -100,10 +100,10 @@ Así, para el caso más simple $$ax=b$$ reordenando los términos resulta eviden
 
 Veamos: 
 
-- Puede notarse que si _b_=0 y _a_=0, la ecuación tiene infinitas soluciones. Puesto si bien _b_/_a_ no puede *determinarse*, se sabe que cualquier número real _s_ puede satisfacer la ecuación (puesto que 0._s_=0). 
-- Asimismo, si _a_=0 y _b_ es distinto de 0,la ecuación no tiene solución (puesto que 0._s_=0 y b es distinto a 0). 
+- Puede notarse que si _b_=0 y _a_=0, la ecuación tiene infinitas soluciones. Puesto que _b_/_a_ no puede *determinarse*: se sabe que cualquier número real _s_ puede satisfacer la ecuación (0._s_=0). 
+- Asimismo, si _a_=0 y _b_ es distinto de 0, la ecuación no tiene solución (puesto que 0._s_=0 y b es distinto a 0). 
 - Por otro lado si, _a_ es distinto de 0 y _b_=0, la ecuación tiene una solución única, siendo _s_=0 (puesto que a.0=0, solución que se denomina *trivial*). 
-- Por último, si _a_ y _b_ son distintos de 0, la solución será única e igual _s_=_b_/_a_. 
+- Por último, si _a_ y _b_ son distintos de 0, la solución será única (*determinada*) e igual _s_=_b_/_a_. 
 > 
 Luego, podemos concluir que **una ecuación lineal puede tener una solución, múltiples soluciones o ninguna solución**. Esto también aplica a la ecuación del tipo $a_ix_1+a_2x_2+...+a_nx_n=b$, puesto que es una combinación lineal (por aditividad) de ecuaciones del tipo más simple $a_ix_i=b_i$ y, de ahí, que se extienda la propiedad.  
 
@@ -134,7 +134,7 @@ Puede observarse que los **coeficientes** del SEL están afectados por dos subí
 
 Por lo general, como ocurre cuando debe resolverse cualquier ecuación y extendiendo el concepto a un SEL, los **coeficientes $a_{ij}$ son constantes con valores conocidos** y **dados los valores $b_1,b_2,...,b_n$** **se desean determinar los valores $x_1,x_2,...,x_n$ que satisfacen cada ecuación del SEL**.
 
-Análogamente a lo planteado para una ecuación lineal, una **solución del SEL** es una sucesión de _n_ números $s_1,s_2,...,s_n$ que tiene la propiedad de que cada ecuación del SEL se satisface cuando $x_1=s_1,x_2=s_2,...,x_n=s_n$. Luego, **el problema operativo radica en hallar un vector solución o el conjunto de todos los vectores solución que satisfacen el SEL**. Por otro lado, el problema conceptual (precedente) implica formular un SEL de acuerdo a los datos que se nos han brindado y, siempre y cuando, sea válida una aproximación lineal para la descripción del fenómeno o el proceso observado.
+Análogamente a lo planteado para una ecuación lineal, una **solución del SEL** es una sucesión de _n_ números $s_1,s_2,...,s_n$ que tiene la propiedad de que cada ecuación del SEL se satisface cuando $x_1=s_1,x_2=s_2,...,x_n=s_n$. Luego, **el problema operativo radica en hallar un vector solución o el conjunto de todos los vectores solución que satisfacen el SEL**. Así, en el contexto de aplicación esto implicará la formulación de un SEL de acuerdo a los datos y marcos teóricos disponibles. Esto es, siempre y cuando, se disponga de datos suficientes u sea válida una aproximación lineal para la descripción del fenómeno o el proceso observado.
 
 Para encontrar las soluciones de un SEL se utiliza una técnica denominada **método de eliminación**. Esta **técnica se desarrrolla aplicando las propiedades de proporcionalidad (homogeneidad) y aditividad (supersposición)**. 
 
@@ -192,7 +192,7 @@ En este simple ejemplo podríamos notar 2 observaciones fundamentales:
 - La cantidad de ecuaciones linealmente independientes es igual a la cantidad de incógnitas (2x2) [ninguna de las 2 ecuaciones es combinación lineal de la otra]
 - El sistema tiene *solución única* 
 
-Esto se último se puede generalizar, puesto que mediante el uso de coefiecientes generalizados del tipo $a_{ij} y operación por eliminación se obtiene la demostración. Luego, al introducir el concepto de matriz y las reglas básicas del álgebra matricial, tanto como la representación matricial de un SEL, veremos que esto puede extenderse a cualquier SEL de _m_ ecuaciones y _n_ incógnitas cuando _m_=_n_ y las ecuaciones sean linealmente independientes. De aquí que en cursos de nivel secundario se nos repitiera que el **sistema tiene solución única si la cantidad de incógnitas es igual a la cantidad de ecuaciones linealmente independientes**. 
+Esto se último se puede generalizar, puesto que mediante el uso de coefiecientes generalizados del tipo $a_{ij}$ y operación por eliminación se obtiene la demostración. Luego, al introducir el concepto de matriz y las reglas básicas del álgebra matricial, tanto como la representación matricial de un SEL, veremos que esto puede extenderse a cualquier SEL de _m_ ecuaciones y _n_ incógnitas cuando _m_=_n_ y las ecuaciones sean linealmente independientes. De aquí que en cursos de nivel secundario se nos repitiera que el **sistema tiene solución única si la cantidad de incógnitas es igual a la cantidad de ecuaciones linealmente independientes**. 
 
 ##### Ejemplo 2. Estimación de stock disponible de recursos en función del rendimiento específico y el stock disponible de insumos para la producción
 
