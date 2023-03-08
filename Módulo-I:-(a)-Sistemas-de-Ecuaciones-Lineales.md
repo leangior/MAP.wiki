@@ -62,7 +62,7 @@ Más estrictamente y en sentido matemático las relaciones entre magnitudes son 
 
 - Proporcionalidad (Homogeneidad): 
 
-$$\begin{align*} f(ax)=af(x) \\ \end{align*}$$
+$$\begin{align*} f(ax_1)=af(x_1) \\ \end{align*}$$
 
 - Aditividad (Superposición): 
 
@@ -70,7 +70,7 @@ $$\begin{align*}f(x_1)+f(x_2)=f(x_1+x_2) \\ \end{align*}$$
 
 >
 
-La primer propiedad establece que el resultado de evaluar la función para el producto entre un valor $x$ cualquiera y un valor real _a_ ( o sea $f(ax)$ ) es exactamente el mismo que se obtiene al multiplicar la función evaluada en $x$ por _a_ ( o sea $af(x)$ ). De ahí, que el valor $a$ se denomine _escalar_. La segunda propiedad establece que la suma de los resultados de evaluar la función en dos valores $x_1$ y $x_2$ ( o sea $f(x_1+x_2)$ ) es exactamente igual al resultado que se obtendría evaluando la función para un valor $x=x_1+x_2$ ( o sea $f(x_1+x_2)$ ). Asimismo, de esto último se deduce que la propiedad puede extenderse a un número arbitrario de $n$ sumandos $f(x_i)$, o sea con $i=1,2,...,n$  (puesto que al aplicar la propiedad pueden ir reduciéndose hasta ser 2 sumandos y luego satisfacerla). Finalmente, combinando ambas propiedades se obtiene la siguiente generalización:
+La primer propiedad establece que el resultado de evaluar la función para el producto entre un valor $x_1$ cualquiera y un valor real _a_ ( o sea $f(ax)$ ) es exactamente el mismo que se obtiene al multiplicar la función evaluada en $x$ por _a_ ( o sea $af(x)$ ). De ahí, que el valor $a$ se denomine _escalar_. La segunda propiedad establece que la suma de los resultados de evaluar la función en dos valores $x_1$ y $x_2$ ( o sea $f(x_1+x_2)$ ) es exactamente igual al resultado que se obtendría evaluando la función para un valor $x=x_1+x_2$ ( o sea $f(x_1+x_2)$ ). Asimismo, de esto último se deduce que la propiedad puede extenderse a un número arbitrario de $n$ sumandos $f(x_i)$, o sea con $i=1,2,...,n$  (puesto que al aplicar la propiedad pueden ir reduciéndose hasta ser 2 sumandos y luego satisfacerla). Finalmente, combinando ambas propiedades se obtiene la siguiente generalización:
 
 $$\sum_{i=1}^{n}f(a_ix_i)=f(\sum_{i=1}^{n}a_ix_i)$$
 
