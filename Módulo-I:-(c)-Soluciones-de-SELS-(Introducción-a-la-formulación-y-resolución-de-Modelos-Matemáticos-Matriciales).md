@@ -256,7 +256,7 @@ En esto último, de acuerdo a la *definición de media aritmética* (i.e. cocien
 Por ejemplo, en principio se postulan las ecuaciones que definen la estimación en cada punto, en términos del valor medio de los 4 puntos más próximos. Así, de acuerdo a la información disponible (métodos y datos) podemos establecer que las estimaciones serán:
 
 $$\begin{align}
- T_1&=\dfrac{600+100+T_2+T_3}{4} \\
+ T_1&=\dfrac{60+100+T_2+T_3}{4} \\
  T_2&=\dfrac{T_1+100+40+T_4}{4} \\
  T_3&=\dfrac{60+T_1+T_4+0}{4} \\
  T_4&=\dfrac{T_3+T_2+40+0}{4} 
