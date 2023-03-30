@@ -281,7 +281,7 @@ Luego, aplicando los principios de operación expuestos durante el desarrollo de
 
 - (b) En consecuencia, el conjunto solución estará compuesto por una **solución única** y sus elementos serán las estimaciones *T<sub>i</sub>* (con *i=1,2,3,4*), que constituyen los valores que se desean hallar.
 
-- (c) Luego puede **procedese a representar la matriz aumentada o ampliada** **[A|b]** y a la **posterior reducción por filas** hasta obtener la forma escalonada **[C|d]**, de manera tal de reducir **C** hasta que sea **I<sub>4</sub>** y establecer el valor de las estimaciones mediante la igualdad **t=d** . 
+- (c) Luego puede **procedese a representar la matriz aumentada o ampliada** **[A|b]** y a la **posterior reducción por filas** hasta obtener la forma escalonada **[C|d]**, de manera tal de reducir **C** hasta que sea **I<sub>4</sub>** y establecer el valor de las estimaciones mediante la igualdad **T=d** . 
 
 Así, a continuación se representa la matriz aumentada del sistema **At=b** (verifique):
 
