@@ -128,7 +128,7 @@ $$\begin{align}
   \mathbf{[C|d]}=\begin{bmatrix}
   1 & 1 & 0 & 2 &|& 4 \\
   0 & 1 & 0 & -1 &|& -5 \\
-  0 & 1 & 0 & 3 &|& 6 \\
+  0 & 0 & 1 & 3 &|& 6 \\
   \end{bmatrix}
 \end{align}$$ 
 
