@@ -138,7 +138,7 @@ representa la matriz aumentada de un sistema lineal, ya reducida a una forma sim
 
 $$\begin{align}
  \begin{matrix}
-  x_1&+&x_2&+&0&+&x_4&=&4 \\
+  x_1&+&x_2&+&0&+&2x_4&=&4 \\
   0&+&x_2&+&0&-&x_4&=&-5  \\
   0&+&0&+&x_3&+&3x_4&=&6
   \end{matrix}
