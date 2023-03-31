@@ -265,10 +265,10 @@ $$\begin{align}
 Esto es, un sistema de ecuaciones lineales de 4x4. Reordenando, esto resulta aun más evidente:
 
 $$\begin{matrix}
- 4T_1&-&T_2&-&T3&+&0&=160 \\
+ 4T_1&-&T_2&-&T_3&+&0&=160 \\
  -T_1&+&4T_2&+&0&-&T_4&=140 \\
 -T_1&+&0&+&4T_3&-&T_4&=60 \\
-0&-&T2&-&T_3&+&4T_4&=40 
+0&-&T_2&-&T_3&+&4T_4&=40 
 \end{matrix}$$ 
 
 En consecuencia, este SEL de 4x4 es el modelo matemático que utilizaremos para estimar *T<sub>i</sub>* (con *i=1,2,3,4*), el cual se obtiene al tomar en cuenta las consideraciones previamente formuladas (i.e. condiciones de borde conocidas, adopción del criterio de la media).
