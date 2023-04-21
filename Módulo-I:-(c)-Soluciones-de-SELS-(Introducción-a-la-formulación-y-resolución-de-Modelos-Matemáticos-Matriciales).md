@@ -389,7 +389,7 @@ En efecto, *la llave* del problema es la determinación de una forma explícita 
 
 Todo polinomio *y(x)* de grado *n-1* está definido por la ecuación:
 
-$$y(x)=a_{n-1}x^{n_1}+a_{n-2}x^{n-2}+...+a_1x+a_0$$ 
+$$y(x)=a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+...+a_1x+a_0$$ 
 
 > En el tipo de problema que se enfrenta **se conocen los pares** *(x<sub>i</sub>,y<sub>i</sub>)* para *i=1,2,...,n*. Luego, las **incógnitas** son los **coeficientes del polinomio de interpolación** *a<sub>n-1</sub>,a<sub>n-2</sub>,...,a<sub>1</sub>,a<sub>0</sub>*.
 
