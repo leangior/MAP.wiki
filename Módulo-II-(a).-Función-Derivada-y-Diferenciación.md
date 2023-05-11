@@ -71,7 +71,7 @@ $$\begin{align*}
 A la vez, introduxcamos el concepto de **incremento o diferencia finita** de la función $f(x)$:
 
 $$\begin{align*}
-    \Delta f(x) &= f(x_2 ) - f(x_1 ) = f(x + h) - f(x) \\
+    \Delta f(x) &= f(x_2 ) - f(x_1 ) = f(x_1 + h) - f(x_1) \\
 \end{align*}$$ 
 
 Resulta evidente que **el cociente de estos incrementos finitos**, definido mediante:
