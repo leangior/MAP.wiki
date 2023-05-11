@@ -203,7 +203,7 @@ Quedando en claro que la diferenciación es una operación y, por tanto, $d$ es 
 
 En primer lugar:
 
-> 0. El diferencia de una constante escalar $k$ es siempre:
+> 0. El diferencial de una constante escalar $k$ es siempre:
 
 $$d(k)=0$$
 
