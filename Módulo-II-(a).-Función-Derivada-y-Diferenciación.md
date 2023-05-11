@@ -77,7 +77,7 @@ $$\begin{align*}
 Resulta evidente que **el cociente de estos incrementos finitos**, definido mediante:
 
 $$\begin{align*}
-    \dfrac{\Delta f(x)}{\Delta x} &= \dfrac{f(x + h) - f(x)}{h}
+    \dfrac{\Delta f(x)}{\Delta x} &= \dfrac{f(x_1 + h) - f(x_1)}{h}
 \end{align*}$$ 
 
 es la **pendiente de la recta secante** que une los puntos $(x_1,x_2)$ y $(f(x_1),f(x_2))$. 
