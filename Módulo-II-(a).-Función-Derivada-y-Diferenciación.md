@@ -65,7 +65,7 @@ Fig.1 - Representación gráfica de una función f(x) en un sistemas de coordena
 En principio, introduzcamos la noción de **incremento o diferencia finita** de la variable $x$. Esto es, dados dos puntos $x_1$ y $x_2$, considerando la información del ejemplo de la Fig. 1:
 
 $$\begin{align*}
-    \Delta x &= x_2 - x_1 = x + h - x = h \\
+    \Delta x &= x_2 - x_1 = x_1 + h - x_1 = h \\
 \end{align*}$$ 
 
 A la vez, introduxcamos el concepto de **incremento o diferencia finita** de la función $f(x)$:
