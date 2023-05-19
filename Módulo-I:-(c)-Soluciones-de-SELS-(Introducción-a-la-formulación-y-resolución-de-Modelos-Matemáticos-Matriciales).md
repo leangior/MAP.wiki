@@ -603,7 +603,7 @@ $$\begin{align}
  \begin{matrix}
   a_{2}x_1&+&a_{1}y_1&+&a_0&=&z_1 \\
   a_{2}x_2&+&a_{1}y_2&+&a_0&=&z_2 \\
-  a_{2}x_1&+&a_{1}y_1&+&a_0&=&z_3 
+  a_{2}x_3&+&a_{1}y_3&+&a_0&=&z_3 
   \end{matrix}
 \end{align}$$  
 
