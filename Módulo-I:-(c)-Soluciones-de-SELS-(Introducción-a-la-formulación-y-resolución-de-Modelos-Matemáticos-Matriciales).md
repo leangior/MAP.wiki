@@ -542,7 +542,9 @@ p(x)&=-0.02(x^2-2x+4)+2
 
 En consecuencia, se evalúa *p(x)* para *x=1.5* km, obteniéndose: 
 
-$$p(x)=-0.02*y(x)+2=-0.02(1.5^2-2*1.5+4)+2=-0.02*3.25+2=1.935$$
+$$\begin{align}
+p(x)=-0.02*y(x)+2=-0.02(1.5^2-2*1.5+4)+2=-0.02*3.25+2=1.935
+\end{align}$$
 
 >**Así, finalmente puede afimarse que la densidad de la especie arbórea a una distancia de 1.5 km del inicio de la transecta se estima en 1.935 individuos/m²**.
 
