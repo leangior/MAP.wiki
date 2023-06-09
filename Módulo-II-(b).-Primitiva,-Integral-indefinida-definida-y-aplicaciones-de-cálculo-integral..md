@@ -39,7 +39,7 @@ Esto es, si reordenamos los términos de la ecuación precedente podrá notarse 
 
 $$dF(x)=f(x)dx$$
 
-De acuerdo a la definición de la primitiva de $f(x)$ como inversa de la diferenciación y utilizando la notación del cálculo integral ( $\int $ ) podrá notarse que:
+De acuerdo a la definición de la primitiva de $f(x)$ como inversa de la diferenciación y utilizando la notación del cálculo integral ( $\int$ ) podrá notarse que:
 
 $$\int dF(x) = F(x) + C$$
 
