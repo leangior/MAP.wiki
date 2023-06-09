@@ -130,7 +130,7 @@ $$\begin{align*}
 
 > Asimismo, cabe preguntarse ¿Esta generalización aplica para el caso $\int x^{-1} dx$? ¿Por qué?
 
-* **Integral de un logaritmo**
+* **Integral de $u^{-1}$**
 
 $$\int \dfrac{du}{u} = ln(u) + C$$
 
