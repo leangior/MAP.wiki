@@ -399,7 +399,7 @@ $$ \int W(z)dz = A(z)$$
 
 **Para ejemplificar esto, tomemos el ejemplo concreto de la Fig. 2.** Partamos de **computar el área de acuerdo a principios básicos de la geometría euclidiana**, a fin de observar primeramente como *la aplicación de ambos métodos conduce al mismo resultado* (lo cual tendrá beneficios en casos más complejos!)
 
-- Se sabe que el área de un triángulo rectángulo es igual al producto de los catetos divido por 2. Por lo tanto, el área dos triángulos rectángulos será igual al producto de ambos catetos 8en efecto, es un rectángulo!). 
+- Se sabe que el área de un triángulo rectángulo es igual al producto de los catetos divido por 2. Por lo tanto, el área dos triángulos rectángulos será igual al producto de ambos catetos (en efecto, es un rectángulo!). 
 
 - Se conoce la elevación $Z$ y el ángulo de inclinación $\phi$ de la sección triangular (datos). 
 
