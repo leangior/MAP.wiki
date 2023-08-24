@@ -258,7 +258,7 @@ b_{31}
 > Luego, **ab** será 
 
 $$\begin{align}
-\mathbf{ab}=a_{11}b_{11} + a_{11}b_{21} + a_{13}b_{31}=c 
+\mathbf{ab}=a_{11}b_{11} + a_{12}b_{21} + a_{13}b_{31}=c 
 \end{align}$$
 
 #### 6. Producto de matrices
