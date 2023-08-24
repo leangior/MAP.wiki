@@ -120,7 +120,7 @@ $$\begin{align}
 
 ### Matriz con Forma Escalonada Reducida por Filas
 
-A fin de sistematizar el **método de eliminación** de incógnitas, se propone iniciar el cómputo elaborando la matriz aumentada **[A|b]** (agrupando la **matriz de coeficientes** y el **vector de términos independientes**), y mediante un conjunto de operaciones sobre la base de los principios de proporcionalidad y aditividad, para luego obtener una *matriz equivalente por filas* **[C|d]** que sea más sencillo de resolver.
+A fin de sistematizar el **método de eliminación** de incógnitas, se propone iniciar el cómputo elaborando la matriz aumentada **[A|b]** (agrupando la **matriz de coeficientes** y el **vector de términos independientes**), y mediante un conjunto de operaciones sobre la base de los principios de proporcionalidad y aditividad, para luego obtener una *matriz equivalente por filas* **[C|d]**, de manera tal que el SELs representado sea más sencillo de resolver.
 
 Por ejemplo, si 
 
