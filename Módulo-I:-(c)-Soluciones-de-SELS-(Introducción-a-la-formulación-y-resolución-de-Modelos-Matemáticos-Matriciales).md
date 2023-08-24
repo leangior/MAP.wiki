@@ -193,7 +193,7 @@ $$\begin{align}
 \mathbf{A^{-1}A=AA^{-1}=I_n}
 \end{align}$$ 
 
-Si una matriz presenta inversa se dice que es **invertible** (esto ocurre sólo para matrices cuadradas de dimensiones *nxn*, en donde todas las filas sean linealmente independientes).
+Si una matriz presenta inversa se dice que es **invertible** o **no singular** (esto ocurre sólo para matrices cuadradas de dimensiones *nxn*, en donde todas las filas sean linealmente independientes).
 
 De acuerdo a la definición precedente, se establece que la solución de un SEL determinado y compatible **Ax=b**  (esto es, con *n* ecuaciones linealmente independientes y *n* incógnitas) puede obtenerse **aplicando el producto de la matriz de la inversa de** la matriz de coeficientes **A** en **ambos términos de la igualdad**, de manera tal que operando se obtiene: 
 
