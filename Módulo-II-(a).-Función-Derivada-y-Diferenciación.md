@@ -112,6 +112,8 @@ f(x)'&=\lim_{\Delta x \to 0}{\dfrac{\Delta f(x)}{\Delta x}} \\
 f(x)'&={\dfrac{df(x)}{dx}}
 \end{align}$$
 
+que establece que la derivada $f(x)'$ de una función $f(x)$ queda dada mediante el cociente entre ambos diferenciales. 
+
 ![Concepto de Derivada y relación con la pendiente de la recta tangente y la noción de cociente de diferenciales](http://pormasmatematica.com.ar/wp-content/uploads/2018/08/gif-Derivada.gif)
 
 <p align = "center">
@@ -119,8 +121,6 @@ Fig.2 - Derivada como límite del cociente de incrementales de la función f(x) 
 </p>
 
 > Asimismo, puede observase que se deduce $f(x)'dx=df(x)$. Esto es, se establece que el incremento infinitesimal de una función es igual al producto entre la derivada de la función $f(x)$ y el diferencial de la variable $dx$. Esto será fundamental para entender en mayor profundidad, posteriormente, el cálculo integral (puesto que $f(x)'dx$ será el *integrando*). 
-
-que establece que la derivada $f(x)'$ de una función $f(x)$ queda dada mediante el cociente entre ambos diferenciales. 
 
 Luego, la **pregunta en términos de aplicación será por qué es conveniente la adopción de estas nociones**, **de la definición de la derivada en términos de un cociente de diferenciales**. La respuesta directa es, **la diferenciación es una operación** y luego $d$ es un operador. Así, **si se conocen las propiedades de la diferenciación, el cómputo de la derivada es directo**.
 
