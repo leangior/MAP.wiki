@@ -412,7 +412,7 @@ Así, para el caso del ejemplo de la Fig. 4 si $N=3$ y $k=2.5$ días, luego $t_p
 
 ### Ejemplo 2. Localización óptima en un espacio isotrópico. Un primer modelo simple.
 
-En principio diremos que un espacio isotrópico es aquel para el cual la variación de una magnitud $z$ sólo depende de la _distancia_ $x$ a un foco o punto central, _sin importar la dirección_ ($x$>=0). Este tipo de asunción sobre la variación de un campo escalar, por ejemplo _la renta urbana_, fue ampliamente utilziado en Ecología y en Geografía Urbana. En esta última disciplina dio lugar a la Teoría del lugar central de E. Burguess (1925) [(ver aquí)](https://hum.unne.edu.ar/biblioteca/apuntes/Apuntes%20Ciencias%20de%20la%20Educacion/Sociologia/Unidad3/ChicagoBurgess.pdf), de la Escuela de Chicago (Fig. 5).
+En principio diremos que un espacio isotrópico es aquel para el cual la variación de una magnitud $z$ sólo depende de la _distancia_ $x$ a un foco o punto central, _sin importar la dirección_ ($x>=0$). Este tipo de asunción sobre la variación de un campo escalar, por ejemplo _la renta urbana_, fue ampliamente utilziado en Ecología y en Geografía Urbana. En esta última disciplina dio lugar a la Teoría del lugar central de E. Burguess (1925) [(ver aquí)](https://hum.unne.edu.ar/biblioteca/apuntes/Apuntes%20Ciencias%20de%20la%20Educacion/Sociologia/Unidad3/ChicagoBurgess.pdf), de la Escuela de Chicago (Fig. 5).
 
 <p align = "center">
 [[https://github.com/leangior/MAP/blob/main/imgs/Burguess.png]]
