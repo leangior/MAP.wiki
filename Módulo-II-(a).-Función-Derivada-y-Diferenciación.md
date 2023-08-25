@@ -305,7 +305,7 @@ $$g(x)'=\dfrac{dg(u)}{du}\dfrac{df(x)}{dx}$$
 
 Que también puede expresarse como:
 
-$$g(x)'=g(u)'g(x)'$$
+$$g(x)'=g(u)'f(x)'$$
 
 En pocas palabras, en dicha situación la derivada $g(x)'$ equivale al producto de derivar $g(u)'$ y $f(x)$'.
 
