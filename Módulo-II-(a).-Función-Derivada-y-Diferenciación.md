@@ -197,7 +197,7 @@ df(x)=f(x)'dx
 
 Quedando en claro que la diferenciación es una operación y, por tanto, $d$ es un operador. En consecuencia, resulta conveniente conocer las **leyes del operador** $d$ en $f(x)$. 
 
-> Ya se mencionó que esta expresión tiene importantes consecuencias operativas en el cálculo (el diferencial de una función es el integrando en el cálculo integral). Específicamente se desarrollarán a continuación las vinculadas al cómputo de la derivada. Aún así, no quisiera dejar de notarse que un aspecto *bello* de esta igualdad es que zanja algunos aspectos en la *guerra del cálculo*, librada por Newton y Leibniz [(ver aquí!)](https://www.fca.unl.edu.ar/Intdef/Historia1.htm), puesto que pone en relación la notación operativa de ambos autores.
+> Ya se mencionó que esta expresión tiene importantes consecuencias operativas en el cálculo (el diferencial de una función es el integrando en el cálculo integral). Específicamente se desarrollarán a continuación las vinculadas al cómputo de la derivada. Aún así, no quisiera dejar de notarse que un aspecto *bello* de esta igualdad es que zanja algunos aspectos en la *guerra del cálculo*, librada por Newton y Leibniz [(ver aquí!)](https://www.fca.unl.edu.ar/Intdef/Historia1.htm), puesto que pone en relación la notación operativa de ambos autores. Luego de terminar la lectura sobre diferenciales, bien puede entretenerse [(aquí!)](https://www.youtube.com/watch?v=fOIPCSpCNVA)
 
 #### Propiedades fundamentales
 
