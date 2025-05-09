@@ -385,7 +385,7 @@ $$\begin{align*}
 \end{align*}
 $$
 
-De manera tal que **igualando a 0 la derivada** y utilizando el factor común $\left (\dfrac{t}{k} \right)^{N-2} \dfrac{e^{-t/k}}{k}$, eliminando $\dfrac{Q_0}{(N-1)!}$ (puesto que al realizar $\frac{dQ}{d0}=0$ así puede hacerse, pues es una constante que puede _sacarse_ de la diferenciación - verifique, propiedad 0 -), **se debe satisfacer**:
+De manera tal que **igualando a 0 la derivada** y utilizando el factor común $\left (\dfrac{t}{k} \right)^{N-2} \dfrac{e^{-t/k}}{k}$, eliminando $\dfrac{Q_0}{(N-1)!}$ (puesto que al realizar $\frac{dQ}{dt}=0$ así puede hacerse, pues es una constante que puede _sacarse_ de la diferenciación - verifique, propiedad 0 -), **se debe satisfacer**:
 
 $$\begin{align*}
 \left (\dfrac{t}{k} \right)^{N-2} \dfrac{e^{-t/k}}{k} \left (\dfrac{-t}{k}  + N - 1 \right)=0
