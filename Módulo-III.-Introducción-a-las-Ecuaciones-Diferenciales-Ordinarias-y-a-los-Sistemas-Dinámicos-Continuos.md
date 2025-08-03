@@ -196,7 +196,7 @@ Lo que demuestra que efectivamente:
 
 $$x(t)e^{\int P(t) dt}=\int G(t) e^{\int P(t) dt} dt $$
 
-surge de multiplicar ambos términos por el factor de integración y luego proceder a su integración, por lo que es una ecuación semejante. Así, puede postularse llanamente:
+surge de multiplicar ambos términos de cualquier EDO lineal por el factor de integración y luego proceder a su integración, por lo que es una ecuación semejante. Así, puede postularse llanamente:
 
 $$x(t)=\dfrac{\int G(t) e^{\int P(t) dt} dt}{e^{\int P(t) dt}}$$
 
