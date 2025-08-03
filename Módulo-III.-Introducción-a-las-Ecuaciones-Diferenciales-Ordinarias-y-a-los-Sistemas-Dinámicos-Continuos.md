@@ -93,7 +93,7 @@ Serán ambas EDOs de segundo orden. Específicamente, en este taller trabajaremo
 >
 > - Una **ecuación diferencial** es una ecuación cuya **solución** es un **conjunto de ecuaciones** (solución general) u **otra ecuación** (solución particular).
 >
->- Siempre uno de sus términos se expresa como **cociente de diferenciales** (o derivada), mientras el otro suele ser una expresión que **combina la función respuesta con la varable explicativa**.
+>- Siempre uno de sus términos se expresa como **cociente de diferenciales** (o derivada), mientras el otro suele ser una expresión que **combina la función respuesta con la variable explicativa**.
 >
 > - En muchas ocasiones se nos brinda **información sobre la tasa de cambio de un proceso**,mientras el **objetivo** consiste en **obtener una descripción exacta del proceso**. Este es el **ámbito de aplicación**.
     
@@ -130,7 +130,7 @@ Finalmente, si se conoce el valor de la condición inicial $x(t)$ para $x(t=t_0)
 >
 > $$k \int x^{-1/2}dx=\int ln(t)dt$$
 >
-> Para este caso, la integración del miembro derecho puede resolverse mediante aplicación de la técnica de integración por partes (puede plantearse $u=ln(t)$, $du=dt/t$, $dv=dx$ y $v=x$). Así, se obtiene (verifique):
+> Para este caso, la integración del miembro derecho puede resolverse mediante aplicación de la técnica de integración por partes (puede plantearse $u=ln(t)$, $du=dt/t$, $dv=dt$ y $v=t$). Así, se obtiene (verifique):
 >
 > $$2k\sqrt{x}=t \left (ln(t)-1 \right)+C$$
 >
