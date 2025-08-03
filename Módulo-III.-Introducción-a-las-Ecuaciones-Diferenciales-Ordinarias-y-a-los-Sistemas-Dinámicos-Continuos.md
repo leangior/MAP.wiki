@@ -136,7 +136,7 @@ Finalmente, si se conoce el valor de la condición inicial $x(t)$ para $x(t=t_0)
 >
 > Finalmente, se obtiene la **solución general**:
 >
-> $$\left |  x(t) \right |=\dfrac{\left [t \left (ln(t)-1 \right) \right]^2}{4k^2}+C$$
+> $$x(t)=\dfrac{\left [t \left (ln(t)-1 \right) \right]^2}{4k^2}+C$$
 >
 > Luego, si se sabe que la **condición inicial** es $x(t_0)=100$ y $t_0=1$, reemplazando en la solución general, se obtiene:
 >
@@ -151,7 +151,7 @@ Finalmente, si se conoce el valor de la condición inicial $x(t)$ para $x(t=t_0)
 >
 > Obteniéndose la **solución particular**:
 >
-> $$\left | x(t) \right|=\dfrac{1}{4k^2} [\left (t \left (ln(t)-1 \right) \right)^2-1]+100$$
+> $$x(t)=\dfrac{1}{4k^2} [\left (t \left (ln(t)-1 \right) \right)^2-1]+100$$
 >
 
 > **Nota**: El ejemplo podría haberse desarrollado con un valor de $k$ específico. La razón de presentarlo así se debe a que en ciertas ocasiones se nos darán modelos, con parámetros cuyos valores pueden desconocerse, como puede ser el caso de un $k$ real desconocido.  Se ha visto con una ecuación diferencial ordinaria se obtiene la **solución general**. Luego, con una ecuación diferencial ordinaria y una condición inicial ($t_0,x(t_0))$ conocida, se otiene una **solución particular**. Si se deseara obtener el valor de $k$ para un caso específico, luego al agregar una incógnita (como ya se ha visto en SELs), se necesita al menos un dato más para poder determinar su valor, esto es otro par de valores $(t_1,x(t_1))$.
