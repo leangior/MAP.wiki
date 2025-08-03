@@ -182,7 +182,7 @@ $$\dfrac{d[x(t)e^{\int P(t) dt}]}{dt}= \left [x(t)P(t)+\dfrac{dx}{dt} \right] e^
 
 Por otro lado, la derivación de la integral del miembro derecho conduce a (recuérdese que la diferenciación de una integración _devuelve_ el integrando):
 
-$$\dfrac{d ( \left \int G(t) e^{\int P(t) dt \right)} dt}{dt}= G(t) e^{\int P(t)dt}$$
+$$\dfrac{d \left ( \int G(t) e^{\int P(t) dt \right )} dt}{dt}= G(t) e^{\int P(t)dt}$$
 
 Nuevamente, igualando los miembros de la expresión original y reemplazando por los resultados obtenidos:
 
