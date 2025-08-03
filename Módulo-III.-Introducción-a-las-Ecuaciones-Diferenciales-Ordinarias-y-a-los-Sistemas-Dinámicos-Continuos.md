@@ -136,7 +136,7 @@ Finalmente, si se conoce el valor de la condición inicial $x(t)$ para $x(t=t_0)
 >
 > Finalmente, se obtiene la **solución general**:
 >
-> $$x(t)=\dfrac{\left [t \left (ln(t)-1 \right) \right]^2}{4k^2}+C$$
+> $$|x(t)|=\dfrac{\left [t \left (ln(t)-1 \right) \right]^2}{4k^2}+C$$
 >
 > Luego, si se sabe que la **condición inicial** es $x(t_0)=100$ y $t_0=1$, reemplazando en la solución general, se obtiene:
 >
