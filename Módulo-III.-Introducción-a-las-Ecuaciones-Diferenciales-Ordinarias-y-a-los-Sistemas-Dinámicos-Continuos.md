@@ -196,11 +196,11 @@ Lo que demuestra que efectivamente:
 
 $$x(t)e^{\int P(t) dt}=\int G(t) e^{\int P(t) dt} dt $$
 
-o más llanamente:
+surge de multiplicar ambos términos por el factor de integración y luego proceder a su integración, por lo que es una ecuación semejante. Así, puede postularse llanamente:
 
 $$x(t)=\dfrac{\int G(t) e^{\int P(t) dt} dt}{e^{\int P(t) dt}}$$
 
-es el método de cómputo que permite hallar la **solución general** de cualquier EDO lineal de primer orden.
+como el método de cómputo que permite hallar la **solución general** de cualquier EDO lineal de primer orden.
 
 > **En síntesis**, para obtener la solución general de cualquier EDO lineal de primer orden:
 >
