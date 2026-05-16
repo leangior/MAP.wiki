@@ -126,7 +126,7 @@ Por ejemplo, si
 
 $$\begin{align}
   \mathbf{[C|d]}=\begin{bmatrix}
-  1 & 1 & 0 & 2 &|& 4 \\
+  1 & 0 & 0 & 2 &|& 4 \\
   0 & 1 & 0 & -1 &|& -5 \\
   0 & 0 & 1 & 3 &|& 6 \\
   \end{bmatrix}
@@ -138,7 +138,7 @@ representa la matriz aumentada de un sistema lineal, ya reducida a una forma sim
 
 $$\begin{align}
  \begin{matrix}
-  x_1&+&x_2&+&0&+&2x_4&=&4 \\
+  x_1&+&0&+&0&+&2x_4&=&4 \\
   0&+&x_2&+&0&-&x_4&=&-5  \\
   0&+&0&+&x_3&+&3x_4&=&6
   \end{matrix}
