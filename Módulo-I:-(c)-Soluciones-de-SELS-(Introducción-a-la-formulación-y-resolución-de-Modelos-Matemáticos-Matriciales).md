@@ -146,7 +146,7 @@ $$\begin{align}
 
 > 
 
->Sol: Es un sistema compatible e indeterminado con $s=(\\dfrac{2x_3}{3},-1(3+\dfrac{x_3}{3}),x_3,2-\dfrac{x_3}{3})$ [verifique]
+>Sol: Es un sistema compatible e indeterminado con $s=(\\dfrac{2x_3}{3},-(3+\dfrac{x_3}{3}),x_3,2-\dfrac{x_3}{3})$ [verifique]
 
 Luego, se podría intuir que la manipulación de la matriz aumentada mediante un conjunto de reglas simples (brindadas por los principios de linealidad) podría permitirnos obtener formas simples como la precedente, de manera tal que puedan deducirse fácilmente las soluciones y más aun si el sistema es compatible y determinado. 
 
