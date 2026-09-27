@@ -480,7 +480,7 @@ $$A(z)=\lambda z^\gamma$$
 
 Computando la integral indefinida, se obtiene:
 
-$$V(z)=\lambda \dfrac{z^{\gamma+1}}{\gamma+1}$$
+$$V(z)=\lambda \dfrac{z^{\gamma+1}}{\gamma+1}+C$$
 
 Así, si $z_1=0$ y $z_2=Z$, luego:
 
